@@ -1,0 +1,218 @@
+{
+  "schema": "tbaf.config.v1",
+  "protocol_version": "1.0.0",
+  "project": {
+    "name": "Tokenizer Benchmarking and Analysis Framework",
+    "short_name": "TBAF",
+    "task_id": "RTF_NRTF_PHASE5_DEFECT_RESOLUTION_001",
+    "evidence_root": "evidence",
+    "no_winner_policy": true,
+    "product_code_read_only": true
+  },
+  "workspace_artifacts": {
+    "rtf_published_wheel": "artifacts/share/relational_token_framework-0.2.1-py3-none-any.whl",
+    "rtf_candidate_wheel": "RTF_NRTF_PHASE7_RTF_IMPLEMENTATION_001/dist_phase8/relational_token_framework-0.2.2rc1-py3-none-any.whl",
+    "aww_candidate_wheel": "RTF_NRTF_OPTIMIZER_POC/artifacts/nrtf_aww_experiment-0.1.0-py3-none-any.whl"
+  },
+  "corpus": {
+    "dataset_id": "tinyshakespeare_experiment_subset_v1",
+    "root": "corpus/data",
+    "splits": {
+      "train": "train.txt",
+      "validation": "validation.txt",
+      "test": "test.txt"
+    },
+    "language": "en",
+    "domain_labels": [
+      "english_literature_drama"
+    ],
+    "provenance": {
+      "source": "TinyShakespeare (Karpathy char-rnn input.txt) experiment subset",
+      "source_url": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+      "license": "public-domain Shakespeare text",
+      "rights_basis": "Public-domain source text; no third-party corpus rights asserted.",
+      "retrieved": "2026-11-29",
+      "upstream_raw_relative_to_workspace": "RTF_NRTF_OPTIMIZER_POC/data/raw/tinyshakespeare.txt",
+      "upstream_raw_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+      "upstream_split_manifest_relative_to_workspace": "RTF_NRTF_OPTIMIZER_POC/data/processed/split_manifest.json",
+      "upstream_processed_corpus_sha256": "3db3f48882eda31698e0cade0acaf97321ffa40016fe3497c7054efb58b417dd"
+    },
+    "preparation": {
+      "seed": 20261129,
+      "normalization": "collapse all whitespace to single spaces; strip boundaries",
+      "line_endings": "LF",
+      "max_words": 12000,
+      "split_fractions": {
+        "train": 0.8,
+        "validation": 0.1,
+        "test": 0.1
+      },
+      "copied_from": "RTF_NRTF_OPTIMIZER_POC/data/processed",
+      "tokens_are_whitespace_delimited_words": true
+    },
+    "excluded_candidates": [
+      {
+        "root_relative_to_workspace": "datasets/external",
+        "reason": "Rights, provenance and licensing not established in the repository; excluded from measurement until a rights determination exists.",
+        "status": "NOT INCLUDED"
+      }
+    ]
+  },
+  "fitting": {
+    "split": "train",
+    "document_words": 32,
+    "method": "fit on word-window documents built from the declared training split only; no test data is used for fitting"
+  },
+  "arms": [
+    {
+      "arm_id": "rtf_published",
+      "role": "published_baseline",
+      "adapter": "rtf_wheel",
+      "required": true,
+      "artifact": "artifacts/share/relational_token_framework-0.2.1-py3-none-any.whl",
+      "artifact_sha256": "143e77ba1f5c1991e39afd3abf900a04b0bfae8d311f1cd80b5152d33cc79945",
+      "package": "relational_token_framework",
+      "version": "0.2.1",
+      "tokenizer_kind": "atoms",
+      "identity_status": "PUBLISHED_IMMUTABLE_BASELINE",
+      "notes": [
+        "Published baseline. TBAF is read-only with respect to this artifact.",
+        "Structured atom decode; source-text round-trip is not a declared capability."
+      ]
+    },
+    {
+      "arm_id": "rtf_candidate",
+      "role": "candidate",
+      "adapter": "rtf_wheel",
+      "required": true,
+      "artifact": "RTF_NRTF_PHASE7_RTF_IMPLEMENTATION_001/dist_phase8/relational_token_framework-0.2.2rc1-py3-none-any.whl",
+      "artifact_sha256": "e1ffdb9bbf8e62897508259ba26e4df0806aafb70e196a3f1118698a30204b64",
+      "package": "relational_token_framework",
+      "version": "0.2.2-rc1",
+      "tokenizer_kind": "atoms",
+      "identity_status": "CANDIDATE_NOT_RELEASED",
+      "notes": [
+        "Implementation candidate validated under OA-13; not release-approved and not published.",
+        "Must remain a separate identity from the published baseline."
+      ]
+    },
+    {
+      "arm_id": "aww_candidate",
+      "role": "candidate",
+      "adapter": "aww_wheel",
+      "required": true,
+      "artifact": "RTF_NRTF_OPTIMIZER_POC/artifacts/nrtf_aww_experiment-0.1.0-py3-none-any.whl",
+      "artifact_sha256": "4195c8685e1e59fb70d21671db5a2b96fd80c7ed1a8bea417df257acea501e84",
+      "package": "nrtf_aww",
+      "version": "0.1.0",
+      "config": {
+        "unknown_policy": "unk",
+        "strict_decode": true,
+        "dynamic_vocab": false,
+        "atomic_whole_word": true,
+        "bpe_merges": false,
+        "byte_fallback": false,
+        "unicode_normalization": "NFC"
+      },
+      "identity_status": "NOT_CANONICAL_EXPERIMENTAL_CANDIDATE",
+      "notes": [
+        "Experimental candidate; not canonical NRTF.",
+        "No byte fallback and no BPE merges by declared contract."
+      ]
+    },
+    {
+      "arm_id": "bpe_reference",
+      "role": "reference",
+      "adapter": "bpe_local",
+      "required": true,
+      "artifact": "tokenizer_adapters/vendor/bpe_tokenizer.py",
+      "artifact_sha256": "f454c166d60b15fe2909008d60886dd4674de6749428a26fbbe4b0de7b42e0ca",
+      "package": "tbaf_byte_bpe_reference",
+      "version": "1.0.0",
+      "target_vocab_size": 2048,
+      "identity_status": "BENCHMARK_REFERENCE_NOT_PRODUCT",
+      "notes": [
+        "Standard byte-level BPE reference, fitted on the declared training split.",
+        "Not an RTF or NRTF product; no canonicality claim."
+      ]
+    },
+    {
+      "arm_id": "char_reference",
+      "role": "reference",
+      "adapter": "char_local",
+      "required": false,
+      "artifact": "tokenizer_adapters/reference_char.py",
+      "artifact_sha256": "2bbca865f3014e9433a88cda458dd6efb9a8e3156e2512fc7fb49ec5feed1934",
+      "package": "tbaf_char_reference",
+      "version": "1.0.0",
+      "identity_status": "BENCHMARK_REFERENCE_NOT_PRODUCT",
+      "notes": [
+        "Character-level reference with a closed vocabulary; unseen characters map to UNK.",
+        "Included as an additional configured reference, not as a product candidate."
+      ]
+    }
+  ],
+  "intrinsic": {
+    "splits": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "primary_split": "test",
+    "max_documents_per_split": null
+  },
+  "performance": {
+    "split": "test",
+    "min_runs": 5,
+    "runs": 7,
+    "warmup_runs": 2,
+    "latency_unit": "document",
+    "percentile_method": "nearest-rank on sorted per-operation samples; p95/p99 use ceil(n*p)-1 index",
+    "scaling_word_lengths": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "scaling_repeats": 15,
+    "thread_environment": "single-process; library thread counts recorded but not forced except PYTHONHASHSEED=0 in child processes",
+    "memory_method": "tracemalloc peak Python allocations during a full-split encode and decode; not process RSS"
+  },
+  "robustness": {
+    "invalid_ids": [
+      -1,
+      1000000000,
+      "5",
+      1.5,
+      true,
+      null
+    ],
+    "large_input_repeat": 20,
+    "repeated_encode_cycles": 5,
+    "cross_process_arm_check": true
+  },
+  "charts": {
+    "formats": [
+      "svg"
+    ],
+    "width": 960,
+    "height": 560,
+    "max_bars": 8
+  },
+  "reports": {
+    "title": "TBAF Tokenizer-Intrinsic Benchmark Report",
+    "formats": [
+      "markdown"
+    ],
+    "include_not_measured": true
+  },
+  "model_behavior": {
+    "status": "INTERFACE_ONLY",
+    "execution_authorized": false,
+    "training_status": "HOLD",
+    "minimum_seeds": 3,
+    "note": "Downstream model behaviour is a separate workstream with its own config and authorization. TBAF does not execute it."
+  }
+}

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="140.0mm" viewBox="0 0 1800 1400" role="img" aria-labelledby="t d">
+<title id="t">Figure 2. Token fertility and information density on the test split</title>
+<desc id="d">Token fertility and information density on the test split. Panel A: tokens per 100 source words; whiskers are 1 SD across the 38 documents. Panel B: UTF-8 source bytes per emitted token. Token counts include EOS/special IDs.</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F02&quot;, &quot;F03&quot;], &quot;desc&quot;: &quot;Token fertility and information density on the test split. Panel A: tokens per 100 source words; whiskers are 1 SD across the 38 documents. Panel B: UTF-8 source bytes per emitted token. Token counts include EOS/special IDs.&quot;, &quot;figure_id&quot;: &quot;fig02_fertility&quot;, &quot;figure_number&quot;: 2, &quot;limitations&quot;: [&quot;Token counts include EOS and other special IDs; they are not pure lexical-subword counts.&quot;, &quot;Per-document dispersion exists only for tokens per 100 words, so panel B has no error bars.&quot;], &quot;measurement_basis&quot;: &quot;Basis: tokenizer-intrinsic measurement on the frozen test split; not a host-timing result.&quot;, &quot;metric&quot;: &quot;Tokens per 100 source words (all emitted IDs, including specials) and UTF-8 bytes per token.&quot;, &quot;sample&quot;: &quot;38 test documents, 1200 source words and 6673 source bytes per arm.&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/intrinsic/tokenizer_quality.json&quot;, &quot;sha256&quot;: &quot;52a560ccf36fb33788328416502316ca05a51efbc8b851ac36290b6af585082b&quot;}], &quot;title&quot;: &quot;Token fertility and information density on the test split&quot;, &quot;transformations&quot;: [&quot;Panel A error bars are 1 sample SD of the per-document tokens-per-100-words values (38 documents).&quot;, &quot;Both panels plot sealed ratios without reweighting or rounding before plotting.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1400" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 2.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Token fertility and information density on the test split</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">38 test documents, 1200 source words and 6673 source bytes per arm.</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: tokenizer-intrinsic measurement on the frozen test split; not a host-timing result.</text>
+<line x1="45.00" y1="1172.71" x2="1750.00" y2="1172.71" stroke="#d0d0d0" stroke-width="0.80"/>
+<line x1="250.00" y1="1116.71" x2="870.00" y2="1116.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="985.75" x2="870.00" y2="985.75" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="854.79" x2="870.00" y2="854.79" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="723.83" x2="870.00" y2="723.83" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="592.88" x2="870.00" y2="592.88" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="461.92" x2="870.00" y2="461.92" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="330.96" x2="870.00" y2="330.96" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="200.00" x2="870.00" y2="200.00" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="200.00" x2="870.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="250.00" y1="200.00" x2="250.00" y2="1116.71" stroke="#333333" stroke-width="1.10"/>
+<line x1="246.00" y1="1116.71" x2="250.00" y2="1116.71" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="1125.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">0</text>
+<line x1="246.00" y1="985.75" x2="250.00" y2="985.75" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="994.48" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">100</text>
+<line x1="246.00" y1="854.79" x2="250.00" y2="854.79" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="863.52" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">200</text>
+<line x1="246.00" y1="723.83" x2="250.00" y2="723.83" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="732.57" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">300</text>
+<line x1="246.00" y1="592.88" x2="250.00" y2="592.88" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="601.61" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">400</text>
+<line x1="246.00" y1="461.92" x2="250.00" y2="461.92" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="470.65" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">500</text>
+<line x1="246.00" y1="330.96" x2="250.00" y2="330.96" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="339.69" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">600</text>
+<line x1="246.00" y1="200.00" x2="250.00" y2="200.00" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="208.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">700</text>
+<text x="171.96" y="658.36" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90.00 171.96 658.36)">tokens per 100 source words</text>
+<line x1="316.86" y1="1116.71" x2="316.86" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="316.86" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="316.86" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">published</text>
+<line x1="438.43" y1="1116.71" x2="438.43" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="438.43" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="438.43" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">candidate</text>
+<line x1="560.00" y1="1116.71" x2="560.00" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="560.00" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">AWW</text>
+<text x="560.00" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">atom</text>
+<line x1="681.57" y1="1116.71" x2="681.57" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="681.57" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">BPE</text>
+<text x="681.57" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<line x1="803.14" y1="1116.71" x2="803.14" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="803.14" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">Char</text>
+<text x="803.14" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<rect x="284.04" y="802.19" width="65.65" height="314.52" fill="#0072B2"/>
+<line x1="316.86" y1="854.71" x2="316.86" y2="749.67" stroke="#333333" stroke-width="1.40"/>
+<line x1="305.92" y1="854.71" x2="327.80" y2="854.71" stroke="#333333" stroke-width="1.40"/>
+<line x1="305.92" y1="749.67" x2="327.80" y2="749.67" stroke="#333333" stroke-width="1.40"/>
+<text x="316.86" y="742.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">240.2</text>
+<rect x="405.61" y="802.19" width="65.65" height="314.52" fill="#56B4E9"/>
+<line x1="438.43" y1="854.71" x2="438.43" y2="749.67" stroke="#333333" stroke-width="1.40"/>
+<line x1="427.49" y1="854.71" x2="449.37" y2="854.71" stroke="#333333" stroke-width="1.40"/>
+<line x1="427.49" y1="749.67" x2="449.37" y2="749.67" stroke="#333333" stroke-width="1.40"/>
+<text x="438.43" y="742.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">240.2</text>
+<rect x="527.18" y="981.61" width="65.65" height="135.11" fill="#009E73"/>
+<line x1="560.00" y1="982.27" x2="560.00" y2="980.94" stroke="#333333" stroke-width="1.40"/>
+<line x1="549.06" y1="982.27" x2="570.94" y2="982.27" stroke="#333333" stroke-width="1.40"/>
+<line x1="549.06" y1="980.94" x2="570.94" y2="980.94" stroke="#333333" stroke-width="1.40"/>
+<text x="560.00" y="973.94" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">103.2</text>
+<rect x="648.75" y="891.35" width="65.65" height="225.36" fill="#D55E00"/>
+<line x1="681.57" y1="913.41" x2="681.57" y2="869.29" stroke="#333333" stroke-width="1.40"/>
+<line x1="670.63" y1="913.41" x2="692.51" y2="913.41" stroke="#333333" stroke-width="1.40"/>
+<line x1="670.63" y1="869.29" x2="692.51" y2="869.29" stroke="#333333" stroke-width="1.40"/>
+<text x="681.57" y="862.29" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">172.1</text>
+<rect x="770.31" y="384.32" width="65.65" height="732.39" fill="#CC79A7"/>
+<line x1="803.14" y1="436.10" x2="803.14" y2="332.55" stroke="#333333" stroke-width="1.40"/>
+<line x1="792.20" y1="436.10" x2="814.08" y2="436.10" stroke="#333333" stroke-width="1.40"/>
+<line x1="792.20" y1="332.55" x2="814.08" y2="332.55" stroke="#333333" stroke-width="1.40"/>
+<text x="803.14" y="325.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">559.2</text>
+<text x="250.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">A. Token fertility</text>
+<text x="250.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">bar = ratio; whisker = 1 SD across the 38</text>
+<text x="250.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">documents; tokens include EOS/special IDs</text>
+<line x1="1140.00" y1="1116.71" x2="1750.00" y2="1116.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="975.68" x2="1750.00" y2="975.68" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="834.65" x2="1750.00" y2="834.65" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="693.61" x2="1750.00" y2="693.61" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="552.58" x2="1750.00" y2="552.58" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="411.55" x2="1750.00" y2="411.55" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="270.52" x2="1750.00" y2="270.52" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="129.48" x2="1750.00" y2="129.48" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1140.00" y1="200.00" x2="1750.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="1140.00" y1="200.00" x2="1140.00" y2="1116.71" stroke="#333333" stroke-width="1.10"/>
+<line x1="1136.00" y1="1116.71" x2="1140.00" y2="1116.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="1125.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">0</text>
+<line x1="1136.00" y1="975.68" x2="1140.00" y2="975.68" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="984.41" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">1</text>
+<line x1="1136.00" y1="834.65" x2="1140.00" y2="834.65" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="843.38" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">2</text>
+<line x1="1136.00" y1="693.61" x2="1140.00" y2="693.61" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="702.34" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">3</text>
+<line x1="1136.00" y1="552.58" x2="1140.00" y2="552.58" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="561.31" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">4</text>
+<line x1="1136.00" y1="411.55" x2="1140.00" y2="411.55" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="420.28" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">5</text>
+<line x1="1136.00" y1="270.52" x2="1140.00" y2="270.52" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="279.25" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">6</text>
+<line x1="1136.00" y1="129.48" x2="1140.00" y2="129.48" stroke="#333333" stroke-width="1.00"/>
+<text x="1133.00" y="138.22" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">7</text>
+<text x="1092.65" y="658.36" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90.00 1092.65 658.36)">UTF-8 bytes per token</text>
+<line x1="1205.78" y1="1116.71" x2="1205.78" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1205.78" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="1205.78" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">published</text>
+<line x1="1325.39" y1="1116.71" x2="1325.39" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1325.39" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="1325.39" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">candidate</text>
+<line x1="1445.00" y1="1116.71" x2="1445.00" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1445.00" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">AWW</text>
+<text x="1445.00" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">atom</text>
+<line x1="1564.61" y1="1116.71" x2="1564.61" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1564.61" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">BPE</text>
+<text x="1564.61" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<line x1="1684.22" y1="1116.71" x2="1684.22" y2="1120.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1684.22" y="1132.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">Char</text>
+<text x="1684.22" y="1159.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<rect x="1173.49" y="790.16" width="64.59" height="326.55" fill="#0072B2"/>
+<text x="1205.78" y="783.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">2.32</text>
+<rect x="1293.10" y="790.16" width="64.59" height="326.55" fill="#56B4E9"/>
+<text x="1325.39" y="783.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">2.32</text>
+<rect x="1412.71" y="356.53" width="64.59" height="760.19" fill="#009E73"/>
+<text x="1445.00" y="349.53" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">5.39</text>
+<rect x="1532.31" y="660.97" width="64.59" height="455.74" fill="#D55E00"/>
+<text x="1564.61" y="653.97" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">3.23</text>
+<rect x="1651.92" y="976.48" width="64.59" height="140.23" fill="#CC79A7"/>
+<text x="1684.22" y="969.48" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">0.99</text>
+<text x="1140.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">B. Bytes per emitted token</text>
+<text x="1140.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">higher = fewer tokens per byte; no</text>
+<text x="1140.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">per-document dispersion was measured</text>
+<text x="45.00" y="1182.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Panel A: tokens per 100 source words; whiskers are 1 SD across the 38 documents. Panel B: UTF-8 source bytes per emitted</text>
+<text x="45.00" y="1212.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">token. Token counts include EOS/special IDs.</text>
+<text x="45.00" y="1248.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Fertility is a tokenizer-intrinsic measurement. It is not a model-quality or compression claim.</text>
+<text x="45.00" y="1290.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1373.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: tokenizer_quality.json (52a560cc)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1391.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

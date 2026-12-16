@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.tokenizer_identity.v1",
+  "title": "TBAF tokenizer identity evidence",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "arms",
+    "failures",
+    "required_arms",
+    "missing_required_arms",
+    "loaded_arm_count",
+    "overall_identity_sha256",
+    "fit_protocol",
+    "prerequisite",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.tokenizer_identity.v1"},
+    "status": {"enum": ["COMPLETE", "PARTIAL"]},
+    "arms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "arm_id",
+          "role",
+          "adapter",
+          "identity_status",
+          "artifact",
+          "vocab_size",
+          "vocab_sha256",
+          "special_ids",
+          "declared_round_trip",
+          "capabilities",
+          "identity_sha256"
+        ],
+        "properties": {
+          "arm_id": {"type": "string", "pattern": "[a-z0-9_]+"},
+          "role": {"enum": ["published_baseline", "candidate", "reference"]},
+          "adapter": {"enum": ["rtf_wheel", "aww_wheel", "bpe_local", "char_local"]},
+          "identity_status": {"type": "string"},
+          "artifact": {
+            "type": "object",
+            "required": ["path", "expected_sha256", "actual_sha256", "hash_status"],
+            "properties": {
+              "hash_status": {"enum": ["MATCH", "MISMATCH"]}
+            }
+          },
+          "vocab_size": {"type": "integer", "minimum": 1},
+          "vocab_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+          "special_ids": {"type": "array", "items": {"type": "integer"}},
+          "declared_round_trip": {
+            "type": "object",
+            "required": ["contract", "status"],
+            "properties": {
+              "status": {"enum": ["MEASURED", "NOT SUPPORTED", "NOT APPLICABLE", "NOT MEASURED"]}
+            }
+          },
+          "capabilities": {"type": "object"},
+          "identity_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"}
+        }
+      }
+    },
+    "failures": {"type": "array"},
+    "required_arms": {"type": "array", "items": {"type": "string"}},
+    "missing_required_arms": {"type": "array", "items": {"type": "string"}},
+    "loaded_arm_count": {"type": "integer", "minimum": 0},
+    "overall_identity_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+    "fit_protocol": {"type": "object"},
+    "prerequisite": {"type": "object"},
+    "integrity": {"type": "object"}
+  }
+}

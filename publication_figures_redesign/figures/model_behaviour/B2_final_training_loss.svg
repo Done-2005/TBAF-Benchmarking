@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" role="img" aria-label="Figure B2. Final Training Loss by Arm">
+<defs><style>text{font-family:"Times New Roman",Times,Georgia,serif;fill:#1a1a1a} .mono{font-family:Consolas,"Courier New",monospace}</style></defs>
+<rect width="1100" height="700" fill="#ffffff"/>
+<title>Figure B2. Final Training Loss by Arm</title>
+<desc>Final checkpoint at step 2441; per-seed values and mean ± population std (descriptive only)</desc>
+<text x="550.0" y="34" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Figure B2. Final Training Loss by Arm</text>
+<text x="550.0" y="58" font-size="12" text-anchor="middle" fill="#444" font-weight="normal" font-style="italic">Final checkpoint at step 2441; per-seed values and mean ± population std (descriptive only)</text>
+<line x1="95" y1="550.0" x2="790" y2="550.0" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="554.0" font-size="11" text-anchor="end" fill="#444" font-weight="normal">-0.002</text>
+<line x1="95" y1="474.1666666666667" x2="790" y2="474.1666666666667" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="478.1666666666667" font-size="11" text-anchor="end" fill="#444" font-weight="normal">0.010</text>
+<line x1="95" y1="398.3333333333333" x2="790" y2="398.3333333333333" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="402.3333333333333" font-size="11" text-anchor="end" fill="#444" font-weight="normal">0.021</text>
+<line x1="95" y1="322.5" x2="790" y2="322.5" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="326.5" font-size="11" text-anchor="end" fill="#444" font-weight="normal">0.033</text>
+<line x1="95" y1="246.66666666666669" x2="790" y2="246.66666666666669" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="250.66666666666669" font-size="11" text-anchor="end" fill="#444" font-weight="normal">0.045</text>
+<line x1="95" y1="170.83333333333337" x2="790" y2="170.83333333333337" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="174.83333333333337" font-size="11" text-anchor="end" fill="#444" font-weight="normal">0.056</text>
+<line x1="95" y1="95.0" x2="790" y2="95.0" stroke="#d9d9d9" stroke-width="0.8" stroke-dasharray="4,3" stroke-opacity="1"/>
+<text x="85" y="99.0" font-size="11" text-anchor="end" fill="#444" font-weight="normal">0.068</text>
+<line x1="95" y1="95" x2="95" y2="550" stroke="#333" stroke-width="1" stroke-opacity="1"/>
+<line x1="95" y1="550" x2="790" y2="550" stroke="#333" stroke-width="1" stroke-opacity="1"/>
+<text x="28" y="322.5" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" transform="rotate(-90 28 322.5)">Final training loss (objective value, per arm token stream)</text>
+<rect x="103.0" y="95" width="157.75" height="455" fill="#fafafa" stroke="none" stroke-width="1" fill-opacity="1" rx="0"/>
+<line x1="181.875" y1="186.99328228644862" x2="181.875" y2="158.98066736257374" stroke="#1b4f72" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="174.875" y1="186.99328228644862" x2="188.875" y2="186.99328228644862" stroke="#1b4f72" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="174.875" y1="158.98066736257374" x2="188.875" y2="158.98066736257374" stroke="#1b4f72" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="167.875" y1="172.9869748245112" x2="195.875" y2="172.9869748245112" stroke="#1b4f72" stroke-width="2.8" stroke-opacity="1"/>
+<circle cx="165.875" cy="174.28520907181087" r="5.5" fill="#1b4f72" stroke="#333" stroke-width="0.6" fill-opacity="0.9"/>
+<rect x="176.375" y="183.95512716642855" width="11.0" height="11.0" fill="#1b4f72" stroke="#333" stroke-width="0.6" fill-opacity="0.9" rx="0"/>
+<polygon points="197.875,149.7205882352941 203.375,155.2205882352941 197.875,160.7205882352941 192.375,155.2205882352941" fill="#1b4f72" fill-opacity="0.9" stroke="#333" stroke-width="0.6"/>
+<text x="181.875" y="578" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">RTF (pub. 0.2.1)</text>
+<text x="181.875" y="596" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">mean=0.056  std=0.002</text>
+<rect x="276.75" y="95" width="157.75" height="455" fill="#fafafa" stroke="none" stroke-width="1" fill-opacity="1" rx="0"/>
+<line x1="355.625" y1="487.29181268381393" x2="355.625" y2="444.6525895646648" stroke="#922b21" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="348.625" y1="487.29181268381393" x2="362.625" y2="487.29181268381393" stroke="#922b21" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="348.625" y1="444.6525895646648" x2="362.625" y2="444.6525895646648" stroke="#922b21" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="341.625" y1="465.9722011242394" x2="369.625" y2="465.9722011242394" stroke="#922b21" stroke-width="2.8" stroke-opacity="1"/>
+<circle cx="339.625" cy="487.76068643675876" r="5.5" fill="#922b21" stroke="#333" stroke-width="0.6" fill-opacity="0.9"/>
+<rect x="350.125" y="431.52982320650983" width="11.0" height="11.0" fill="#922b21" stroke="#333" stroke-width="0.6" fill-opacity="0.9" rx="0"/>
+<polygon points="371.625,467.62609372944956 377.125,473.12609372944956 371.625,478.62609372944956 366.125,473.12609372944956" fill="#922b21" fill-opacity="0.9" stroke="#333" stroke-width="0.6"/>
+<text x="355.625" y="578" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">AWW candidate</text>
+<text x="355.625" y="596" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">mean=0.011  std=0.003</text>
+<rect x="450.5" y="95" width="157.75" height="455" fill="#fafafa" stroke="none" stroke-width="1" fill-opacity="1" rx="0"/>
+<line x1="529.375" y1="489.2826071886147" x2="529.375" y2="483.9226294782168" stroke="#b9770e" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="522.375" y1="489.2826071886147" x2="536.375" y2="489.2826071886147" stroke="#b9770e" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="522.375" y1="483.9226294782168" x2="536.375" y2="483.9226294782168" stroke="#b9770e" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="515.375" y1="486.60261833341576" x2="543.375" y2="486.60261833341576" stroke="#b9770e" stroke-width="2.8" stroke-opacity="1"/>
+<circle cx="513.375" cy="489.77941176470586" r="5.5" fill="#b9770e" stroke="#333" stroke-width="0.6" fill-opacity="0.9"/>
+<rect x="523.875" y="477.72411044324275" width="11.0" height="11.0" fill="#b9770e" stroke="#333" stroke-width="0.6" fill-opacity="0.9" rx="0"/>
+<polygon points="545.375,481.3043327922986 550.875,486.8043327922986 545.375,492.3043327922986 539.875,486.8043327922986" fill="#b9770e" fill-opacity="0.9" stroke="#333" stroke-width="0.6"/>
+<text x="529.375" y="578" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">BPE reference</text>
+<text x="529.375" y="596" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">mean=0.008  std=0.000</text>
+<rect x="624.25" y="95" width="157.75" height="455" fill="#fafafa" stroke="none" stroke-width="1" fill-opacity="1" rx="0"/>
+<line x1="703.125" y1="451.35503794945004" x2="703.125" y2="450.9608946572735" stroke="#1e8449" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="696.125" y1="451.35503794945004" x2="710.125" y2="451.35503794945004" stroke="#1e8449" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="696.125" y1="450.9608946572735" x2="710.125" y2="450.9608946572735" stroke="#1e8449" stroke-width="1.8" stroke-opacity="1"/>
+<line x1="689.125" y1="451.1579663033618" x2="717.125" y2="451.1579663033618" stroke="#1e8449" stroke-width="2.8" stroke-opacity="1"/>
+<circle cx="687.125" cy="451.2045488194192" r="5.5" fill="#1e8449" stroke="#333" stroke-width="0.6" fill-opacity="0.9"/>
+<rect x="697.625" y="445.39670781558027" width="11.0" height="11.0" fill="#1e8449" stroke="#333" stroke-width="0.6" fill-opacity="0.9" rx="0"/>
+<polygon points="719.125,445.8726422750859 724.625,451.3726422750859 719.125,456.8726422750859 713.625,451.3726422750859" fill="#1e8449" fill-opacity="0.9" stroke="#333" stroke-width="0.6"/>
+<text x="703.125" y="578" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">Char reference</text>
+<text x="703.125" y="596" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">mean=0.013  std=0.000</text>
+<rect x="805" y="95" width="260" height="214" fill="#fcfcfc" stroke="#ccc" stroke-width="0.8" fill-opacity="1" rx="0"/>
+<text x="815" y="110" font-size="11" text-anchor="start" fill="#222" font-weight="bold">Arms</text>
+<line x1="815" y1="126" x2="833" y2="126" stroke="#1b4f72" stroke-width="2.2" stroke-opacity="1"/>
+<circle cx="824" cy="126" r="4" fill="#1b4f72" stroke="#fff" stroke-width="0.8" fill-opacity="0.95"/>
+<text x="839" y="130" font-size="10" text-anchor="start" fill="#333" font-weight="normal">RTF (pub. 0.2.1)</text>
+<line x1="815" y1="148" x2="833" y2="148" stroke="#922b21" stroke-width="2.2" stroke-dasharray="6,3" stroke-opacity="1"/>
+<polygon points="824,144 828,148 824,152 820,148" fill="#922b21" fill-opacity="0.95" stroke="#fff" stroke-width="0.8"/>
+<text x="839" y="152" font-size="10" text-anchor="start" fill="#333" font-weight="normal">AWW candidate</text>
+<line x1="815" y1="170" x2="833" y2="170" stroke="#b9770e" stroke-width="2.2" stroke-dasharray="3,2" stroke-opacity="1"/>
+<rect x="820" y="166" width="8" height="8" fill="#b9770e" stroke="#fff" stroke-width="0.8" fill-opacity="0.95" rx="0"/>
+<text x="839" y="174" font-size="10" text-anchor="start" fill="#333" font-weight="normal">BPE reference</text>
+<line x1="815" y1="192" x2="833" y2="192" stroke="#1e8449" stroke-width="2.2" stroke-dasharray="8,3,2,3" stroke-opacity="1"/>
+<polygon points="824,188 828,195.4 820,195.4" fill="#1e8449" fill-opacity="0.95"/>
+<text x="839" y="196" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Char reference</text>
+<text x="815" y="232" font-size="11" text-anchor="start" fill="#222" font-weight="bold">Seed markers</text>
+<circle cx="824" cy="248" r="4.5" fill="#666" stroke="#333" stroke-width="0.8" fill-opacity="0.9"/>
+<text x="839" y="252" font-size="10" text-anchor="start" fill="#333" font-weight="normal">20261213</text>
+<rect x="819.5" y="265.5" width="9.0" height="9.0" fill="#666" stroke="#333" stroke-width="0.8" fill-opacity="0.9" rx="0"/>
+<text x="839" y="274" font-size="10" text-anchor="start" fill="#333" font-weight="normal">20261214</text>
+<polygon points="824,287.5 828.5,292 824,296.5 819.5,292" fill="#666" fill-opacity="0.9" stroke="#333" stroke-width="0.8"/>
+<text x="839" y="296" font-size="10" text-anchor="start" fill="#333" font-weight="normal">20261215</text>
+<line x1="815" y1="314" x2="833" y2="314" stroke="#555" stroke-width="2.5" stroke-opacity="1"/>
+<text x="839" y="318" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Mean ± pop. std (n=3)</text>
+<text x="95" y="608" font-size="9" text-anchor="start" fill="#555" font-weight="normal">n=3 seeds/arm (20261213, 20261214, 20261215). Error bars = population std (ddof=0). Descriptive only; no significance test.</text>
+<text x="95" y="623" font-size="9" text-anchor="start" fill="#555" font-weight="normal">Loss is measured on each arm’s own tokenized training stream; not a cross-tokenizer source-text quality ranking.</text>
+<text x="95" y="638" font-size="9" text-anchor="start" fill="#555" font-weight="normal">Locked: 36-word model windows (train 267/val 34/test 34); tokenizer fit on canonical 32-word train docs (300 docs, feae52ee...). Config 1c1c2308...</text>
+<text x="95" y="653" font-size="9" text-anchor="start" fill="#555" font-weight="normal">No winner/superiority claim.</text>
+<text x="70" y="682" font-size="9" text-anchor="start" fill="#555" font-weight="normal">Hardware: NVIDIA GeForce RTX 3050 6GB Laptop GPU (CUDA 12.6, PyTorch 2.13.0+cu126) | Config: TBAF-PREREG-LOCK-001 (1c1c2308...), 36-word model windows, 2441 steps, AdamW+cosine | n=3 seeds/arm (20261213/14/15)</text>
+</svg>

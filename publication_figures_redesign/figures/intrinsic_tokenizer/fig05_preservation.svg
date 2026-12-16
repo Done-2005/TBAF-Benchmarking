@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="145.0mm" viewBox="0 0 1800 1450" role="img" aria-labelledby="t d">
+<title id="t">Figure 5. Round-trip and surface preservation</title>
+<desc id="d">Round-trip and surface preservation. Panel A: documents reconstructed exactly (%), axis capped at 100%. RTF is NOT SUPPORTED, not 0%. Panel B: word multiset F1, character multiset F1 and character sequence similarity (%).</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F05&quot;, &quot;F06&quot;, &quot;M04&quot;], &quot;desc&quot;: &quot;Round-trip and surface preservation. Panel A: documents reconstructed exactly (%), axis capped at 100%. RTF is NOT SUPPORTED, not 0%. Panel B: word multiset F1, character multiset F1 and character sequence similarity (%).&quot;, &quot;figure_id&quot;: &quot;fig05_preservation&quot;, &quot;figure_number&quot;: 5, &quot;limitations&quot;: [&quot;RTF decode returns typed atom symbols, so exact source-text round trip is not a declared capability.&quot;, &quot;Word-form preservation for compositional tokenizers is not the same construct as for word-atom vocabularies.&quot;], &quot;measurement_basis&quot;: &quot;Basis: tokenizer-intrinsic measurement on the frozen test split; not a host-timing result.&quot;, &quot;metric&quot;: &quot;Exact source-text round trip; word multiset F1; character multiset F1; character sequence similarity.&quot;, &quot;sample&quot;: &quot;38 test documents per arm.&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/intrinsic/tokenizer_quality.json&quot;, &quot;sha256&quot;: &quot;52a560ccf36fb33788328416502316ca05a51efbc8b851ac36290b6af585082b&quot;}], &quot;title&quot;: &quot;Round-trip and surface preservation&quot;, &quot;transformations&quot;: [&quot;Rates and F1 scores are multiplied by 100 and plotted on a 0-100% axis; no axis exceeds 100%.&quot;, &quot;RTF exact round trip is drawn as a hatched NOT SUPPORTED slot with no bar, never as zero.&quot;, &quot;RTF word/character metrics use the sealed derived value-only surface basis, not the declared contract.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1450" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 5.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Round-trip and surface preservation</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">38 test documents per arm.</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: tokenizer-intrinsic measurement on the frozen test split; not a host-timing result.</text>
+<line x1="45.00" y1="1192.91" x2="1750.00" y2="1192.91" stroke="#d0d0d0" stroke-width="0.80"/>
+<line x1="250.00" y1="1136.91" x2="870.00" y2="1136.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="949.53" x2="870.00" y2="949.53" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="762.14" x2="870.00" y2="762.14" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="574.76" x2="870.00" y2="574.76" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="387.38" x2="870.00" y2="387.38" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="200.00" x2="870.00" y2="200.00" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="200.00" x2="870.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="250.00" y1="200.00" x2="250.00" y2="1136.91" stroke="#333333" stroke-width="1.10"/>
+<line x1="246.00" y1="1136.91" x2="250.00" y2="1136.91" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="1145.64" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">0</text>
+<line x1="246.00" y1="949.53" x2="250.00" y2="949.53" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="958.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">20</text>
+<line x1="246.00" y1="762.14" x2="250.00" y2="762.14" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="770.88" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">40</text>
+<line x1="246.00" y1="574.76" x2="250.00" y2="574.76" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="583.49" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">60</text>
+<line x1="246.00" y1="387.38" x2="250.00" y2="387.38" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="396.11" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">80</text>
+<line x1="246.00" y1="200.00" x2="250.00" y2="200.00" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="208.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">100</text>
+<text x="171.96" y="668.45" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90.00 171.96 668.45)">documents reconstructed exactly (%)</text>
+<line x1="316.86" y1="1136.91" x2="316.86" y2="1140.91" stroke="#333333" stroke-width="1.00"/>
+<text x="316.86" y="1152.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="316.86" y="1179.38" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">published</text>
+<line x1="438.43" y1="1136.91" x2="438.43" y2="1140.91" stroke="#333333" stroke-width="1.00"/>
+<text x="438.43" y="1152.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="438.43" y="1179.38" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">candidate</text>
+<line x1="560.00" y1="1136.91" x2="560.00" y2="1140.91" stroke="#333333" stroke-width="1.00"/>
+<text x="560.00" y="1152.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">AWW</text>
+<text x="560.00" y="1179.38" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">atom</text>
+<line x1="681.57" y1="1136.91" x2="681.57" y2="1140.91" stroke="#333333" stroke-width="1.00"/>
+<text x="681.57" y="1152.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">BPE</text>
+<text x="681.57" y="1179.38" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<line x1="803.14" y1="1136.91" x2="803.14" y2="1140.91" stroke="#333333" stroke-width="1.00"/>
+<text x="803.14" y="1152.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">Char</text>
+<text x="803.14" y="1179.38" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<rect x="284.04" y="940.16" width="65.65" height="196.75" fill="#fdf1ec" stroke="#D55E00" stroke-width="1.00" stroke-dasharray="4,3"/>
+<text x="316.86" y="1052.59" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#D55E00" text-anchor="middle" font-weight="bold">NOT</text>
+<text x="316.86" y="1075.50" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#D55E00" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<rect x="405.61" y="940.16" width="65.65" height="196.75" fill="#fdf1ec" stroke="#D55E00" stroke-width="1.00" stroke-dasharray="4,3"/>
+<text x="438.43" y="1052.59" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#D55E00" text-anchor="middle" font-weight="bold">NOT</text>
+<text x="438.43" y="1075.50" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#D55E00" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<rect x="528.39" y="1136.91" width="63.22" height="0.00" fill="#009E73"/>
+<text x="560.00" y="1129.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">0.00%</text>
+<rect x="649.96" y="200.00" width="63.22" height="936.91" fill="#D55E00"/>
+<text x="681.57" y="193.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">100.00%</text>
+<rect x="771.53" y="224.66" width="63.22" height="912.25" fill="#CC79A7"/>
+<text x="803.14" y="217.66" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">97.37%</text>
+<text x="250.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">A. Exact source-text round trip</text>
+<text x="250.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">100% axis; hatched slot = no declared contract,</text>
+<text x="250.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">never 0%</text>
+<line x1="1120.00" y1="200.00" x2="1120.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1246.00" y1="200.00" x2="1246.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1372.00" y1="200.00" x2="1372.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1498.00" y1="200.00" x2="1498.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1624.00" y1="200.00" x2="1624.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1750.00" y1="200.00" x2="1750.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1120.00" y1="200.00" x2="1750.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="1120.00" y1="200.00" x2="1120.00" y2="1088.91" stroke="#333333" stroke-width="1.10"/>
+<line x1="1120.00" y1="1088.91" x2="1120.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1120.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0</text>
+<line x1="1246.00" y1="1088.91" x2="1246.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1246.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">20</text>
+<line x1="1372.00" y1="1088.91" x2="1372.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1372.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">40</text>
+<line x1="1498.00" y1="1088.91" x2="1498.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1498.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">60</text>
+<line x1="1624.00" y1="1088.91" x2="1624.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1624.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">80</text>
+<line x1="1750.00" y1="1088.91" x2="1750.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1750.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">100</text>
+<text x="1435.00" y="1130.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle">score (%)</text>
+<text x="1110.00" y="302.42" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="1110.00" y="327.80" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">published</text>
+<text x="1110.00" y="476.72" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="1110.00" y="502.09" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">candidate</text>
+<text x="1110.00" y="651.02" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">AWW</text>
+<text x="1110.00" y="676.39" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">atom</text>
+<text x="1110.00" y="825.31" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">BPE</text>
+<text x="1110.00" y="850.68" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">reference</text>
+<text x="1110.00" y="999.61" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">Char</text>
+<text x="1110.00" y="1024.98" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="end">reference</text>
+<rect x="1120.00" y="235.73" width="360.62" height="29.63" fill="#0072B2"/>
+<text x="1484.62" y="252.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#1a1a1a" text-anchor="start">0.572</text>
+<rect x="1120.00" y="281.05" width="502.56" height="29.63" fill="#009E73"/>
+<rect x="1120.00" y="326.36" width="495.18" height="29.63" fill="#E69F00"/>
+<text x="1755.00" y="298.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#D55E00" text-anchor="start">†</text>
+<rect x="1120.00" y="410.03" width="360.62" height="29.63" fill="#0072B2"/>
+<text x="1484.62" y="426.84" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#1a1a1a" text-anchor="start">0.572</text>
+<rect x="1120.00" y="455.34" width="502.56" height="29.63" fill="#009E73"/>
+<rect x="1120.00" y="500.66" width="495.18" height="29.63" fill="#E69F00"/>
+<text x="1755.00" y="472.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#D55E00" text-anchor="start">†</text>
+<rect x="1120.00" y="584.32" width="467.32" height="29.63" fill="#0072B2"/>
+<text x="1591.32" y="601.14" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#1a1a1a" text-anchor="start">0.742</text>
+<rect x="1120.00" y="629.64" width="475.41" height="29.63" fill="#009E73"/>
+<rect x="1120.00" y="674.96" width="471.52" height="29.63" fill="#E69F00"/>
+<rect x="1120.00" y="758.62" width="630.00" height="29.63" fill="#0072B2"/>
+<text x="1746.00" y="775.43" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#ffffff" text-anchor="end">1.000</text>
+<rect x="1120.00" y="803.93" width="630.00" height="29.63" fill="#009E73"/>
+<rect x="1120.00" y="849.25" width="630.00" height="29.63" fill="#E69F00"/>
+<rect x="1120.00" y="932.91" width="629.48" height="29.63" fill="#0072B2"/>
+<text x="1745.48" y="949.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#ffffff" text-anchor="end">0.999</text>
+<rect x="1120.00" y="978.23" width="629.91" height="29.63" fill="#009E73"/>
+<rect x="1120.00" y="1023.55" width="629.91" height="29.63" fill="#E69F00"/>
+<rect x="1120.00" y="1138.92" width="9.00" height="17.99" fill="#0072B2"/>
+<text x="1132.00" y="1156.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="start">word F1</text>
+<rect x="1241.94" y="1138.92" width="9.00" height="17.99" fill="#009E73"/>
+<text x="1253.94" y="1156.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="start">char F1</text>
+<rect x="1363.87" y="1138.92" width="9.00" height="17.99" fill="#E69F00"/>
+<text x="1375.87" y="1156.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="start">char sequence</text>
+<text x="1120.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">B. Word and character preservation</text>
+<text x="1120.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">bars, 0-100%: word multiset F1, character</text>
+<text x="1120.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">multiset F1, character sequence similarity</text>
+<text x="45.00" y="1202.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Panel A: documents reconstructed exactly (%), axis capped at 100%. RTF is NOT SUPPORTED, not 0%. Panel B: word multiset</text>
+<text x="45.00" y="1232.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">F1, character multiset F1 and character sequence similarity (%).</text>
+<text x="45.00" y="1268.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">RTF character metrics are derived from value-only surface text with structural atoms omitted; they are not the declared</text>
+<text x="45.00" y="1298.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">RTF decode contract. The dagger (†) marks those derived RTF rows.</text>
+<text x="45.00" y="1340.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1423.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: tokenizer_quality.json (52a560cc)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1441.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

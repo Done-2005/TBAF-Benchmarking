@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.model_behavior_config.v1",
+  "title": "TBAF model-behaviour workstream configuration (interface only)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "study_id",
+    "authorization",
+    "dataset_identity",
+    "model_identity",
+    "training",
+    "evaluation",
+    "evidence_directory",
+    "minimum_seeds"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.model_behavior_config.v1"},
+    "study_id": {"type": "string", "minLength": 1},
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["training_authorized", "authorized_by", "authorization_reference", "training_status"],
+      "properties": {
+        "training_authorized": {"type": "boolean"},
+        "authorized_by": {"type": "string"},
+        "authorization_reference": {"type": "string"},
+        "training_status": {"type": "string"}
+      }
+    },
+    "dataset_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dataset_id", "manifest_path", "manifest_sha256"],
+      "properties": {
+        "dataset_id": {"type": "string"},
+        "manifest_path": {"type": "string"},
+        "manifest_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"}
+      }
+    },
+    "model_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["architecture", "parameter_count", "tokenizer_arm_id", "tokenizer_identity_sha256"],
+      "properties": {
+        "architecture": {"type": "string"},
+        "parameter_count": {"type": "integer", "minimum": 1},
+        "tokenizer_arm_id": {"type": "string"},
+        "tokenizer_identity_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"}
+      }
+    },
+    "training": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "compute", "objective", "seeds"],
+      "properties": {
+        "status": {"type": "string"},
+        "compute": {"type": "string"},
+        "objective": {"type": "string"},
+        "seeds": {"type": "array", "minItems": 3, "items": {"type": "integer"}}
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tasks", "metrics", "splits"],
+      "properties": {
+        "tasks": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "metrics": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "splits": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "evidence_directory": {"type": "string", "minLength": 1},
+    "minimum_seeds": {"type": "integer", "minimum": 3}
+  }
+}

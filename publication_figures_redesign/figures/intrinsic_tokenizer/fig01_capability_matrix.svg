@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="155.0mm" viewBox="0 0 1800 1550" role="img" aria-labelledby="t d">
+<title id="t">Figure 1. Capability and missing-value matrix by tokenizer identity</title>
+<desc id="d">Capability and missing-value matrix by tokenizer identity. NOT SUPPORTED = the adapter declares no such contract (RTF source-text round trip). NOT MEASURED = the contract exists or is relevant but no value was produced. NOT APPLICABLE = the metric is undefined for that tokenizer class, not zero.</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F12&quot;], &quot;desc&quot;: &quot;Capability and missing-value matrix by tokenizer identity. NOT SUPPORTED = the adapter declares no such contract (RTF source-text round trip). NOT MEASURED = the contract exists or is relevant but no value was produced. NOT APPLICABLE = the metric is undefined for that tokenizer class, not zero.&quot;, &quot;figure_id&quot;: &quot;fig01_capability_matrix&quot;, &quot;figure_number&quot;: 1, &quot;limitations&quot;: [&quot;A capability cell reports the adapter contract, not an implementation quality judgement.&quot;, &quot;NOT SUPPORTED, NOT MEASURED and NOT APPLICABLE are distinct states and are not zero.&quot;], &quot;measurement_basis&quot;: &quot;Basis: declared contracts plus sealed test-split measurements; no timing.&quot;, &quot;metric&quot;: &quot;Declared and measured capability states per arm on the test split.&quot;, &quot;sample&quot;: &quot;38 test documents per arm; capability states from the sealed identity and intrinsic documents.&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/intrinsic/tokenizer_quality.json&quot;, &quot;sha256&quot;: &quot;52a560ccf36fb33788328416502316ca05a51efbc8b851ac36290b6af585082b&quot;}, {&quot;path&quot;: &quot;evidence/tokenizer_identity/tokenizer_identity.json&quot;, &quot;sha256&quot;: &quot;3c57b0fcd8f7f6ecdb47948d8893f5d0afe5df61792e465f85e9a3e7481724f7&quot;}, {&quot;path&quot;: &quot;evidence/robustness/robustness.json&quot;, &quot;sha256&quot;: &quot;3f49c3fed21651e4a4d98338779c65fe76142222d60e327210fce8ad23657b4b&quot;}], &quot;title&quot;: &quot;Capability and missing-value matrix by tokenizer identity&quot;, &quot;transformations&quot;: [&quot;Cell text combines the sealed status with the sealed value where one exists.&quot;, &quot;MEASURED_BY_CONSTRUCTION is printed in full; no cell label is abbreviated or clipped.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1550" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 1.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Capability and missing-value matrix by tokenizer identity</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">38 test documents per arm; capability states from the sealed identity and intrinsic documents.</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: declared contracts plus sealed test-split measurements; no timing.</text>
+<line x1="45.00" y1="1292.91" x2="1750.00" y2="1292.91" stroke="#d0d0d0" stroke-width="0.80"/>
+<rect x="45.00" y="132.00" width="16.00" height="11.00" fill="#0072B2" rx="1.00"/>
+<text x="67.00" y="141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">MEASURED</text>
+<rect x="180.49" y="132.00" width="16.00" height="11.00" fill="#D55E00" rx="1.00"/>
+<text x="202.49" y="141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">NOT SUPPORTED</text>
+<rect x="379.42" y="132.00" width="16.00" height="11.00" fill="#8c8c8c" rx="1.00"/>
+<text x="401.42" y="141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">NOT MEASURED</text>
+<rect x="565.66" y="132.00" width="16.00" height="11.00" fill="#a6a6a6" rx="1.00"/>
+<text x="587.66" y="141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">NOT APPLICABLE</text>
+<text x="45.00" y="160.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#5c5c5c" text-anchor="start">Three distinct non-values are kept apart: not supported (no contract), not measured (no value produced), not applicable (undefined for the</text>
+<text x="45.00" y="187.62" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#5c5c5c" text-anchor="start">class).</text>
+<text x="45.00" y="222.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.99" fill="#5c5c5c" text-anchor="start" font-weight="bold">Capability / metric</text>
+<text x="485.50" y="208.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle" font-weight="bold">RTF</text>
+<text x="485.50" y="236.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle">published</text>
+<text x="766.50" y="208.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle" font-weight="bold">RTF</text>
+<text x="766.50" y="236.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle">candidate</text>
+<text x="1047.50" y="208.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle" font-weight="bold">AWW</text>
+<text x="1047.50" y="236.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle">atom</text>
+<text x="1328.50" y="208.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle" font-weight="bold">BPE</text>
+<text x="1328.50" y="236.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle">reference</text>
+<text x="1609.50" y="208.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Char</text>
+<text x="1609.50" y="236.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="middle">reference</text>
+<line x1="45.00" y1="248.00" x2="1750.00" y2="248.00" stroke="#333333" stroke-width="0.90"/>
+<text x="49.00" y="309.35" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Load / save artifact</text>
+<rect x="347.00" y="260.00" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="260.00" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="485.50" y="304.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="485.50" y="329.07" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">load + save</text>
+<rect x="628.00" y="260.00" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="260.00" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="766.50" y="304.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="766.50" y="329.07" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">load + save</text>
+<rect x="909.00" y="260.00" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="260.00" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="304.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1047.50" y="329.07" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">load + save</text>
+<rect x="1190.00" y="260.00" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="260.00" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="304.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1328.50" y="329.07" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">load + save</text>
+<rect x="1471.00" y="260.00" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="260.00" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1609.50" y="304.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1609.50" y="329.07" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">load + save</text>
+<rect x="45.00" y="357.49" width="1705.00" height="101.49" fill="#fafafa"/>
+<text x="49.00" y="410.84" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Encode</text>
+<rect x="347.00" y="361.49" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="361.49" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="485.50" y="406.24" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="485.50" y="430.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text input</text>
+<rect x="628.00" y="361.49" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="361.49" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="766.50" y="406.24" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="766.50" y="430.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text input</text>
+<rect x="909.00" y="361.49" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="361.49" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="406.24" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1047.50" y="430.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text input</text>
+<rect x="1190.00" y="361.49" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="361.49" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="406.24" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1328.50" y="430.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text input</text>
+<rect x="1471.00" y="361.49" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="361.49" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1609.50" y="406.24" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1609.50" y="430.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text input</text>
+<text x="49.00" y="512.33" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Decode</text>
+<rect x="347.00" y="462.98" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="462.98" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="485.50" y="507.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="485.50" y="532.06" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">atom symbols</text>
+<rect x="628.00" y="462.98" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="462.98" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="766.50" y="507.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="766.50" y="532.06" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">atom symbols</text>
+<rect x="909.00" y="462.98" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="462.98" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="507.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1047.50" y="532.06" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text</text>
+<rect x="1190.00" y="462.98" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="462.98" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="507.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1328.50" y="532.06" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text</text>
+<rect x="1471.00" y="462.98" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="462.98" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1609.50" y="507.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1609.50" y="532.06" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">text</text>
+<rect x="45.00" y="560.47" width="1705.00" height="101.49" fill="#fafafa"/>
+<text x="49.00" y="613.82" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Source-text round trip</text>
+<rect x="347.00" y="564.47" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="564.47" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="485.50" y="609.22" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="485.50" y="633.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">declared atom decode</text>
+<rect x="628.00" y="564.47" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="564.47" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="766.50" y="609.22" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="766.50" y="633.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">declared atom decode</text>
+<rect x="909.00" y="564.47" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="564.47" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="609.22" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1047.50" y="633.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">0.00% exact (0/38)</text>
+<rect x="1190.00" y="564.47" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="564.47" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="609.22" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1328.50" y="633.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">100.00% exact (38/38)</text>
+<rect x="1471.00" y="564.47" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="564.47" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1609.50" y="609.22" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1609.50" y="633.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">97.37% exact (37/38)</text>
+<text x="49.00" y="715.31" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Unknown-token rate</text>
+<rect x="347.00" y="665.96" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="665.96" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="485.50" y="710.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="485.50" y="735.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">7.08% of tokens</text>
+<rect x="628.00" y="665.96" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="665.96" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="766.50" y="710.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="766.50" y="735.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">7.08% of tokens</text>
+<rect x="909.00" y="665.96" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="665.96" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="710.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1047.50" y="735.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">25.1% of tokens</text>
+<rect x="1190.00" y="665.96" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="665.96" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="710.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1328.50" y="735.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">0% of tokens</text>
+<rect x="1471.00" y="665.96" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="665.96" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1609.50" y="710.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1609.50" y="735.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">0.0149% of tokens</text>
+<rect x="45.00" y="763.45" width="1705.00" height="101.49" fill="#fafafa"/>
+<text x="49.00" y="816.80" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Source-word OOV</text>
+<rect x="347.00" y="767.45" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="767.45" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="485.50" y="812.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="485.50" y="836.53" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="628.00" y="767.45" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="767.45" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="766.50" y="812.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="766.50" y="836.53" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="909.00" y="767.45" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="767.45" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="812.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1047.50" y="836.53" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">45.1% of types</text>
+<rect x="1190.00" y="767.45" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="767.45" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="1328.50" y="812.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="1328.50" y="836.53" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="1471.00" y="767.45" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="767.45" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="1609.50" y="812.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="1609.50" y="836.53" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<text x="49.00" y="918.29" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Word-form coverage</text>
+<rect x="347.00" y="868.94" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="868.94" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="485.50" y="913.69" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="485.50" y="938.02" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="628.00" y="868.94" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="868.94" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="766.50" y="913.69" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="766.50" y="938.02" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="909.00" y="868.94" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="868.94" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1047.50" y="913.69" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1047.50" y="938.02" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">54.9%</text>
+<rect x="1190.00" y="868.94" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="868.94" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="1328.50" y="913.69" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="1328.50" y="938.02" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="1471.00" y="868.94" width="277.00" height="93.49" fill="#f4f4f4" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="868.94" width="4.00" height="93.49" fill="#a6a6a6"/>
+<text x="1609.50" y="913.69" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT APPLICABLE</text>
+<text x="1609.50" y="938.02" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="45.00" y="966.44" width="1705.00" height="101.49" fill="#fafafa"/>
+<text x="49.00" y="1019.78" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Byte coverage</text>
+<rect x="347.00" y="970.44" width="277.00" height="93.49" fill="#f0f0f0" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="970.44" width="4.00" height="93.49" fill="#8c8c8c"/>
+<text x="485.50" y="1015.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT MEASURED</text>
+<text x="485.50" y="1039.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="628.00" y="970.44" width="277.00" height="93.49" fill="#f0f0f0" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="970.44" width="4.00" height="93.49" fill="#8c8c8c"/>
+<text x="766.50" y="1015.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT MEASURED</text>
+<text x="766.50" y="1039.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="909.00" y="970.44" width="277.00" height="93.49" fill="#f0f0f0" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="970.44" width="4.00" height="93.49" fill="#8c8c8c"/>
+<text x="1047.50" y="1015.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT MEASURED</text>
+<text x="1047.50" y="1039.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">undefined</text>
+<rect x="1190.00" y="970.44" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="970.44" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="1015.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="17.64" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED_BY_CONSTRUCTION</text>
+<text x="1328.50" y="1039.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">100%</text>
+<rect x="1471.00" y="970.44" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="970.44" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1609.50" y="1015.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MEASURED</text>
+<text x="1609.50" y="1039.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">100%</text>
+<text x="49.00" y="1121.27" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">OOV report API</text>
+<rect x="347.00" y="1071.93" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="1071.93" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="485.50" y="1116.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="485.50" y="1141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="628.00" y="1071.93" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="1071.93" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="766.50" y="1116.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="766.50" y="1141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="909.00" y="1071.93" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="1071.93" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="1047.50" y="1116.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="1047.50" y="1141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="1190.00" y="1071.93" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="1071.93" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="1328.50" y="1116.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="1328.50" y="1141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="1471.00" y="1071.93" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="1071.93" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="1609.50" y="1116.67" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="1609.50" y="1141.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="45.00" y="1169.42" width="1705.00" height="101.49" fill="#fafafa"/>
+<text x="49.00" y="1222.76" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="start" font-weight="bold">Byte-fallback API</text>
+<rect x="347.00" y="1173.42" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="347.00" y="1173.42" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="485.50" y="1218.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="485.50" y="1242.49" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="628.00" y="1173.42" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="628.00" y="1173.42" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="766.50" y="1218.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="766.50" y="1242.49" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="909.00" y="1173.42" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="909.00" y="1173.42" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="1047.50" y="1218.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="1047.50" y="1242.49" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="1190.00" y="1173.42" width="277.00" height="93.49" fill="#eaf2f8" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1190.00" y="1173.42" width="4.00" height="93.49" fill="#0072B2"/>
+<text x="1328.50" y="1218.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">SUPPORTED</text>
+<text x="1328.50" y="1242.49" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<rect x="1471.00" y="1173.42" width="277.00" height="93.49" fill="#fbeae2" rx="2.00" stroke="#ffffff" stroke-width="1.00"/>
+<rect x="1471.00" y="1173.42" width="4.00" height="93.49" fill="#D55E00"/>
+<text x="1609.50" y="1218.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">NOT SUPPORTED</text>
+<text x="1609.50" y="1242.49" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">adapter API</text>
+<text x="45.00" y="1302.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">NOT SUPPORTED = the adapter declares no such contract (RTF source-text round trip). NOT MEASURED = the contract exists or</text>
+<text x="45.00" y="1332.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">is relevant but no value was produced. NOT APPLICABLE = the metric is undefined for that tokenizer class, not zero.</text>
+<text x="45.00" y="1368.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Cells show MEASURED values where the sealed evidence provides them. MEASURED_BY_CONSTRUCTION means the value is 1.0 by</text>
+<text x="45.00" y="1398.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">construction (BPE byte coverage), not a corpus estimate; every status is printed in full.</text>
+<text x="45.00" y="1440.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1523.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: tokenizer_quality.json (52a560cc); tokenizer_identity.json (3c57b0fc); robustness.json (3f49c3fe)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1541.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

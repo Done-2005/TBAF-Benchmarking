@@ -1,0 +1,43 @@
+{
+  "schema": "tbaf.pubfigs2.source_hashes.v1",
+  "sources": {
+    "RUN_RESULTS": {
+      "path": "<workspace>/TBAF_PHASE4H_CAMPAIGN_EXECUTION_001\\RUN_RESULTS.json",
+      "sha256": "6ed66756aa77c6d7ad45181a451994222242dddcbfa333aa9006c1a04973c506"
+    },
+    "AGGREGATED_DESCRIPTIVE_RESULTS": {
+      "path": "<workspace>/TBAF_PHASE4H_CAMPAIGN_EXECUTION_001\\AGGREGATED_DESCRIPTIVE_RESULTS.json",
+      "sha256": "e67c48e6039b0e052232ed55f01f7ef3d55548aa8b632ad82c3d58ed3fbb9912"
+    },
+    "RESOURCE_ACCOUNTING": {
+      "path": "<workspace>/TBAF_PHASE4H_CAMPAIGN_EXECUTION_001\\RESOURCE_ACCOUNTING.json",
+      "sha256": "c07d43271d1f4441a7efb8638d43565ade987c388578de2df14efcfdc76985aa"
+    },
+    "EXECUTION_START": {
+      "path": "<workspace>/TBAF_PHASE4H_CAMPAIGN_EXECUTION_001\\EXECUTION_START.json",
+      "sha256": "5168e3125a47a4af9f1512966ebf0b458d97ed775f61223b09b98258d3e657f1"
+    },
+    "EXECUTION_ENV": {
+      "path": "<workspace>/TBAF_PHASE4H_CAMPAIGN_EXECUTION_001\\EXECUTION_ENV.json",
+      "sha256": "002c1a95873c0c07090597ef772c2a8d2b10e318200852963235f933dcc6324f"
+    },
+    "INTRINSIC_FIGURE_DATA": {
+      "path": "<workspace>/TBAF_RESEARCH_PAPER_FIGURE_COMPLETION_001\\data\\figure_data.json",
+      "sha256": "35951fe07186883033fb764755bd37533a4bc0f01ee7bc3dc93f1ca0b2fee4f1"
+    }
+  },
+  "intrinsic_original_svg_sha256": {
+    "fig01_capability_matrix.svg": "d36c774b7bb242a9dd8c4a2021944486665431275ca57f391700f7b9358f9c50",
+    "fig02_fertility.svg": "298fd9716571f51c1c828308e410bae7acc4cb44a53e512541f6547b4a728824",
+    "fig03_vocabulary_composition.svg": "1f65692d12ba6eaaece38de7a5eb3188382e403f6b533057c99be3f1cfbb5c12",
+    "fig04_unk_and_oov.svg": "83be3f7dd445d12fc549b1fba8dc5878d601df6eb5aea3d4447cc8acce0fe595",
+    "fig05_preservation.svg": "310816424fc99e5c7389393a7f3cdb78edfd12dad1b2137b7bf375735a86e8f6",
+    "fig06_encode_latency.svg": "05ad17a788d32d89b136e79d9036d4b0cad6b520e16fc73030a262ce19a68453",
+    "fig07_decode_latency.svg": "1c3c9b1a27b373dd7d425a55a57b07aabb340429207acce0776be9c1e92184d6",
+    "fig08_encode_throughput.svg": "fb45d5af0b7715d3049a6a12855458333cc85b34938be74eb21b2a3dc3830bc6",
+    "fig09_length_scaling.svg": "1217422f3db7f15bf80abc3c74ff6ee5d57a6b90e499d374e9915e1697382dd7",
+    "fig10_memory.svg": "72df7a87ad7d0b5cbe87e7837fe99d553e7fa00b3dc025b7f172d4bd92f00e2c",
+    "fig11_robustness.svg": "644206b4c5ab797825a5ff7a851440c823e15a375b7c10a45c4344ac05363607"
+  },
+  "path_sanitization_note": "Absolute local machine paths redacted for publication safety; filenames and SHA-256 hashes preserved."
+}

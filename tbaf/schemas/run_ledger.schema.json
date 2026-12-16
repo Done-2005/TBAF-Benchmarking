@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.run_ledger.v1",
+  "title": "TBAF pipeline run ledger",
+  "type": "object",
+  "required": [
+    "schema",
+    "run_id",
+    "started_at",
+    "finished_at",
+    "status",
+    "command",
+    "stages",
+    "environment",
+    "hardware",
+    "notes",
+    "config_sha256",
+    "code_sha256",
+    "corpus_manifest_sha256",
+    "tokenizer_identity_sha256",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.run_ledger.v1"},
+    "run_id": {"type": "string", "minLength": 1},
+    "started_at": {"type": "string", "minLength": 1},
+    "finished_at": {"type": "string", "minLength": 1},
+    "status": {"enum": ["RUNNING", "COMPLETE", "PARTIAL", "FAILED"]},
+    "command": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status", "started_at", "finished_at", "exit_code"],
+        "properties": {
+          "name": {"type": "string"},
+          "status": {"enum": ["ok", "failed", "skipped"]},
+          "started_at": {"type": "string"},
+          "finished_at": {"type": "string"},
+          "exit_code": {"type": "integer"},
+          "error": {"type": "object"}
+        }
+      }
+    },
+    "environment": {"type": "object"},
+    "hardware": {"type": "object"},
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "config_sha256": {"type": "string", "minLength": 1},
+    "code_sha256": {"type": "string", "minLength": 1},
+    "corpus_manifest_sha256": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "tokenizer_identity_sha256": {
+      "type": ["object", "null"],
+      "required": ["overall_identity_sha256", "per_arm"],
+      "properties": {
+        "overall_identity_sha256": {"type": ["string", "null"]},
+        "per_arm": {"type": "object"}
+      }
+    },
+    "integrity": {"type": "object"}
+  }
+}

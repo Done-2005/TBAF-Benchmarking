@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.acceptance.v1",
+  "title": "TBAF implementation acceptance",
+  "type": "object",
+  "required": [
+    "schema",
+    "verdict",
+    "status",
+    "modules",
+    "tests",
+    "missing_capabilities",
+    "reproducibility",
+    "evidence_integrity",
+    "remaining_work",
+    "generated_at",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.acceptance.v1"},
+    "verdict": {"enum": ["TBAF_IMPLEMENTATION_COMPLETE", "TBAF_IMPLEMENTATION_PARTIAL"]},
+    "status": {"enum": ["COMPLETE", "PARTIAL"]},
+    "modules": {"type": "array", "minItems": 1},
+    "tests": {"type": "object"},
+    "missing_capabilities": {"type": "array"},
+    "reproducibility": {"type": "object"},
+    "evidence_integrity": {"type": "object"},
+    "remaining_work": {"type": "array"},
+    "generated_at": {"type": "string"},
+    "integrity": {"type": "object"}
+  }
+}

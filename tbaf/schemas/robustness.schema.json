@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.robustness.v1",
+  "title": "TBAF robustness evidence",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "probes",
+    "results",
+    "failures",
+    "missing_required_arms",
+    "findings",
+    "finding_count",
+    "notes",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.robustness.v1"},
+    "status": {"enum": ["COMPLETE", "PARTIAL"]},
+    "probes": {"type": "object"},
+    "results": {"type": "object"},
+    "failures": {"type": "array"},
+    "missing_required_arms": {"type": "array"},
+    "findings": {"type": "array", "items": {"type": "string"}},
+    "finding_count": {"type": "integer", "minimum": 0},
+    "notes": {"type": "array"},
+    "integrity": {"type": "object"}
+  }
+}

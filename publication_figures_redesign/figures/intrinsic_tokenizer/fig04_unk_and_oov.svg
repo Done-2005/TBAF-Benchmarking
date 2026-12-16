@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="145.0mm" viewBox="0 0 1800 1450" role="img" aria-labelledby="t d">
+<title id="t">Figure 4. Unknown-token rate and source-word out-of-vocabulary behaviour</title>
+<desc id="d">Unknown-token rate and source-word out-of-vocabulary behaviour. Panel A: emitted UNK IDs as a share of emitted tokens (BPE is exactly 0; the character arm is 0.015%). Panel B: AWW source-word OOV only - 279 of 618 types (45.1%) and 311 of 1200 occurrences (25.9%).</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F04&quot;, &quot;M03&quot;], &quot;desc&quot;: &quot;Unknown-token rate and source-word out-of-vocabulary behaviour. Panel A: emitted UNK IDs as a share of emitted tokens (BPE is exactly 0; the character arm is 0.015%). Panel B: AWW source-word OOV only - 279 of 618 types (45.1%) and 311 of 1200 occurrences (25.9%).&quot;, &quot;figure_id&quot;: &quot;fig04_unk_and_oov&quot;, &quot;figure_number&quot;: 4, &quot;limitations&quot;: [&quot;UNK rate and source-word OOV are different metrics and are not interchangeable.&quot;, &quot;Source-word OOV is undefined (NOT APPLICABLE) for RTF, BPE and character arms and is shown as such, not as zero.&quot;], &quot;measurement_basis&quot;: &quot;Basis: tokenizer-intrinsic measurement on the frozen test split; not a host-timing result.&quot;, &quot;metric&quot;: &quot;Emitted UNK ID share of all tokens; for AWW only, the share of source word types and occurrences unseen at fit time.&quot;, &quot;sample&quot;: &quot;38 test documents, 1200 source words; AWW lexical OOV over 618 unique source types.&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/intrinsic/tokenizer_quality.json&quot;, &quot;sha256&quot;: &quot;52a560ccf36fb33788328416502316ca05a51efbc8b851ac36290b6af585082b&quot;}], &quot;title&quot;: &quot;Unknown-token rate and source-word out-of-vocabulary behaviour&quot;, &quot;transformations&quot;: [&quot;Rates are multiplied by 100 and plotted in percent.&quot;, &quot;AWW unknown types are split into the sealed alphabetic and mixed categories.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1450" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 4.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Unknown-token rate and source-word out-of-vocabulary behaviour</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">38 test documents, 1200 source words; AWW lexical OOV over 618 unique source types.</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: tokenizer-intrinsic measurement on the frozen test split; not a host-timing result.</text>
+<line x1="45.00" y1="1222.71" x2="1750.00" y2="1222.71" stroke="#d0d0d0" stroke-width="0.80"/>
+<line x1="250.00" y1="1152.71" x2="860.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="993.93" x2="860.00" y2="993.93" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="835.14" x2="860.00" y2="835.14" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="676.36" x2="860.00" y2="676.36" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="517.57" x2="860.00" y2="517.57" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="358.79" x2="860.00" y2="358.79" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="200.00" x2="860.00" y2="200.00" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="250.00" y1="200.00" x2="860.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="250.00" y1="200.00" x2="250.00" y2="1152.71" stroke="#333333" stroke-width="1.10"/>
+<line x1="246.00" y1="1152.71" x2="250.00" y2="1152.71" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="1161.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">0</text>
+<line x1="246.00" y1="993.93" x2="250.00" y2="993.93" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="1002.66" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">5</text>
+<line x1="246.00" y1="835.14" x2="250.00" y2="835.14" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="843.87" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">10</text>
+<line x1="246.00" y1="676.36" x2="250.00" y2="676.36" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="685.09" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">15</text>
+<line x1="246.00" y1="517.57" x2="250.00" y2="517.57" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="526.30" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">20</text>
+<line x1="246.00" y1="358.79" x2="250.00" y2="358.79" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="367.52" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">25</text>
+<line x1="246.00" y1="200.00" x2="250.00" y2="200.00" stroke="#333333" stroke-width="1.00"/>
+<text x="243.00" y="208.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="end">30</text>
+<text x="187.31" y="676.36" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90.00 187.31 676.36)">UNK IDs / emitted tokens (%)</text>
+<line x1="315.78" y1="1152.71" x2="315.78" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="315.78" y="1168.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="315.78" y="1195.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">published</text>
+<line x1="435.39" y1="1152.71" x2="435.39" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="435.39" y="1168.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">RTF</text>
+<text x="435.39" y="1195.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">candidate</text>
+<line x1="555.00" y1="1152.71" x2="555.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="555.00" y="1168.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">AWW</text>
+<text x="555.00" y="1195.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">atom</text>
+<line x1="674.61" y1="1152.71" x2="674.61" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="674.61" y="1168.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">BPE</text>
+<text x="674.61" y="1195.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<line x1="794.22" y1="1152.71" x2="794.22" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="794.22" y="1168.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">Char</text>
+<text x="794.22" y="1195.18" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.64" fill="#1a1a1a" text-anchor="middle">reference</text>
+<rect x="283.49" y="927.92" width="64.59" height="224.79" fill="#0072B2"/>
+<text x="315.78" y="920.92" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">7.08%</text>
+<rect x="403.10" y="927.92" width="64.59" height="224.79" fill="#56B4E9"/>
+<text x="435.39" y="920.92" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">7.08%</text>
+<rect x="522.71" y="354.94" width="64.59" height="797.77" fill="#009E73"/>
+<text x="555.00" y="347.94" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="middle">25.12%</text>
+<rect x="642.31" y="1152.71" width="64.59" height="0.00" fill="#D55E00"/>
+<text x="674.61" y="1144.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">0.000%</text>
+<rect x="761.92" y="1152.24" width="64.59" height="0.47" fill="#CC79A7"/>
+<text x="794.22" y="1144.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">0.015%</text>
+<text x="794.22" y="1057.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">0.015%: bar below</text>
+<text x="794.22" y="1078.72" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="middle">visible height</text>
+<text x="250.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">A. Unknown-token rate</text>
+<text x="250.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">all emitted IDs including specials; exact</text>
+<text x="250.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">0.000% for BPE, 0.015% for the character arm</text>
+<line x1="1120.00" y1="200.00" x2="1120.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1225.00" y1="200.00" x2="1225.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1330.00" y1="200.00" x2="1330.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1435.00" y1="200.00" x2="1435.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1540.00" y1="200.00" x2="1540.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1645.00" y1="200.00" x2="1645.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1750.00" y1="200.00" x2="1750.00" y2="1152.71" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1120.00" y1="200.00" x2="1750.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="1120.00" y1="200.00" x2="1120.00" y2="1152.71" stroke="#333333" stroke-width="1.10"/>
+<line x1="1120.00" y1="1152.71" x2="1120.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1120.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0</text>
+<line x1="1225.00" y1="1152.71" x2="1225.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1225.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">10</text>
+<line x1="1330.00" y1="1152.71" x2="1330.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1330.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">20</text>
+<line x1="1435.00" y1="1152.71" x2="1435.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1435.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">30</text>
+<line x1="1540.00" y1="1152.71" x2="1540.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1540.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">40</text>
+<line x1="1645.00" y1="1152.71" x2="1645.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1645.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">50</text>
+<line x1="1750.00" y1="1152.71" x2="1750.00" y2="1156.71" stroke="#333333" stroke-width="1.00"/>
+<text x="1750.00" y="1166.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">60</text>
+<text x="1435.00" y="1194.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle">percent</text>
+<text x="1110.00" y="330.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">unknown source</text>
+<text x="1110.00" y="354.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">types</text>
+<text x="1110.00" y="379.11" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">(279 / 618)</text>
+<rect x="1120.00" y="276.68" width="474.03" height="102.24" fill="#009E73"/>
+<text x="1599.03" y="330.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">45.1%</text>
+<text x="1110.00" y="562.37" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">unknown source</text>
+<text x="1110.00" y="586.92" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">occurrences</text>
+<text x="1110.00" y="611.48" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">(311 / 1200)</text>
+<rect x="1120.00" y="509.05" width="272.12" height="102.24" fill="#009E73"/>
+<text x="1397.12" y="562.57" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">25.9%</text>
+<rect x="1120.00" y="869.22" width="214.08" height="102.24" fill="#59A14F" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1227.04" y="922.54" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="17.64" fill="#ffffff" text-anchor="middle">alphabetic 126</text>
+<rect x="1334.08" y="869.22" width="259.95" height="102.24" fill="#EDC948" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1464.05" y="922.54" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="17.64" fill="#1a1a1a" text-anchor="middle">mixed 153</text>
+<text x="1110.00" y="922.54" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">unknown types</text>
+<text x="1110.00" y="947.10" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="end">by category</text>
+<text x="1120.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">B. Source-word OOV (AWW only)</text>
+<text x="1120.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">measured at fit time over 618 unique source</text>
+<text x="1120.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">types; bars are shares of types/occurrences</text>
+<text x="45.00" y="1232.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Panel A: emitted UNK IDs as a share of emitted tokens (BPE is exactly 0; the character arm is 0.015%). Panel B: AWW</text>
+<text x="45.00" y="1262.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">source-word OOV only - 279 of 618 types (45.1%) and 311 of 1200 occurrences (25.9%).</text>
+<text x="45.00" y="1298.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">N/A means the metric is undefined for that tokenizer class. It is not a zero rate and must not be read as one.</text>
+<text x="45.00" y="1340.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1423.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: tokenizer_quality.json (52a560cc)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1441.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

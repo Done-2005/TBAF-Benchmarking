@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.report.v1",
+  "title": "TBAF report manifest",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "generated_at",
+    "primary_split",
+    "arms",
+    "sections",
+    "not_measured",
+    "no_winner_declared",
+    "aggregate_score_computed",
+    "model_behavior_measured",
+    "evidence_hashes",
+    "report",
+    "protocol",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.report.v1"},
+    "status": {"const": "COMPLETE"},
+    "generated_at": {"type": "string", "minLength": 1},
+    "primary_split": {"type": "string"},
+    "arms": {"type": "array", "minItems": 1},
+    "sections": {"type": "array", "minItems": 1},
+    "not_measured": {"type": "array"},
+    "no_winner_declared": {"const": true},
+    "aggregate_score_computed": {"const": false},
+    "model_behavior_measured": {"const": false},
+    "evidence_hashes": {"type": "object"},
+    "report": {
+      "type": "object",
+      "required": ["path", "sha256", "bytes", "lines"],
+      "properties": {
+        "path": {"const": "reports/TBAF_REPORT.md"},
+        "sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "lines": {"type": "integer", "minimum": 1}
+      }
+    },
+    "protocol": {"type": "object"},
+    "integrity": {"type": "object"}
+  }
+}

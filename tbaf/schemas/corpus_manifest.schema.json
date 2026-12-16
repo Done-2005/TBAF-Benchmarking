@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.corpus_manifest.v1",
+  "title": "TBAF corpus manifest",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "dataset_id",
+    "language",
+    "domain_labels",
+    "provenance",
+    "preparation",
+    "splits",
+    "files",
+    "aggregate",
+    "excluded_candidates",
+    "warnings",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.corpus_manifest.v1"},
+    "status": {"const": "COMPLETE"},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "language": {"type": "string", "minLength": 1},
+    "domain_labels": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "provenance": {"type": "object"},
+    "preparation": {"type": "object"},
+    "splits": {
+      "type": "object",
+      "required": ["train", "validation", "test"],
+      "properties": {
+        "train": {"$ref": "#/$defs/split"},
+        "validation": {"$ref": "#/$defs/split"},
+        "test": {"$ref": "#/$defs/split"}
+      }
+    },
+    "files": {"type": "object"},
+    "aggregate": {
+      "type": "object",
+      "required": ["splits", "words", "characters", "bytes_utf8"],
+      "properties": {
+        "splits": {"type": "integer", "minimum": 1},
+        "words": {"type": "integer", "minimum": 1},
+        "characters": {"type": "integer", "minimum": 1},
+        "bytes_utf8": {"type": "integer", "minimum": 1}
+      }
+    },
+    "excluded_candidates": {"type": "array"},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "integrity": {"$ref": "#/$defs/integrity"}
+  },
+  "$defs": {
+    "file": {
+      "type": "object",
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {"type": "string"},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"type": "string", "pattern": "[0-9a-f]{64}"}
+      }
+    },
+    "split": {
+      "type": "object",
+      "required": ["file", "language", "domain_labels", "statistics"],
+      "properties": {
+        "file": {"$ref": "#/$defs/file"},
+        "language": {"type": "string"},
+        "domain_labels": {"type": "array"},
+        "statistics": {
+          "type": "object",
+          "required": ["characters", "bytes_utf8", "words", "unique_words", "distinct_characters", "empty"],
+          "properties": {
+            "characters": {"type": "integer", "minimum": 1},
+            "bytes_utf8": {"type": "integer", "minimum": 1},
+            "words": {"type": "integer", "minimum": 1},
+            "unique_words": {"type": "integer", "minimum": 1},
+            "distinct_characters": {"type": "integer", "minimum": 1},
+            "empty": {"const": false}
+          }
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "required": ["run_id", "config_sha256", "code_sha256", "inputs", "payload_sha256"],
+      "properties": {
+        "run_id": {"type": "string", "minLength": 1},
+        "config_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+        "code_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+        "inputs": {"type": "object"},
+        "payload_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"}
+      }
+    }
+  }
+}

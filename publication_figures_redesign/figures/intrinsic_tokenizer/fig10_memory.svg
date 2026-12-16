@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="130.0mm" viewBox="0 0 1800 1300" role="img" aria-labelledby="t d">
+<title id="t">Figure 10. Peak Python allocation during encode and encode+decode</title>
+<desc id="d">Peak Python allocation during encode and encode+decode. Peak Python allocation (MB, linear scale) for encode and for encode+decode. n=1 per arm: no error bars exist. This is not process RSS and not native/GPU memory; those are NOT MEASURED.</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F10&quot;, &quot;M05&quot;], &quot;desc&quot;: &quot;Peak Python allocation during encode and encode+decode. Peak Python allocation (MB, linear scale) for encode and for encode+decode. n=1 per arm: no error bars exist. This is not process RSS and not native/GPU memory; those are NOT MEASURED.&quot;, &quot;figure_id&quot;: &quot;fig10_memory&quot;, &quot;figure_number&quot;: 10, &quot;limitations&quot;: [&quot;One full-split measurement per arm (n=1); no dispersion is available.&quot;, &quot;tracemalloc covers Python allocations only; it excludes interpreter baseline, native buffers and process RSS.&quot;, &quot;AWW encode+decode peak is slightly below its encode peak (74205 vs 74233 bytes) because the allocator reused memory; this is a tracemalloc artefact, not a negative decode cost.&quot;], &quot;measurement_basis&quot;: &quot;Basis: one tracemalloc measurement per arm on one host; not process RSS.&quot;, &quot;metric&quot;: &quot;tracemalloc peak Python allocation, MB, linear scale.&quot;, &quot;sample&quot;: &quot;One full-split measurement per arm (n=1); 38 documents per measurement.&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/performance/performance_raw.json&quot;, &quot;sha256&quot;: &quot;d91d7f65234d7f96811c7dbc1f4f89665dc48120cd401fcef15e97c7cb80bd11&quot;}], &quot;title&quot;: &quot;Peak Python allocation during encode and encode+decode&quot;, &quot;transformations&quot;: [&quot;Byte peaks are divided by 1e6 and plotted in MB on a linear axis from 0 to 0.30 MB.&quot;, &quot;Encode and encode+decode peaks are shown together; a decode-only peak was not measured.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1300" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 10.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Peak Python allocation during encode and encode+decode</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">One full-split measurement per arm (n=1); 38 documents per measurement.</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: one tracemalloc measurement per arm on one host; not process RSS.</text>
+<line x1="45.00" y1="1042.91" x2="1750.00" y2="1042.91" stroke="#d0d0d0" stroke-width="0.80"/>
+<line x1="390.00" y1="200.00" x2="390.00" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="601.67" y1="200.00" x2="601.67" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="813.33" y1="200.00" x2="813.33" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1025.00" y1="200.00" x2="1025.00" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1236.67" y1="200.00" x2="1236.67" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1448.33" y1="200.00" x2="1448.33" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1660.00" y1="200.00" x2="1660.00" y2="934.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="390.00" y1="200.00" x2="1660.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="390.00" y1="200.00" x2="390.00" y2="934.91" stroke="#333333" stroke-width="1.10"/>
+<line x1="390.00" y1="934.91" x2="390.00" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="390.00" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0</text>
+<line x1="601.67" y1="934.91" x2="601.67" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="601.67" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0.05</text>
+<line x1="813.33" y1="934.91" x2="813.33" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="813.33" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0.1</text>
+<line x1="1025.00" y1="934.91" x2="1025.00" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1025.00" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0.15</text>
+<line x1="1236.67" y1="934.91" x2="1236.67" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1236.67" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0.2</text>
+<line x1="1448.33" y1="934.91" x2="1448.33" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1448.33" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0.25</text>
+<line x1="1660.00" y1="934.91" x2="1660.00" y2="938.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1660.00" y="948.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0.3</text>
+<text x="1025.00" y="976.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle">peak Python allocation (MB)</text>
+<text x="380.00" y="286.24" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="380.00" y="313.25" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">published</text>
+<text x="380.00" y="430.34" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="380.00" y="457.35" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">candidate</text>
+<text x="380.00" y="574.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">AWW</text>
+<text x="380.00" y="601.45" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">atom</text>
+<text x="380.00" y="718.54" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">BPE</text>
+<text x="380.00" y="745.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">reference</text>
+<text x="380.00" y="862.64" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">Char</text>
+<text x="380.00" y="889.65" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">reference</text>
+<rect x="390.00" y="235.30" width="636.46" height="24.50" fill="#0072B2" stroke="#ffffff" stroke-width="0.60"/>
+<text x="1031.46" y="249.55" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.150</text>
+<rect x="390.00" y="298.71" width="636.78" height="24.50" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60"/>
+<text x="1031.78" y="312.96" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.150*</text>
+<rect x="390.00" y="379.40" width="899.33" height="24.50" fill="#0072B2" stroke="#ffffff" stroke-width="0.60"/>
+<text x="1294.33" y="393.65" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.212</text>
+<rect x="390.00" y="442.81" width="1164.60" height="24.50" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60"/>
+<text x="1559.60" y="457.06" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.275</text>
+<rect x="390.00" y="523.50" width="314.25" height="24.50" fill="#0072B2" stroke="#ffffff" stroke-width="0.60"/>
+<text x="709.25" y="537.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.074</text>
+<rect x="390.00" y="586.91" width="314.13" height="24.50" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60"/>
+<text x="709.13" y="601.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.074*</text>
+<rect x="390.00" y="667.60" width="478.42" height="24.50" fill="#0072B2" stroke="#ffffff" stroke-width="0.60"/>
+<text x="873.42" y="681.85" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.113</text>
+<rect x="390.00" y="731.01" width="915.23" height="24.50" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60"/>
+<text x="1310.23" y="745.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.216</text>
+<rect x="390.00" y="811.70" width="506.41" height="24.50" fill="#0072B2" stroke="#ffffff" stroke-width="0.60"/>
+<text x="901.41" y="825.95" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.120</text>
+<rect x="390.00" y="875.11" width="790.93" height="24.50" fill="#56B4E9" stroke="#ffffff" stroke-width="0.60"/>
+<text x="1185.93" y="889.36" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#1a1a1a" text-anchor="start">0.187</text>
+<rect x="405.00" y="986.32" width="10.00" height="18.59" fill="#0072B2"/>
+<text x="418.00" y="1004.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">encode peak</text>
+<rect x="587.55" y="986.32" width="10.00" height="18.59" fill="#56B4E9"/>
+<text x="600.55" y="1004.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">encode + decode peak</text>
+<text x="390.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">Peak Python allocation: encode vs encode + decode</text>
+<text x="390.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">tracemalloc peaks, MB; n = 1 per arm; decode-only peak is NOT MEASURED; * = combined peak within</text>
+<text x="390.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">0.002 MB of encode peak</text>
+<text x="45.00" y="1052.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Peak Python allocation (MB, linear scale) for encode and for encode+decode. n=1 per arm: no error bars exist. This is not</text>
+<text x="45.00" y="1082.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">process RSS and not native/GPU memory; those are NOT MEASURED.</text>
+<text x="45.00" y="1118.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">AWW encode+decode is below encode (0.074205 vs 0.074233 MB: 74205 vs 74233 bytes) because tracemalloc peaks are not</text>
+<text x="45.00" y="1148.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">additive; the published arm rises only from 0.150345 to 0.150420 MB.</text>
+<text x="45.00" y="1190.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1273.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: performance_raw.json (d91d7f65)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1291.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

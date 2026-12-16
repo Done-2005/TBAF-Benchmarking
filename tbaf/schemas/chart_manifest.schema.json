@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.chart_manifest.v1",
+  "title": "TBAF chart manifest",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "formats",
+    "charts",
+    "failures",
+    "generated_chart_count",
+    "failed_chart_count",
+    "policy",
+    "inputs",
+    "integrity"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.chart_manifest.v1"},
+    "status": {"enum": ["COMPLETE", "PARTIAL"]},
+    "formats": {"type": "array", "minItems": 1, "items": {"enum": ["svg", "png"]}},
+    "charts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "path",
+          "sha256",
+          "bytes",
+          "sources",
+          "script_sha256",
+          "config_sha256",
+          "data_summary"
+        ],
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"const": "generated"},
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+          "bytes": {"type": "integer", "minimum": 1},
+          "sources": {"type": "array", "minItems": 1},
+          "script_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+          "config_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+          "data_summary": {"type": "object"}
+        }
+      }
+    },
+    "failures": {"type": "array"},
+    "generated_chart_count": {"type": "integer", "minimum": 0},
+    "failed_chart_count": {"type": "integer", "minimum": 0},
+    "policy": {"type": "array"},
+    "inputs": {"type": "object"},
+    "integrity": {"type": "object"}
+  }
+}

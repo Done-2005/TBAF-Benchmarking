@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="145.0mm" viewBox="0 0 1800 1450" role="img" aria-labelledby="t d">
+<title id="t">Figure 3. Vocabulary size and category composition</title>
+<desc id="d">Vocabulary size and category composition. RTF vocabularies are dominated by typed value atoms (2406) plus small row-role and type tag sets. AWW is almost entirely whole-word atoms; BPE is bytes plus merges; the character arm is 58 characters.</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F01&quot;, &quot;M02&quot;], &quot;desc&quot;: &quot;Vocabulary size and category composition. RTF vocabularies are dominated by typed value atoms (2406) plus small row-role and type tag sets. AWW is almost entirely whole-word atoms; BPE is bytes plus merges; the character arm is 58 characters.&quot;, &quot;figure_id&quot;: &quot;fig03_vocabulary_composition&quot;, &quot;figure_number&quot;: 3, &quot;limitations&quot;: [&quot;Category semantics are tokenizer-specific: a 'value' atom is not a BPE merge or a whole word.&quot;, &quot;Stacking shows size composition, not a quality ordering.&quot;], &quot;measurement_basis&quot;: &quot;Basis: declared vocabulary artefacts; no measurement variance.&quot;, &quot;metric&quot;: &quot;Declared vocabulary entries, split by sealed category.&quot;, &quot;sample&quot;: &quot;Declared vocabulary per arm (no corpus resampling).&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/intrinsic/tokenizer_quality.json&quot;, &quot;sha256&quot;: &quot;52a560ccf36fb33788328416502316ca05a51efbc8b851ac36290b6af585082b&quot;}], &quot;title&quot;: &quot;Vocabulary size and category composition&quot;, &quot;transformations&quot;: [&quot;Category counts are copied from the sealed vocab_composition.categories object; the total is their sum.&quot;, &quot;Segments narrower than the in-bar label threshold are not labelled inside the bar; exact counts are in table 06.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1450" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 3.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Vocabulary size and category composition</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">Declared vocabulary per arm (no corpus resampling).</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: declared vocabulary artefacts; no measurement variance.</text>
+<line x1="45.00" y1="1192.91" x2="1750.00" y2="1192.91" stroke="#d0d0d0" stroke-width="0.80"/>
+<line x1="360.00" y1="200.00" x2="360.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="489.73" y1="200.00" x2="489.73" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="619.46" y1="200.00" x2="619.46" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="749.19" y1="200.00" x2="749.19" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="878.92" y1="200.00" x2="878.92" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="360.00" y1="200.00" x2="840.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="360.00" y1="200.00" x2="360.00" y2="1088.91" stroke="#333333" stroke-width="1.10"/>
+<line x1="360.00" y1="1088.91" x2="360.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="360.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0</text>
+<line x1="489.73" y1="1088.91" x2="489.73" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="489.73" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">1000</text>
+<line x1="619.46" y1="1088.91" x2="619.46" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="619.46" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">2000</text>
+<line x1="749.19" y1="1088.91" x2="749.19" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="749.19" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">3000</text>
+<text x="600.00" y="1130.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle">declared vocabulary entries</text>
+<text x="350.00" y="302.85" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="350.00" y="329.86" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">published</text>
+<text x="350.00" y="477.14" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="350.00" y="504.15" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">candidate</text>
+<text x="350.00" y="651.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">AWW</text>
+<text x="350.00" y="678.45" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">atom</text>
+<text x="350.00" y="825.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">BPE</text>
+<text x="350.00" y="852.74" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">reference</text>
+<text x="350.00" y="1000.03" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">Char</text>
+<text x="350.00" y="1027.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">reference</text>
+<rect x="360.00" y="252.29" width="315.24" height="87.15" fill="#0072B2"/>
+<text x="681.24" y="298.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">2430</text>
+<rect x="360.00" y="426.58" width="314.34" height="87.15" fill="#56B4E9"/>
+<text x="680.34" y="472.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">2423</text>
+<rect x="360.00" y="600.88" width="415.78" height="87.15" fill="#009E73"/>
+<text x="781.78" y="646.85" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">3205</text>
+<rect x="360.00" y="775.18" width="265.69" height="87.15" fill="#D55E00"/>
+<text x="631.69" y="821.15" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">2048</text>
+<rect x="360.00" y="949.47" width="7.91" height="87.15" fill="#CC79A7"/>
+<text x="373.91" y="995.45" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start" font-weight="bold">61</text>
+<text x="360.00" y="157.78" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">A. Total declared size</text>
+<text x="360.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">entries; linear scale</text>
+<line x1="1180.00" y1="200.00" x2="1180.00" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1320.54" y1="200.00" x2="1320.54" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1461.08" y1="200.00" x2="1461.08" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1601.62" y1="200.00" x2="1601.62" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1742.16" y1="200.00" x2="1742.16" y2="1088.91" stroke="#d9d9d9" stroke-width="0.80"/>
+<line x1="1180.00" y1="200.00" x2="1700.00" y2="200.00" stroke="#333333" stroke-width="1.10"/>
+<line x1="1180.00" y1="200.00" x2="1180.00" y2="1088.91" stroke="#333333" stroke-width="1.10"/>
+<line x1="1180.00" y1="1088.91" x2="1180.00" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1180.00" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">0</text>
+<line x1="1320.54" y1="1088.91" x2="1320.54" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1320.54" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">1000</text>
+<line x1="1461.08" y1="1088.91" x2="1461.08" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1461.08" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">2000</text>
+<line x1="1601.62" y1="1088.91" x2="1601.62" y2="1092.91" stroke="#333333" stroke-width="1.00"/>
+<text x="1601.62" y="1102.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="26.46" fill="#5c5c5c" text-anchor="middle">3000</text>
+<text x="1440.00" y="1130.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="28.22" fill="#1a1a1a" text-anchor="middle">declared vocabulary entries</text>
+<text x="1170.00" y="302.85" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="1170.00" y="329.86" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">published</text>
+<text x="1170.00" y="477.14" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">RTF</text>
+<text x="1170.00" y="504.15" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">candidate</text>
+<text x="1170.00" y="651.44" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">AWW</text>
+<text x="1170.00" y="678.45" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">atom</text>
+<text x="1170.00" y="825.73" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">BPE</text>
+<text x="1170.00" y="852.74" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">reference</text>
+<text x="1170.00" y="1000.03" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">Char</text>
+<text x="1170.00" y="1027.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="23.28" fill="#1a1a1a" text-anchor="end">reference</text>
+<rect x="1180.00" y="252.29" width="338.14" height="87.15" fill="#4E79A7" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1349.07" y="298.16" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#ffffff" text-anchor="middle">2406</text>
+<rect x="1518.14" y="252.29" width="2.53" height="87.15" fill="#EDC948" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="1520.67" y="252.29" width="0.42" height="87.15" fill="#FF9DA7" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="1521.09" y="252.29" width="0.42" height="87.15" fill="#BAB0AC" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1527.51" y="298.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start" font-weight="bold">2430</text>
+<rect x="1180.00" y="426.58" width="338.14" height="87.15" fill="#4E79A7" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1349.07" y="472.46" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#ffffff" text-anchor="middle">2406</text>
+<rect x="1518.14" y="426.58" width="1.69" height="87.15" fill="#EDC948" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="1519.83" y="426.58" width="0.28" height="87.15" fill="#FF9DA7" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="1520.11" y="426.58" width="0.42" height="87.15" fill="#BAB0AC" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1526.53" y="472.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start" font-weight="bold">2423</text>
+<rect x="1180.00" y="600.88" width="450.01" height="87.15" fill="#59A14F" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1405.01" y="646.75" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#ffffff" text-anchor="middle">3202</text>
+<rect x="1630.01" y="600.88" width="0.42" height="87.15" fill="#BAB0AC" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1636.43" y="646.85" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start" font-weight="bold">3205</text>
+<rect x="1180.00" y="775.18" width="35.98" height="87.15" fill="#B07AA1" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="1215.98" y="775.18" width="251.43" height="87.15" fill="#F28E2B" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1341.69" y="821.05" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#ffffff" text-anchor="middle">1789</text>
+<rect x="1467.41" y="775.18" width="0.42" height="87.15" fill="#BAB0AC" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1473.83" y="821.15" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start" font-weight="bold">2048</text>
+<rect x="1180.00" y="949.47" width="8.15" height="87.15" fill="#76B7B2" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="1188.15" y="949.47" width="0.42" height="87.15" fill="#BAB0AC" stroke="#ffffff" stroke-width="0.70"/>
+<text x="1194.57" y="995.45" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start" font-weight="bold">61</text>
+<text x="1180.00" y="129.56" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#1a1a1a" text-anchor="start" font-weight="bold">B. Category composition</text>
+<text x="1180.00" y="160.04" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">stacked; categories are</text>
+<text x="1180.00" y="188.26" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#5c5c5c" text-anchor="start">tokenizer-specific</text>
+<rect x="45.00" y="1148.32" width="9.00" height="18.59" fill="#4E79A7"/>
+<text x="57.00" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">value</text>
+<rect x="144.43" y="1148.32" width="9.00" height="18.59" fill="#59A14F"/>
+<text x="156.43" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">word atom</text>
+<rect x="294.60" y="1148.32" width="9.00" height="18.59" fill="#B07AA1"/>
+<text x="306.60" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">byte</text>
+<rect x="381.35" y="1148.32" width="9.00" height="18.59" fill="#F28E2B"/>
+<text x="393.35" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">merge</text>
+<rect x="480.78" y="1148.32" width="9.00" height="18.59" fill="#76B7B2"/>
+<text x="492.78" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">character</text>
+<rect x="630.95" y="1148.32" width="9.00" height="18.59" fill="#EDC948"/>
+<text x="642.95" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">row-role</text>
+<rect x="768.44" y="1148.32" width="9.00" height="18.59" fill="#FF9DA7"/>
+<text x="780.44" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">type tag</text>
+<rect x="905.93" y="1148.32" width="9.00" height="18.59" fill="#BAB0AC"/>
+<text x="917.93" y="1166.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#1a1a1a" text-anchor="start">special</text>
+<text x="45.00" y="1202.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">RTF vocabularies are dominated by typed value atoms (2406) plus small row-role and type tag sets. AWW is almost entirely</text>
+<text x="45.00" y="1232.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">whole-word atoms; BPE is bytes plus merges; the character arm is 58 characters.</text>
+<text x="45.00" y="1268.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Total entry counts differ by arm (61 to 3205). Every segment is listed in table 06; in-bar labels are drawn only where the</text>
+<text x="45.00" y="1298.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">segment is wide enough.</text>
+<text x="45.00" y="1340.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1423.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: tokenizer_quality.json (52a560cc)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1441.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

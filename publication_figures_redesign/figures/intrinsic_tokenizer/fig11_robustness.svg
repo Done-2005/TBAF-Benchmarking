@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180.0mm" height="165.0mm" viewBox="0 0 1800 1650" role="img" aria-labelledby="t d">
+<title id="t">Figure 11. Robustness probe outcomes and integrity checks</title>
+<desc id="d">Robustness probe outcomes and integrity checks. Panel A: encode outcome for 13 adversarial inputs (ok / error). Panel B: malformed-state acceptance; ACCEPTED* marks unexpected acceptance. Panel C: invalid-ID handling, determinism and sealed findings.</desc>
+<metadata>{&quot;addresses_audit_items&quot;: [&quot;F13&quot;, &quot;M09&quot;], &quot;desc&quot;: &quot;Robustness probe outcomes and integrity checks. Panel A: encode outcome for 13 adversarial inputs (ok / error). Panel B: malformed-state acceptance; ACCEPTED* marks unexpected acceptance. Panel C: invalid-ID handling, determinism and sealed findings.&quot;, &quot;figure_id&quot;: &quot;fig11_robustness&quot;, &quot;figure_number&quot;: 11, &quot;limitations&quot;: [&quot;These are six probe families per arm, not a fuzz campaign or a security assessment.&quot;, &quot;Accepted invalid IDs are recorded as observations; the decode contract does not require an exception.&quot;, &quot;RTF round-trip status remains NOT SUPPORTED for every adversarial input.&quot;], &quot;measurement_basis&quot;: &quot;Basis: probe outcomes on the frozen test split; single host and single process pair.&quot;, &quot;metric&quot;: &quot;Encode/decode outcome per probe; malformed-state acceptance; invalid-ID handling; determinism.&quot;, &quot;sample&quot;: &quot;6 probe families, 13 adversarial inputs, 9 malformed states and 9 invalid-ID probes per arm.&quot;, &quot;sources&quot;: [{&quot;path&quot;: &quot;evidence/robustness/robustness.json&quot;, &quot;sha256&quot;: &quot;3f49c3fed21651e4a4d98338779c65fe76142222d60e327210fce8ad23657b4b&quot;}], &quot;title&quot;: &quot;Robustness probe outcomes and integrity checks&quot;, &quot;transformations&quot;: [&quot;Probe outcomes are mapped to ok / error / unexpected-acceptance cells from the sealed probe records.&quot;, &quot;Finding text is copied from the sealed findings list; counts are not used as a severity or quality score.&quot;]}</metadata>
+<rect x="0" y="0" width="1800" height="1650" fill="#ffffff"/>
+<text x="45.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="29.99" fill="#0072B2" text-anchor="start" font-weight="bold">Figure 11.</text>
+<text x="212.00" y="44.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="42.33" fill="#1a1a1a" text-anchor="start" font-weight="bold">Robustness probe outcomes and integrity checks</text>
+<text x="45.00" y="70.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="25.40" fill="#5c5c5c" text-anchor="start">6 probe families, 13 adversarial inputs, 9 malformed states and 9 invalid-ID probes per arm.</text>
+<text x="45.00" y="90.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-style="italic">Basis: probe outcomes on the frozen test split; single host and single process pair.</text>
+<line x1="45.00" y1="1392.91" x2="1750.00" y2="1392.91" stroke="#d0d0d0" stroke-width="0.80"/>
+<text x="45.00" y="200.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="30.34" fill="#1a1a1a" text-anchor="start" font-weight="bold">A. Adversarial text inputs: encode outcome</text>
+<text x="45.00" y="224.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start">13 inputs per arm; RTF source-text round trip remains NOT SUPPORTED for every input</text>
+<text x="47.00" y="250.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-weight="bold">probe</text>
+<text x="521.50" y="250.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">RTF published</text>
+<text x="794.50" y="250.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">RTF candidate</text>
+<text x="1067.50" y="250.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">AWW atom</text>
+<text x="1340.50" y="250.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">BPE reference</text>
+<text x="1613.50" y="250.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Char reference</text>
+<text x="47.00" y="287.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">combining marks</text>
+<rect x="387.00" y="270.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="285.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="270.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="285.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="270.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="285.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="270.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="285.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="270.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="285.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="317.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">control characters</text>
+<rect x="387.00" y="300.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="315.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="300.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="315.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="300.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="315.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="300.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="315.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="300.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="315.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="347.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">emoji zwj</text>
+<rect x="387.00" y="330.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="345.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="330.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="345.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="330.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="345.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="330.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="345.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="330.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="345.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="377.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">empty</text>
+<rect x="387.00" y="360.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="375.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="360.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="375.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="360.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="375.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="360.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="375.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="360.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="375.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="407.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">invalid surrogate</text>
+<rect x="387.00" y="390.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="405.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="390.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="405.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="390.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="405.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="390.00" width="269.00" height="26.00" fill="#fbeae2" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="405.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#D55E00" text-anchor="middle" font-weight="bold">error</text>
+<rect x="1479.00" y="390.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="405.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="437.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">large input</text>
+<rect x="387.00" y="420.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="435.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="420.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="435.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="420.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="435.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="420.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="435.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="420.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="435.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="467.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">long word</text>
+<rect x="387.00" y="450.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="465.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="450.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="465.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="450.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="465.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="450.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="465.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="450.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="465.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="497.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">mixed scripts</text>
+<rect x="387.00" y="480.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="495.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="480.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="495.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="480.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="495.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="480.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="495.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="480.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="495.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="527.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">rtl arabic</text>
+<rect x="387.00" y="510.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="525.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="510.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="525.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="510.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="525.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="510.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="525.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="510.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="525.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="557.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">single word</text>
+<rect x="387.00" y="540.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="555.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="540.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="555.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="540.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="555.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="540.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="555.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="540.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="555.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="587.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">unicode nfc</text>
+<rect x="387.00" y="570.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="585.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="570.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="585.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="570.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="585.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="570.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="585.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="570.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="585.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="617.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">unicode nfd</text>
+<rect x="387.00" y="600.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="615.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="600.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="615.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="600.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="615.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="600.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="615.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="600.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="615.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="47.00" y="647.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">whitespace only</text>
+<rect x="387.00" y="630.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="645.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="660.00" y="630.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="645.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="933.00" y="630.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="645.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1206.00" y="630.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="645.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<rect x="1479.00" y="630.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="645.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">ok</text>
+<text x="45.00" y="702.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="30.34" fill="#1a1a1a" text-anchor="start" font-weight="bold">B. Malformed saved-state probes</text>
+<text x="45.00" y="726.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start">load/save contract must reject malformed state; ACCEPTED* = unexpected acceptance</text>
+<text x="47.00" y="752.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.87" fill="#5c5c5c" text-anchor="start" font-weight="bold">probe</text>
+<text x="521.50" y="752.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">RTF published</text>
+<text x="794.50" y="752.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">RTF candidate</text>
+<text x="1067.50" y="752.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">AWW atom</text>
+<text x="1340.50" y="752.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">BPE reference</text>
+<text x="1613.50" y="752.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Char reference</text>
+<text x="47.00" y="789.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">load valid</text>
+<rect x="387.00" y="772.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="787.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="660.00" y="772.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="787.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="933.00" y="772.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="787.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="1206.00" y="772.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="787.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="1479.00" y="772.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="787.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<text x="47.00" y="819.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">save valid</text>
+<rect x="387.00" y="802.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="817.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="660.00" y="802.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="817.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="933.00" y="802.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="817.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="1206.00" y="802.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="817.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<rect x="1479.00" y="802.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="817.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">accepted</text>
+<text x="47.00" y="849.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">wrong version</text>
+<rect x="387.00" y="832.00" width="269.00" height="26.00" fill="#fbeae2" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="847.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#D55E00" text-anchor="middle" font-weight="bold">ACCEPTED*</text>
+<rect x="660.00" y="832.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="847.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="832.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="847.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="832.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="847.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="832.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="847.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<text x="47.00" y="879.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">duplicate ids</text>
+<rect x="387.00" y="862.00" width="269.00" height="26.00" fill="#fbeae2" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="877.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#D55E00" text-anchor="middle" font-weight="bold">ACCEPTED*</text>
+<rect x="660.00" y="862.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="877.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="862.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="877.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="862.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="877.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="862.00" width="269.00" height="26.00" fill="#fbeae2" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="877.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#D55E00" text-anchor="middle" font-weight="bold">ACCEPTED*</text>
+<text x="47.00" y="909.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">empty file</text>
+<rect x="387.00" y="892.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="907.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="660.00" y="892.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="907.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="892.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="907.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="892.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="907.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="892.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="907.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<text x="47.00" y="939.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">not json</text>
+<rect x="387.00" y="922.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="937.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="660.00" y="922.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="937.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="922.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="937.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="922.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="937.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="922.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="937.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<text x="47.00" y="969.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">truncated file</text>
+<rect x="387.00" y="952.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="967.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="660.00" y="952.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="967.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="952.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="967.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="952.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="967.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="952.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="967.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<text x="47.00" y="999.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">json scalar</text>
+<rect x="387.00" y="982.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="997.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="660.00" y="982.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="997.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="982.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="997.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="982.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="997.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="982.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="997.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<text x="47.00" y="1029.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="start">null json</text>
+<rect x="387.00" y="1012.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="521.50" y="1027.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="660.00" y="1012.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="794.50" y="1027.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="933.00" y="1012.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1067.50" y="1027.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1206.00" y="1012.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1340.50" y="1027.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<rect x="1479.00" y="1012.00" width="269.00" height="26.00" fill="#eaf2f8" stroke="#ffffff" stroke-width="0.80"/>
+<text x="1613.50" y="1027.20" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="20.46" fill="#1a1a1a" text-anchor="middle">rejected</text>
+<text x="45.00" y="1084.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="30.34" fill="#1a1a1a" text-anchor="start" font-weight="bold">C. Invalid-ID handling, determinism and sealed findings</text>
+<text x="47.00" y="1106.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="start" font-weight="bold">invalid-ID probes (9 per arm)</text>
+<text x="51.00" y="1124.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">RTF published 0.2.1</text>
+<text x="295.00" y="1124.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">6 accepted, 3 errored</text>
+<text x="51.00" y="1142.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">RTF candidate 0.2.2-rc1</text>
+<text x="295.00" y="1142.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">9 accepted, 0 errored</text>
+<text x="51.00" y="1160.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">AWW atom candidate</text>
+<text x="295.00" y="1160.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">0 accepted, 9 errored</text>
+<text x="51.00" y="1178.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">BPE reference</text>
+<text x="295.00" y="1178.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">0 accepted, 9 errored</text>
+<text x="51.00" y="1196.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">Character reference</text>
+<text x="295.00" y="1196.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">0 accepted, 9 errored</text>
+<text x="47.00" y="1220.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">Repeat cycles: 5/5 arms bit-identical; cross-process ID hash match: 5/5 arms.</text>
+<text x="47.00" y="1238.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="18.34" fill="#5c5c5c" text-anchor="start">Accepted invalid IDs are observations: the decode contract does not require an exception.</text>
+<text x="875.00" y="1106.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#1a1a1a" text-anchor="start" font-weight="bold">Sealed findings (verbatim, 4 total)</text>
+<text x="875.00" y="1126.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">- rtf_published: malformed state 'wrong_version' was unexpectedly accepted</text>
+<text x="875.00" y="1156.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">- rtf_published: malformed state 'duplicate_ids' was unexpectedly accepted</text>
+<text x="875.00" y="1186.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">- bpe_reference: encode failed for input 'invalid_surrogate'</text>
+<text x="875.00" y="1212.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">(UnicodeEncodeError)</text>
+<text x="875.00" y="1242.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.76" fill="#1a1a1a" text-anchor="start">- char_reference: malformed state 'duplicate_ids' was unexpectedly accepted</text>
+<text x="875.00" y="1276.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="19.05" fill="#5c5c5c" text-anchor="start">A finding count is not a severity score.</text>
+<text x="45.00" y="1402.91" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">Panel A: encode outcome for 13 adversarial inputs (ok / error). Panel B: malformed-state acceptance; ACCEPTED* marks</text>
+<text x="45.00" y="1432.71" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">unexpected acceptance. Panel C: invalid-ID handling, determinism and sealed findings.</text>
+<text x="45.00" y="1468.51" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">A finding count is not a severity score. Four findings are preserved exactly as sealed: two unexpected acceptances by RTF</text>
+<text x="45.00" y="1498.32" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="22.58" fill="#1a1a1a" text-anchor="start">published, one unexpected acceptance by the character arm and one BPE encode error.</text>
+<text x="45.00" y="1540.12" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="21.17" fill="#5c5c5c" text-anchor="start" font-style="italic">Descriptive benchmark of five fixed tokenizer identities on one test split; no aggregate score, no ranking and no winner is implied.</text>
+<text x="45.00" y="1623.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Sources: robustness.json (3f49c3fe)  |  sealed TBAF run tbaf-20261213T050535Z-607ee1de</text>
+<text x="45.00" y="1641.00" font-family="'DejaVu Sans','Segoe UI',Verdana,Arial,Helvetica,sans-serif" font-size="15.52" fill="#5c5c5c" text-anchor="start">Rendered by scripts/render.py from data/figure_data.json  |  0 new measurements  |  no aggregate score, no ranking, no winner</text>
+</svg>

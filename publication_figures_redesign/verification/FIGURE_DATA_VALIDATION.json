@@ -1,0 +1,155 @@
+{
+  "schema": "tbaf.pubfigs2.validation.v1",
+  "all_mean_match": true,
+  "all_pop_std_match": true,
+  "n_checks": 24,
+  "checks": [
+    {
+      "arm": "rtf_published",
+      "metric": "final_train_loss",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "rtf_published",
+      "metric": "val_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "rtf_published",
+      "metric": "test_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "rtf_published",
+      "metric": "gpu_hours",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "rtf_published",
+      "metric": "wall_seconds",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "rtf_published",
+      "metric": "peak_alloc_bytes",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "aww_candidate",
+      "metric": "final_train_loss",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "aww_candidate",
+      "metric": "val_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "aww_candidate",
+      "metric": "test_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "aww_candidate",
+      "metric": "gpu_hours",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "aww_candidate",
+      "metric": "wall_seconds",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "aww_candidate",
+      "metric": "peak_alloc_bytes",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "bpe_reference",
+      "metric": "final_train_loss",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "bpe_reference",
+      "metric": "val_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "bpe_reference",
+      "metric": "test_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "bpe_reference",
+      "metric": "gpu_hours",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "bpe_reference",
+      "metric": "wall_seconds",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "bpe_reference",
+      "metric": "peak_alloc_bytes",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "char_reference",
+      "metric": "final_train_loss",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "char_reference",
+      "metric": "val_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "char_reference",
+      "metric": "test_bits_per_token",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "char_reference",
+      "metric": "gpu_hours",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "char_reference",
+      "metric": "wall_seconds",
+      "mean_match": true,
+      "pop_std_match": true
+    },
+    {
+      "arm": "char_reference",
+      "metric": "peak_alloc_bytes",
+      "mean_match": true,
+      "pop_std_match": true
+    }
+  ],
+  "notes": [
+    "Values recomputed from RUN_RESULTS.json / AGGREGATED_DESCRIPTIVE_RESULTS.json. No raw measurements changed. B1 uses recorded step_records only."
+  ]
+}

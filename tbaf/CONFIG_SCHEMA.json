@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tbaf.config.v1",
+  "title": "TBAF configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "protocol_version",
+    "project",
+    "workspace_artifacts",
+    "corpus",
+    "fitting",
+    "arms",
+    "intrinsic",
+    "performance",
+    "robustness",
+    "charts",
+    "reports",
+    "model_behavior"
+  ],
+  "properties": {
+    "schema": {"const": "tbaf.config.v1"},
+    "protocol_version": {"type": "string", "minLength": 1},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "short_name", "task_id", "evidence_root", "no_winner_policy", "product_code_read_only"],
+      "properties": {
+        "name": {"type": "string"},
+        "short_name": {"type": "string"},
+        "task_id": {"type": "string"},
+        "evidence_root": {"type": "string"},
+        "no_winner_policy": {"type": "boolean"},
+        "product_code_read_only": {"type": "boolean"}
+      }
+    },
+    "workspace_artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rtf_published_wheel", "rtf_candidate_wheel", "aww_candidate_wheel"],
+      "properties": {
+        "rtf_published_wheel": {"type": "string"},
+        "rtf_candidate_wheel": {"type": "string"},
+        "aww_candidate_wheel": {"type": "string"}
+      }
+    },
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dataset_id", "root", "splits", "language", "domain_labels", "provenance", "preparation", "excluded_candidates"],
+      "properties": {
+        "dataset_id": {"type": "string"},
+        "root": {"type": "string"},
+        "splits": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["train", "validation", "test"],
+          "properties": {
+            "train": {"type": "string"},
+            "validation": {"type": "string"},
+            "test": {"type": "string"}
+          }
+        },
+        "language": {"type": "string"},
+        "domain_labels": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "provenance": {"type": "object"},
+        "preparation": {"type": "object"},
+        "excluded_candidates": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "fitting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["split", "document_words", "method"],
+      "properties": {
+        "split": {"type": "string"},
+        "document_words": {"type": "integer", "minimum": 1},
+        "method": {"type": "string"}
+      }
+    },
+    "arms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["arm_id", "role", "adapter", "required", "artifact", "artifact_sha256", "identity_status"],
+        "properties": {
+          "arm_id": {"type": "string", "pattern": "[a-z0-9_]+"},
+          "role": {"enum": ["published_baseline", "candidate", "reference"]},
+          "adapter": {"enum": ["rtf_wheel", "aww_wheel", "bpe_local", "char_local"]},
+          "required": {"type": "boolean"},
+          "artifact": {"type": "string"},
+          "artifact_sha256": {"type": "string", "pattern": "[0-9a-f]{64}"},
+          "identity_status": {"type": "string"},
+          "package": {"type": "string"},
+          "version": {"type": "string"},
+          "tokenizer_kind": {"type": "string"},
+          "target_vocab_size": {"type": "integer", "minimum": 1},
+          "config": {"type": "object"},
+          "notes": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "intrinsic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["splits", "primary_split", "max_documents_per_split"],
+      "properties": {
+        "splits": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "primary_split": {"type": "string"},
+        "max_documents_per_split": {"type": ["integer", "null"], "minimum": 1}
+      }
+    },
+    "performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["split", "min_runs", "runs", "warmup_runs", "latency_unit", "percentile_method", "scaling_word_lengths", "scaling_repeats", "thread_environment", "memory_method"],
+      "properties": {
+        "split": {"type": "string"},
+        "min_runs": {"type": "integer", "minimum": 5},
+        "runs": {"type": "integer", "minimum": 5},
+        "warmup_runs": {"type": "integer", "minimum": 0},
+        "latency_unit": {"type": "string"},
+        "percentile_method": {"type": "string"},
+        "scaling_word_lengths": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
+        "scaling_repeats": {"type": "integer", "minimum": 1},
+        "thread_environment": {"type": "string"},
+        "memory_method": {"type": "string"}
+      }
+    },
+    "robustness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["invalid_ids", "large_input_repeat", "repeated_encode_cycles", "cross_process_arm_check"],
+      "properties": {
+        "invalid_ids": {"type": "array", "minItems": 1},
+        "large_input_repeat": {"type": "integer", "minimum": 1},
+        "repeated_encode_cycles": {"type": "integer", "minimum": 1},
+        "cross_process_arm_check": {"type": "boolean"}
+      }
+    },
+    "charts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["formats", "width", "height", "max_bars"],
+      "properties": {
+        "formats": {"type": "array", "minItems": 1, "items": {"enum": ["svg", "png"]}},
+        "width": {"type": "integer", "minimum": 200},
+        "height": {"type": "integer", "minimum": 200},
+        "max_bars": {"type": "integer", "minimum": 1}
+      }
+    },
+    "reports": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "formats", "include_not_measured"],
+      "properties": {
+        "title": {"type": "string"},
+        "formats": {"type": "array", "minItems": 1, "items": {"enum": ["markdown"]}},
+        "include_not_measured": {"type": "boolean"}
+      }
+    },
+    "model_behavior": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "execution_authorized", "training_status", "minimum_seeds", "note"],
+      "properties": {
+        "status": {"const": "INTERFACE_ONLY"},
+        "execution_authorized": {"type": "boolean"},
+        "training_status": {"type": "string"},
+        "minimum_seeds": {"type": "integer", "minimum": 3},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img">
+<rect width="960" height="560" fill="#ffffff"/>
+<text x="90" y="34" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#111827">Decode latency percentiles</text><text x="90" y="56" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" fill="#6b7280">Per document · split=test · nearest-rank percentiles · runs=7</text>
+<line x1="90" y1="430" x2="930" y2="430" stroke="#111827" stroke-width="1"/>
+<line x1="90" y1="90" x2="90" y2="430" stroke="#111827" stroke-width="1"/>
+<line x1="90" y1="430.0" x2="930" y2="430.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="434.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#6b7280">0.00 ms</text>
+<line x1="90" y1="362.0" x2="930" y2="362.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="366.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#6b7280">0.02 ms</text>
+<line x1="90" y1="294.0" x2="930" y2="294.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="298.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#6b7280">0.05 ms</text>
+<line x1="90" y1="226.0" x2="930" y2="226.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="230.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#6b7280">0.07 ms</text>
+<line x1="90" y1="158.0" x2="930" y2="158.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="162.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#6b7280">0.10 ms</text>
+<line x1="90" y1="90.0" x2="930" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="94.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#6b7280">0.12 ms</text>
+<text x="18" y="260.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#6b7280" transform="rotate(-90 18 260.0)" text-anchor="middle">milliseconds</text>
+<rect x="106.8" y="382.1" width="44.8" height="47.9" fill="#1f77b4"/>
+<text x="129.2" y="377.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.02 ms</text>
+<rect x="151.6" y="328.4" width="44.8" height="101.6" fill="#ff7f0e"/>
+<text x="174.0" y="323.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.04 ms</text>
+<rect x="196.4" y="305.7" width="44.8" height="124.3" fill="#d62728"/>
+<text x="218.8" y="300.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.05 ms</text>
+<text x="174.0" y="448" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#111827" transform="rotate(-25 174.0 448)">rtf_published</text>
+<rect x="274.8" y="373.9" width="44.8" height="56.1" fill="#1f77b4"/>
+<text x="297.2" y="368.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.02 ms</text>
+<rect x="319.6" y="358.6" width="44.8" height="71.4" fill="#ff7f0e"/>
+<text x="342.0" y="353.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.03 ms</text>
+<rect x="364.4" y="319.1" width="44.8" height="110.9" fill="#d62728"/>
+<text x="386.8" y="314.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.04 ms</text>
+<text x="342.0" y="448" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#111827" transform="rotate(-25 342.0 448)">rtf_candidate</text>
+<rect x="442.8" y="415.2" width="44.8" height="14.8" fill="#1f77b4"/>
+<text x="465.2" y="410.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.01 ms</text>
+<rect x="487.6" y="413.0" width="44.8" height="17.0" fill="#ff7f0e"/>
+<text x="510.0" y="408.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.01 ms</text>
+<rect x="532.4" y="410.0" width="44.8" height="20.0" fill="#d62728"/>
+<text x="554.8" y="405.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.01 ms</text>
+<text x="510.0" y="448" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#111827" transform="rotate(-25 510.0 448)">aww_candidate</text>
+<rect x="610.8" y="327.1" width="44.8" height="102.9" fill="#1f77b4"/>
+<text x="633.2" y="322.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.04 ms</text>
+<rect x="655.6" y="251.0" width="44.8" height="179.0" fill="#ff7f0e"/>
+<text x="678.0" y="246.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.07 ms</text>
+<rect x="700.4" y="150.2" width="44.8" height="279.8" fill="#d62728"/>
+<text x="722.8" y="145.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.10 ms</text>
+<text x="678.0" y="448" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#111827" transform="rotate(-25 678.0 448)">bpe_reference</text>
+<rect x="778.8" y="307.6" width="44.8" height="122.4" fill="#1f77b4"/>
+<text x="801.2" y="302.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.04 ms</text>
+<rect x="823.6" y="264.1" width="44.8" height="165.9" fill="#ff7f0e"/>
+<text x="846.0" y="259.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.06 ms</text>
+<rect x="868.4" y="134.3" width="44.8" height="295.7" fill="#d62728"/>
+<text x="890.8" y="129.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#111827">0.11 ms</text>
+<text x="846.0" y="448" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#111827" transform="rotate(-25 846.0 448)">char_reference</text>
+<rect x="90" y="466" width="12" height="12" fill="#1f77b4"/>
+<text x="108" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#111827">P50</text>
+<rect x="152" y="466" width="12" height="12" fill="#ff7f0e"/>
+<text x="170" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#111827">P95</text>
+<rect x="214" y="466" width="12" height="12" fill="#d62728"/>
+<text x="232" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" fill="#111827">P99</text>
+<text x="90" y="496" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" fill="#6b7280">Decode outputs differ structurally by tokenizer; latency alone is not a quality claim.</text>
+<text x="90" y="544" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10" fill="#6b7280">config sha256=5610a896cce51f69…  code sha256=f726564d5469f93e…  script sha256=52883df3a643fb31…</text>
+</svg>
