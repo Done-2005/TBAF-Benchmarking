@@ -1,0 +1,3511 @@
+{
+  "generated": "2026-12-17T21:31:06",
+  "sampling_seed_tag": "phase6_remed_train_subset_v1_20261217",
+  "k_docs": 250,
+  "datasets": {
+    "gsm8k_main": [
+      {
+        "orig_index": 6386,
+        "doc_id": "gsm8k_train_6386",
+        "path": null,
+        "utf8_bytes": 309,
+        "selection_hash": "0002cacdd7a23fdf912ce1cfc43396018a0bd46d455282c24f3744878fbd1b7a"
+      },
+      {
+        "orig_index": 6127,
+        "doc_id": "gsm8k_train_6127",
+        "path": null,
+        "utf8_bytes": 442,
+        "selection_hash": "0011bdb2772b2635d18a84eb58bc17859feb542b319faf7fa650b9aeaeeac06d"
+      },
+      {
+        "orig_index": 3905,
+        "doc_id": "gsm8k_train_3905",
+        "path": null,
+        "utf8_bytes": 623,
+        "selection_hash": "001759a5b9a417baee30a16a15c801fb147b69517db8b7c23970c3cd5ddd5690"
+      },
+      {
+        "orig_index": 6631,
+        "doc_id": "gsm8k_train_6631",
+        "path": null,
+        "utf8_bytes": 354,
+        "selection_hash": "00176c25af830d720eb4338b0e57020e319a811f354d6342f2fa8480926ff3c3"
+      },
+      {
+        "orig_index": 4628,
+        "doc_id": "gsm8k_train_4628",
+        "path": null,
+        "utf8_bytes": 343,
+        "selection_hash": "00283b8e5802dd0b52a03cd8ec741d054c482b4e2fb71d70382233c12b41c588"
+      },
+      {
+        "orig_index": 2244,
+        "doc_id": "gsm8k_train_2244",
+        "path": null,
+        "utf8_bytes": 630,
+        "selection_hash": "003763758d1433bbaf95c80aaec115aefb4de8b6da7e8c4480dfa85ea95d8f70"
+      },
+      {
+        "orig_index": 3813,
+        "doc_id": "gsm8k_train_3813",
+        "path": null,
+        "utf8_bytes": 659,
+        "selection_hash": "003f36a1aa379b34e957b9a5dd196b41beae38b801920eabbab021f7eb8e8ba7"
+      },
+      {
+        "orig_index": 1726,
+        "doc_id": "gsm8k_train_1726",
+        "path": null,
+        "utf8_bytes": 655,
+        "selection_hash": "00452a5ea0ccb0f82289c85a61148c4ce257cb8282531284a0fe50c6867cff8e"
+      },
+      {
+        "orig_index": 5994,
+        "doc_id": "gsm8k_train_5994",
+        "path": null,
+        "utf8_bytes": 344,
+        "selection_hash": "00492504e4cfe57eeecc986968e86d8ae840689783e97eb6e01f269041dd1a6a"
+      },
+      {
+        "orig_index": 2265,
+        "doc_id": "gsm8k_train_2265",
+        "path": null,
+        "utf8_bytes": 1155,
+        "selection_hash": "0058bc1ec74d51aa3661d787a494a6e0d79428ad9f7256b811bd6f50ac471d4c"
+      },
+      {
+        "orig_index": 5076,
+        "doc_id": "gsm8k_train_5076",
+        "path": null,
+        "utf8_bytes": 240,
+        "selection_hash": "0060b17e8ce58b4e4c1671c2520bf8bcf9a427e3b4ed85e77d1ccd5b0b9b3f64"
+      },
+      {
+        "orig_index": 2604,
+        "doc_id": "gsm8k_train_2604",
+        "path": null,
+        "utf8_bytes": 526,
+        "selection_hash": "006fe10de08a4e75d74c56ecf78025c0f9311d8c3140ed62b05706dfa1510c1b"
+      },
+      {
+        "orig_index": 783,
+        "doc_id": "gsm8k_train_783",
+        "path": null,
+        "utf8_bytes": 312,
+        "selection_hash": "007084c81cbfdae2912cf1c3e3ef2ac5b154d313c854ebdf7bd75a824251184c"
+      },
+      {
+        "orig_index": 2826,
+        "doc_id": "gsm8k_train_2826",
+        "path": null,
+        "utf8_bytes": 592,
+        "selection_hash": "008209a40c535dba48049f2573544f2aa184220537ac7e03ad5cea7b910f913b"
+      },
+      {
+        "orig_index": 49,
+        "doc_id": "gsm8k_train_49",
+        "path": null,
+        "utf8_bytes": 422,
+        "selection_hash": "0082910bad59f184f1f6896b1762f182ed5817a91d047eb884d69fe7d7e824c3"
+      },
+      {
+        "orig_index": 2234,
+        "doc_id": "gsm8k_train_2234",
+        "path": null,
+        "utf8_bytes": 262,
+        "selection_hash": "0096b810632fd9d949e9ec712712ee213d8fe2bb3645244fab09aeb40825e9a8"
+      },
+      {
+        "orig_index": 4523,
+        "doc_id": "gsm8k_train_4523",
+        "path": null,
+        "utf8_bytes": 618,
+        "selection_hash": "009bee8af3426d5f4eacfd34f2aaea21e505c433070bb6be2d70562b69296e3a"
+      },
+      {
+        "orig_index": 5443,
+        "doc_id": "gsm8k_train_5443",
+        "path": null,
+        "utf8_bytes": 418,
+        "selection_hash": "009ffa14190f14a02fde0393ab6b0597b19c4768e7ab4f5d12cb08cfb1e2770e"
+      },
+      {
+        "orig_index": 423,
+        "doc_id": "gsm8k_train_423",
+        "path": null,
+        "utf8_bytes": 843,
+        "selection_hash": "00a2d66661c6c9fca09abffd57ad7fbc8d88c4b09236165c5aba40110db5da7e"
+      },
+      {
+        "orig_index": 322,
+        "doc_id": "gsm8k_train_322",
+        "path": null,
+        "utf8_bytes": 364,
+        "selection_hash": "00afe1c67e3aede23972b593d763afa2c3552f68277edc7841868d3a0861db02"
+      },
+      {
+        "orig_index": 3071,
+        "doc_id": "gsm8k_train_3071",
+        "path": null,
+        "utf8_bytes": 400,
+        "selection_hash": "00b8b6181f44077023cb56265f65d70ab7490169916bd403c723b44284fa631d"
+      },
+      {
+        "orig_index": 1417,
+        "doc_id": "gsm8k_train_1417",
+        "path": null,
+        "utf8_bytes": 671,
+        "selection_hash": "00cc5a0870895b9c9a7d7ba642f12764c1508d762f7f5b02ac7a88b575cc4ba0"
+      },
+      {
+        "orig_index": 6495,
+        "doc_id": "gsm8k_train_6495",
+        "path": null,
+        "utf8_bytes": 951,
+        "selection_hash": "00cd2f064676520e369aa5b0c13c9fa58a7a17522b545e4b56108a3b86b79aa8"
+      },
+      {
+        "orig_index": 5072,
+        "doc_id": "gsm8k_train_5072",
+        "path": null,
+        "utf8_bytes": 470,
+        "selection_hash": "00db4f7651ce3f8edeb6198cf62d51071c0f0c3c7c10617716a36c47cb7942bd"
+      },
+      {
+        "orig_index": 5682,
+        "doc_id": "gsm8k_train_5682",
+        "path": null,
+        "utf8_bytes": 436,
+        "selection_hash": "011f40c3e0656aaa976a06ecf8e4479817d3af8b2c3a2fa041a2d520c73ef000"
+      },
+      {
+        "orig_index": 3385,
+        "doc_id": "gsm8k_train_3385",
+        "path": null,
+        "utf8_bytes": 384,
+        "selection_hash": "012203e2b7aabd1ed2ba5a03e0f10baee218de2f7b11d7c50153509978d8f34b"
+      },
+      {
+        "orig_index": 3448,
+        "doc_id": "gsm8k_train_3448",
+        "path": null,
+        "utf8_bytes": 324,
+        "selection_hash": "0123c507e3acb7682845110d2bb5ebe2be38ec1520d79e36dcaa98953ed2f3a1"
+      },
+      {
+        "orig_index": 24,
+        "doc_id": "gsm8k_train_24",
+        "path": null,
+        "utf8_bytes": 385,
+        "selection_hash": "012b058f0f980d83c27af99fa72b21e752ea7f02a47148f6d4ec477e40f673eb"
+      },
+      {
+        "orig_index": 4206,
+        "doc_id": "gsm8k_train_4206",
+        "path": null,
+        "utf8_bytes": 422,
+        "selection_hash": "0132aea13f9ba499a77065a36e635a1b7adfb4a829a206b9aa98891bd9431472"
+      },
+      {
+        "orig_index": 5948,
+        "doc_id": "gsm8k_train_5948",
+        "path": null,
+        "utf8_bytes": 440,
+        "selection_hash": "0154c13e52c0a702efb4c6bfe66f371cc38838e7f2c253d849f67f8170fad795"
+      },
+      {
+        "orig_index": 2484,
+        "doc_id": "gsm8k_train_2484",
+        "path": null,
+        "utf8_bytes": 417,
+        "selection_hash": "015a22b08a1895127097c0aa95c7b5413b07112a273780f685c36c629dae63df"
+      },
+      {
+        "orig_index": 4280,
+        "doc_id": "gsm8k_train_4280",
+        "path": null,
+        "utf8_bytes": 860,
+        "selection_hash": "015e6d3a13efd1727b6e98434b815fc9ebc18e4482fce16b129989e54f4f1c33"
+      },
+      {
+        "orig_index": 4871,
+        "doc_id": "gsm8k_train_4871",
+        "path": null,
+        "utf8_bytes": 731,
+        "selection_hash": "01646a3f2df5f20aa52ca6a45f56b7b6d342a5528ccc69730b5e781e0eb1f5b3"
+      },
+      {
+        "orig_index": 5,
+        "doc_id": "gsm8k_train_5",
+        "path": null,
+        "utf8_bytes": 676,
+        "selection_hash": "0166913d763557cb2ed1e32c55dd637bc2d01806dbcee792b1f475f3c6a6d6b6"
+      },
+      {
+        "orig_index": 214,
+        "doc_id": "gsm8k_train_214",
+        "path": null,
+        "utf8_bytes": 615,
+        "selection_hash": "0172028f59dd4de8152038e1e107d110a08d03bc1c7fadcf132c604bc724631a"
+      },
+      {
+        "orig_index": 2197,
+        "doc_id": "gsm8k_train_2197",
+        "path": null,
+        "utf8_bytes": 436,
+        "selection_hash": "017cc97e159e5e2ec4cc49c0445e1378b00f0f48f24ac08b9d16695c5dbb3a06"
+      },
+      {
+        "orig_index": 610,
+        "doc_id": "gsm8k_train_610",
+        "path": null,
+        "utf8_bytes": 443,
+        "selection_hash": "01848550e5871808f690c27e17b80eb674d2160732a6e85ae5b31c98cd13ec43"
+      },
+      {
+        "orig_index": 3645,
+        "doc_id": "gsm8k_train_3645",
+        "path": null,
+        "utf8_bytes": 751,
+        "selection_hash": "0188886891306ddfaf46d3084fb3ede9688b21d990dd72fec974c60ccd6473ff"
+      },
+      {
+        "orig_index": 4045,
+        "doc_id": "gsm8k_train_4045",
+        "path": null,
+        "utf8_bytes": 486,
+        "selection_hash": "018a42448520cb842f07fc867b5de2ab39d86a9626c163651489b563133111dd"
+      },
+      {
+        "orig_index": 390,
+        "doc_id": "gsm8k_train_390",
+        "path": null,
+        "utf8_bytes": 343,
+        "selection_hash": "018f5dcffef41cdc0cde46c5362db75514b4ce2bba8f355cfb4af4317fda046b"
+      },
+      {
+        "orig_index": 5724,
+        "doc_id": "gsm8k_train_5724",
+        "path": null,
+        "utf8_bytes": 712,
+        "selection_hash": "0195ba9c0c839f01e07caa011f7dcf7f01515bafdb272a481a897baf25c5768a"
+      },
+      {
+        "orig_index": 4663,
+        "doc_id": "gsm8k_train_4663",
+        "path": null,
+        "utf8_bytes": 227,
+        "selection_hash": "01a1511394277589e9fb44fccedfd3b997a51be81d4ff71f8a997d4f02d8cffd"
+      },
+      {
+        "orig_index": 918,
+        "doc_id": "gsm8k_train_918",
+        "path": null,
+        "utf8_bytes": 624,
+        "selection_hash": "01a21dcc6eed9e2a382ec974e906a4d51a6e247924b4a15058264a6a14b242dd"
+      },
+      {
+        "orig_index": 4797,
+        "doc_id": "gsm8k_train_4797",
+        "path": null,
+        "utf8_bytes": 663,
+        "selection_hash": "01b98737bdd27cde25bfd68b01e9a447996467a0ffdb921886e17e24659ffe7d"
+      },
+      {
+        "orig_index": 2452,
+        "doc_id": "gsm8k_train_2452",
+        "path": null,
+        "utf8_bytes": 379,
+        "selection_hash": "01bd02f5c06fd56dade1a334c69f172ff90699191c2052e3f8ffc3278a30d2f0"
+      },
+      {
+        "orig_index": 5812,
+        "doc_id": "gsm8k_train_5812",
+        "path": null,
+        "utf8_bytes": 444,
+        "selection_hash": "01c034947dec70418fafbb237b2d586456460db5466160676b5897cf556505db"
+      },
+      {
+        "orig_index": 3577,
+        "doc_id": "gsm8k_train_3577",
+        "path": null,
+        "utf8_bytes": 321,
+        "selection_hash": "01c3492f4ed3126ef22c1acc767f4dad3e7d8184de3d4ae921bb35bb9249e41b"
+      },
+      {
+        "orig_index": 1186,
+        "doc_id": "gsm8k_train_1186",
+        "path": null,
+        "utf8_bytes": 303,
+        "selection_hash": "01ceddaf56016ac76a7dd1e37e4629e56895d061dbd4dc0eedfad35e51ae6c12"
+      },
+      {
+        "orig_index": 3768,
+        "doc_id": "gsm8k_train_3768",
+        "path": null,
+        "utf8_bytes": 858,
+        "selection_hash": "01db7af2996b39863859052aa39c53592066ed362676632d5f5d13d1e8c6757a"
+      },
+      {
+        "orig_index": 1799,
+        "doc_id": "gsm8k_train_1799",
+        "path": null,
+        "utf8_bytes": 569,
+        "selection_hash": "01ec9cb12779728bb97143dd01133481f4cbb82bf5c3013e9055055da942d65e"
+      },
+      {
+        "orig_index": 2546,
+        "doc_id": "gsm8k_train_2546",
+        "path": null,
+        "utf8_bytes": 448,
+        "selection_hash": "01fe8cfe8139a987daff2c2234e3e4856997804ee0d142a069d5327ffd9a4d95"
+      },
+      {
+        "orig_index": 6319,
+        "doc_id": "gsm8k_train_6319",
+        "path": null,
+        "utf8_bytes": 496,
+        "selection_hash": "0207cb6b8f8ad0c78aef130f6f03f5b676a40a0a4634a285ff5472a2d0b09c2f"
+      },
+      {
+        "orig_index": 3652,
+        "doc_id": "gsm8k_train_3652",
+        "path": null,
+        "utf8_bytes": 783,
+        "selection_hash": "020e58ad80019babb77255f85f8e48b30447f8e21b07b8a6b5a192ad28620827"
+      },
+      {
+        "orig_index": 5503,
+        "doc_id": "gsm8k_train_5503",
+        "path": null,
+        "utf8_bytes": 332,
+        "selection_hash": "020fab7e2cf6e89267edfad401fb30540aabbe062be530296271d33012cb940c"
+      },
+      {
+        "orig_index": 4174,
+        "doc_id": "gsm8k_train_4174",
+        "path": null,
+        "utf8_bytes": 663,
+        "selection_hash": "021d95a365792a2a2df5e57ac31dbe04ddbfd12870297ec8eca7f0bd7ecb691f"
+      },
+      {
+        "orig_index": 5001,
+        "doc_id": "gsm8k_train_5001",
+        "path": null,
+        "utf8_bytes": 811,
+        "selection_hash": "022a41c67164e616cbcc21b5001eec062c370b44652b9713dd49da733c105e3f"
+      },
+      {
+        "orig_index": 3293,
+        "doc_id": "gsm8k_train_3293",
+        "path": null,
+        "utf8_bytes": 550,
+        "selection_hash": "022f9658a52bf20043dcbdad8a473af46496be564b33730a7187bb1d064c5f9b"
+      },
+      {
+        "orig_index": 3251,
+        "doc_id": "gsm8k_train_3251",
+        "path": null,
+        "utf8_bytes": 403,
+        "selection_hash": "023811011c423f00a9c298ece0baf20cfa3336a6588f88c94c0325d3bcd07db7"
+      },
+      {
+        "orig_index": 5024,
+        "doc_id": "gsm8k_train_5024",
+        "path": null,
+        "utf8_bytes": 679,
+        "selection_hash": "0243ac7909bdb1fb882dee73bb85080758f503eed818ca9e8286ce7f8b8fcb9d"
+      },
+      {
+        "orig_index": 5975,
+        "doc_id": "gsm8k_train_5975",
+        "path": null,
+        "utf8_bytes": 399,
+        "selection_hash": "02552993cb8b34b50d853b713168619106dada26fe6655e1939928ae18a8d7b5"
+      },
+      {
+        "orig_index": 1885,
+        "doc_id": "gsm8k_train_1885",
+        "path": null,
+        "utf8_bytes": 447,
+        "selection_hash": "02566cde31546dc1e2869ce1b12e1d6e22d5275a61a5dcb4946154bc806762b9"
+      },
+      {
+        "orig_index": 5311,
+        "doc_id": "gsm8k_train_5311",
+        "path": null,
+        "utf8_bytes": 766,
+        "selection_hash": "025ee7eb55965f2f91966e09bc10b5ea264557b9078809bccb4abb3eb41aa833"
+      },
+      {
+        "orig_index": 2502,
+        "doc_id": "gsm8k_train_2502",
+        "path": null,
+        "utf8_bytes": 474,
+        "selection_hash": "025ff392a18a147165237a23a36ecc90950c4e2b6843ff47bd35fd7ccc283b7f"
+      },
+      {
+        "orig_index": 6057,
+        "doc_id": "gsm8k_train_6057",
+        "path": null,
+        "utf8_bytes": 1231,
+        "selection_hash": "02686ca102889547544ab563dc58dbcbea920ecb8ed7ff30c02c6c95baaf90c9"
+      },
+      {
+        "orig_index": 5491,
+        "doc_id": "gsm8k_train_5491",
+        "path": null,
+        "utf8_bytes": 362,
+        "selection_hash": "0277157a3b71bc5a09c4182a3e595033e41e679548a4be3f339b491ae48340d1"
+      },
+      {
+        "orig_index": 535,
+        "doc_id": "gsm8k_train_535",
+        "path": null,
+        "utf8_bytes": 403,
+        "selection_hash": "0278c1f04812c042f0935aba2bc92194f8bb11f4585b6729f17ef3d8b43a39fb"
+      },
+      {
+        "orig_index": 5746,
+        "doc_id": "gsm8k_train_5746",
+        "path": null,
+        "utf8_bytes": 1105,
+        "selection_hash": "027a910671da5829db147f159891ca75e697606533686e5e98ab8cf63dd6af96"
+      },
+      {
+        "orig_index": 5830,
+        "doc_id": "gsm8k_train_5830",
+        "path": null,
+        "utf8_bytes": 523,
+        "selection_hash": "028bf9a6aa4c498269163465b481416e068895f06aa9225f87a0963792608ce7"
+      },
+      {
+        "orig_index": 5489,
+        "doc_id": "gsm8k_train_5489",
+        "path": null,
+        "utf8_bytes": 437,
+        "selection_hash": "029791987145f39c352f75f74243834aa2e9430084e146ee9afcb83dcb48bb72"
+      },
+      {
+        "orig_index": 4940,
+        "doc_id": "gsm8k_train_4940",
+        "path": null,
+        "utf8_bytes": 570,
+        "selection_hash": "029848636550054771e2cbe80de1db5e442720c8bbd98d6538e883b50e9a5ee1"
+      },
+      {
+        "orig_index": 4964,
+        "doc_id": "gsm8k_train_4964",
+        "path": null,
+        "utf8_bytes": 311,
+        "selection_hash": "029ec78a21e4263e428b9a3d64400fd3f67b387c90f4fbba4e858c98660a9a68"
+      },
+      {
+        "orig_index": 3575,
+        "doc_id": "gsm8k_train_3575",
+        "path": null,
+        "utf8_bytes": 731,
+        "selection_hash": "029f0a62fb5361a40fdec1f6fc6657dfc00b40fa1e0947dda572acd48dca24e2"
+      },
+      {
+        "orig_index": 5326,
+        "doc_id": "gsm8k_train_5326",
+        "path": null,
+        "utf8_bytes": 920,
+        "selection_hash": "02a72edb3a59519e888296a45e4e7b41ea5d7177656b77fa952152155fb8f86b"
+      },
+      {
+        "orig_index": 4305,
+        "doc_id": "gsm8k_train_4305",
+        "path": null,
+        "utf8_bytes": 399,
+        "selection_hash": "02aaa6f4288cf7b20d7a9c5cbc2b102907bb324661c6afe88a7cdf1d02755638"
+      },
+      {
+        "orig_index": 420,
+        "doc_id": "gsm8k_train_420",
+        "path": null,
+        "utf8_bytes": 599,
+        "selection_hash": "02aea742b0c97ecdd87d0f05bccc80f0be040ae56b4cc5fcde1c217ca1bdc1e0"
+      },
+      {
+        "orig_index": 1768,
+        "doc_id": "gsm8k_train_1768",
+        "path": null,
+        "utf8_bytes": 287,
+        "selection_hash": "02b79560a6b28d4afba2704755bbf147cdc1f18ec0ecdb2a1f437bd040f19edc"
+      },
+      {
+        "orig_index": 2162,
+        "doc_id": "gsm8k_train_2162",
+        "path": null,
+        "utf8_bytes": 306,
+        "selection_hash": "02c4f67161773c190a17ff2e257eac15432cf7b10458adae0d3698ca87f53d65"
+      },
+      {
+        "orig_index": 2965,
+        "doc_id": "gsm8k_train_2965",
+        "path": null,
+        "utf8_bytes": 427,
+        "selection_hash": "02c7f0ea63267411377c9b378d400a3d22f02b8aec07b40250543ed26770924c"
+      },
+      {
+        "orig_index": 763,
+        "doc_id": "gsm8k_train_763",
+        "path": null,
+        "utf8_bytes": 432,
+        "selection_hash": "02ca8695493d55a64f51d8159516fa160b1e76ca3d9cbf513a3141ece45e5896"
+      },
+      {
+        "orig_index": 6697,
+        "doc_id": "gsm8k_train_6697",
+        "path": null,
+        "utf8_bytes": 552,
+        "selection_hash": "031668e4d0aaf755364df1a71c5c5526f2e8f5fb540a664ddebb7ad14c8cb1a3"
+      },
+      {
+        "orig_index": 5789,
+        "doc_id": "gsm8k_train_5789",
+        "path": null,
+        "utf8_bytes": 617,
+        "selection_hash": "0317ccff448fcca5c4b488049df454e32138f6ebe48dd4d71c926de642e6c192"
+      },
+      {
+        "orig_index": 6640,
+        "doc_id": "gsm8k_train_6640",
+        "path": null,
+        "utf8_bytes": 633,
+        "selection_hash": "031ed8af4e5ea7639c86a33961210d325c2973ae93967cee3187a8c51f4a51f3"
+      },
+      {
+        "orig_index": 5907,
+        "doc_id": "gsm8k_train_5907",
+        "path": null,
+        "utf8_bytes": 605,
+        "selection_hash": "03352a57b88a18e6cf180426a82d198a962856e221282a4c543bbc190c5b74f9"
+      },
+      {
+        "orig_index": 3706,
+        "doc_id": "gsm8k_train_3706",
+        "path": null,
+        "utf8_bytes": 631,
+        "selection_hash": "033df744dc26658cbd56483684a09ea10098b118f53229bb5377c4178819d221"
+      },
+      {
+        "orig_index": 4195,
+        "doc_id": "gsm8k_train_4195",
+        "path": null,
+        "utf8_bytes": 362,
+        "selection_hash": "033ff6d91f287e85cde347a497c5d4d612454223df0bfc4513b45e8a56b576de"
+      },
+      {
+        "orig_index": 6179,
+        "doc_id": "gsm8k_train_6179",
+        "path": null,
+        "utf8_bytes": 441,
+        "selection_hash": "034c5393ea5460f2e1c81b70de82cfa26469b8a8bbc235ed80a67a02a6c27b8d"
+      },
+      {
+        "orig_index": 573,
+        "doc_id": "gsm8k_train_573",
+        "path": null,
+        "utf8_bytes": 438,
+        "selection_hash": "03510db7471ecf49f8da1029694befe44698af10016f721355f2817206958b6d"
+      },
+      {
+        "orig_index": 4351,
+        "doc_id": "gsm8k_train_4351",
+        "path": null,
+        "utf8_bytes": 555,
+        "selection_hash": "0354ca3315af4bf5c99c101fd632cbbecd002a74b30e803f438a7d716fbf00a5"
+      },
+      {
+        "orig_index": 196,
+        "doc_id": "gsm8k_train_196",
+        "path": null,
+        "utf8_bytes": 445,
+        "selection_hash": "036ad9505ca47d230683be77b280d31f19b02f2950c65d43f1002114cab152a3"
+      },
+      {
+        "orig_index": 2629,
+        "doc_id": "gsm8k_train_2629",
+        "path": null,
+        "utf8_bytes": 561,
+        "selection_hash": "036ae059b57a389b201dbfac825dd38d6145d2dac09159d88d7c0d1eb0eda103"
+      },
+      {
+        "orig_index": 6590,
+        "doc_id": "gsm8k_train_6590",
+        "path": null,
+        "utf8_bytes": 357,
+        "selection_hash": "03761c03d88a5b2ed43b16a391b6521fac91aa14e6dee1fbfe6790c0ac9168db"
+      },
+      {
+        "orig_index": 2859,
+        "doc_id": "gsm8k_train_2859",
+        "path": null,
+        "utf8_bytes": 403,
+        "selection_hash": "037a3cda245f6edf6465957b52034706a979ca4e3e616b7b90d6530140369b0b"
+      },
+      {
+        "orig_index": 3761,
+        "doc_id": "gsm8k_train_3761",
+        "path": null,
+        "utf8_bytes": 855,
+        "selection_hash": "037bb1cd1e6fa0dd82702f9a863c1fcf1b315c04721cf41516c53d017c9a46ec"
+      },
+      {
+        "orig_index": 4125,
+        "doc_id": "gsm8k_train_4125",
+        "path": null,
+        "utf8_bytes": 489,
+        "selection_hash": "039e25117c5b54cc794a402800a1cf4051d11a753e024690928e8c072eaa0ab7"
+      },
+      {
+        "orig_index": 5005,
+        "doc_id": "gsm8k_train_5005",
+        "path": null,
+        "utf8_bytes": 349,
+        "selection_hash": "03af9758aa950c7d6d9e76436a058ba3adce42cf9a2eea4b19e420b55e039fb3"
+      },
+      {
+        "orig_index": 259,
+        "doc_id": "gsm8k_train_259",
+        "path": null,
+        "utf8_bytes": 508,
+        "selection_hash": "03c1c7de8542faaff62867a97947047a71c756705d925a2e9808e21585220190"
+      },
+      {
+        "orig_index": 6075,
+        "doc_id": "gsm8k_train_6075",
+        "path": null,
+        "utf8_bytes": 398,
+        "selection_hash": "03c3b9fd924714de992efac16c32919089605ec06b3fbe4745e817c8606fdf6f"
+      },
+      {
+        "orig_index": 4189,
+        "doc_id": "gsm8k_train_4189",
+        "path": null,
+        "utf8_bytes": 558,
+        "selection_hash": "03cef2d5ec4a32eb0a393005d2efa0d1eb329e9ea4fa883795c3fa279899de1a"
+      },
+      {
+        "orig_index": 445,
+        "doc_id": "gsm8k_train_445",
+        "path": null,
+        "utf8_bytes": 325,
+        "selection_hash": "03d8df94516fb2f858b68372337999ee5427b0cfd1987c28a9629cf8e09f398d"
+      },
+      {
+        "orig_index": 2938,
+        "doc_id": "gsm8k_train_2938",
+        "path": null,
+        "utf8_bytes": 394,
+        "selection_hash": "03e0c2a023bb9985f7b1be1e0f04b197de2373c10f879eab52e4b6a9454e4cd6"
+      },
+      {
+        "orig_index": 1269,
+        "doc_id": "gsm8k_train_1269",
+        "path": null,
+        "utf8_bytes": 409,
+        "selection_hash": "03e258eb137c97b827468a20beb2939d4fd6cab036cf1466741ac8f6cc73ecd8"
+      },
+      {
+        "orig_index": 3207,
+        "doc_id": "gsm8k_train_3207",
+        "path": null,
+        "utf8_bytes": 585,
+        "selection_hash": "03e770408c669613905b82a06c4cb0534a2f3bdc76e455f44db5762322d47554"
+      },
+      {
+        "orig_index": 5056,
+        "doc_id": "gsm8k_train_5056",
+        "path": null,
+        "utf8_bytes": 499,
+        "selection_hash": "03f99a528c1f4563d5adcc0f74b29e32476755c1937edef936768da788365d6e"
+      },
+      {
+        "orig_index": 6420,
+        "doc_id": "gsm8k_train_6420",
+        "path": null,
+        "utf8_bytes": 664,
+        "selection_hash": "0409611fb31b90a51f515f80d6535cef7a2be47a222a82135ad465ab148fc631"
+      },
+      {
+        "orig_index": 2755,
+        "doc_id": "gsm8k_train_2755",
+        "path": null,
+        "utf8_bytes": 584,
+        "selection_hash": "040c6c8a55bc5214b46bde296328de8980e6361ad88cb0036c89dd437229eb8a"
+      },
+      {
+        "orig_index": 3392,
+        "doc_id": "gsm8k_train_3392",
+        "path": null,
+        "utf8_bytes": 842,
+        "selection_hash": "040eb46da4a8d51b6ebc383eca58b60d5d928e27a51963fee305e59e2bd4db38"
+      },
+      {
+        "orig_index": 261,
+        "doc_id": "gsm8k_train_261",
+        "path": null,
+        "utf8_bytes": 330,
+        "selection_hash": "04104816e742a657fa060e9777ab390b3a2ea3498fbc42a2ac3562416bda7e73"
+      },
+      {
+        "orig_index": 1408,
+        "doc_id": "gsm8k_train_1408",
+        "path": null,
+        "utf8_bytes": 720,
+        "selection_hash": "04130e4bf6c4d3e10796baaeb270c266208c67e6b5ab1d647a6689255baa34c1"
+      },
+      {
+        "orig_index": 1297,
+        "doc_id": "gsm8k_train_1297",
+        "path": null,
+        "utf8_bytes": 551,
+        "selection_hash": "0415e46090feb6e0190514c396b19c9f164877d5604eb7041b1957b25e5d4dfc"
+      },
+      {
+        "orig_index": 3921,
+        "doc_id": "gsm8k_train_3921",
+        "path": null,
+        "utf8_bytes": 389,
+        "selection_hash": "041a4a8d7767e394c036809f7cf2ffe2982670c2a3737359fb3c103f8b078845"
+      },
+      {
+        "orig_index": 2514,
+        "doc_id": "gsm8k_train_2514",
+        "path": null,
+        "utf8_bytes": 875,
+        "selection_hash": "042183e323f8afbbc81765e24c17cbf0741578f3ded6e2b72436902900bc2719"
+      },
+      {
+        "orig_index": 5825,
+        "doc_id": "gsm8k_train_5825",
+        "path": null,
+        "utf8_bytes": 561,
+        "selection_hash": "043805316889ce8ffa975ac9d2486a1b1860e8437c17f239f0939967f230bc68"
+      },
+      {
+        "orig_index": 5255,
+        "doc_id": "gsm8k_train_5255",
+        "path": null,
+        "utf8_bytes": 573,
+        "selection_hash": "043a01583a66db1680d6c00b0322793200dce0fb7c30dcd67659e529cdf775d0"
+      },
+      {
+        "orig_index": 4332,
+        "doc_id": "gsm8k_train_4332",
+        "path": null,
+        "utf8_bytes": 761,
+        "selection_hash": "043a8e4ba81a99b2dd8cadb7720b87327973c031818d97015ae7f4862073268e"
+      },
+      {
+        "orig_index": 191,
+        "doc_id": "gsm8k_train_191",
+        "path": null,
+        "utf8_bytes": 343,
+        "selection_hash": "043e7d875bad99b8b5abc5f5147b625ce0d019754b29caa502b33cf17e83e7df"
+      },
+      {
+        "orig_index": 3990,
+        "doc_id": "gsm8k_train_3990",
+        "path": null,
+        "utf8_bytes": 992,
+        "selection_hash": "044b4b5ea7ee16a8dc1ce13612013cf20395c1456f7a92fa69ca0a2303f64d00"
+      },
+      {
+        "orig_index": 6563,
+        "doc_id": "gsm8k_train_6563",
+        "path": null,
+        "utf8_bytes": 418,
+        "selection_hash": "044e2ed81399312fa84e42b4bf602a16a41c789f9eafd28875fc7c1eac669fc4"
+      },
+      {
+        "orig_index": 2172,
+        "doc_id": "gsm8k_train_2172",
+        "path": null,
+        "utf8_bytes": 829,
+        "selection_hash": "04572dc4a7746f30ff1048cefd4acb2b23c2d6ed8a945fbb6bfd23a53c2cc320"
+      },
+      {
+        "orig_index": 373,
+        "doc_id": "gsm8k_train_373",
+        "path": null,
+        "utf8_bytes": 605,
+        "selection_hash": "04575fcd75065492a3d6489a041a445024428ccebc803d6dac0bd17624c5a594"
+      },
+      {
+        "orig_index": 3108,
+        "doc_id": "gsm8k_train_3108",
+        "path": null,
+        "utf8_bytes": 497,
+        "selection_hash": "045fd3285be477012852ceadb9775afe3f6fdb6c56ee46e73496f0028485bc45"
+      },
+      {
+        "orig_index": 4248,
+        "doc_id": "gsm8k_train_4248",
+        "path": null,
+        "utf8_bytes": 618,
+        "selection_hash": "047a8ab1b563d19797cacd2fa489dec0ebba1d55f10b66268080c8539ee71d3c"
+      },
+      {
+        "orig_index": 5577,
+        "doc_id": "gsm8k_train_5577",
+        "path": null,
+        "utf8_bytes": 427,
+        "selection_hash": "0486678fd11886f61eb85a046dd813d41d1a46447f562f0d03d1945900bc0305"
+      },
+      {
+        "orig_index": 5241,
+        "doc_id": "gsm8k_train_5241",
+        "path": null,
+        "utf8_bytes": 476,
+        "selection_hash": "04875c4ed07ba0d705508e73c2f7f45377ba85a997df02052f1d43da133dd618"
+      },
+      {
+        "orig_index": 5926,
+        "doc_id": "gsm8k_train_5926",
+        "path": null,
+        "utf8_bytes": 545,
+        "selection_hash": "048c95443647b42fa456dad64c34a0bb598f33faa793eab2df71780895d48de0"
+      },
+      {
+        "orig_index": 1382,
+        "doc_id": "gsm8k_train_1382",
+        "path": null,
+        "utf8_bytes": 326,
+        "selection_hash": "0497a7197e48bb51a9ffe9ebc3bfe2f5454da9d8f06f8e9eb26724f9fee66125"
+      },
+      {
+        "orig_index": 4165,
+        "doc_id": "gsm8k_train_4165",
+        "path": null,
+        "utf8_bytes": 371,
+        "selection_hash": "04a0b2c809950f3a1a1dc7f8d36034fa2506aca8aaa515c7242106023d44537c"
+      },
+      {
+        "orig_index": 2695,
+        "doc_id": "gsm8k_train_2695",
+        "path": null,
+        "utf8_bytes": 1141,
+        "selection_hash": "04a8a0d41259fff252dc92f7d4f4de679dc6a8d16397d001b63b9b2546a396f2"
+      },
+      {
+        "orig_index": 3606,
+        "doc_id": "gsm8k_train_3606",
+        "path": null,
+        "utf8_bytes": 565,
+        "selection_hash": "04ad5f531b100eaf25b71e017d52b27c28a52595dae844266ba0e7fd87a5f7f8"
+      },
+      {
+        "orig_index": 6231,
+        "doc_id": "gsm8k_train_6231",
+        "path": null,
+        "utf8_bytes": 763,
+        "selection_hash": "04aefa8c0d5e8409fac94979d65f21371de471d4b722e78eb1d0b41873218a2c"
+      },
+      {
+        "orig_index": 70,
+        "doc_id": "gsm8k_train_70",
+        "path": null,
+        "utf8_bytes": 499,
+        "selection_hash": "04b1c7291205f74655c9aa64c88a9a2544b0a87c0ee07fed5168cec05314a1bc"
+      },
+      {
+        "orig_index": 6658,
+        "doc_id": "gsm8k_train_6658",
+        "path": null,
+        "utf8_bytes": 617,
+        "selection_hash": "04b96bfb97508a9ed759d28112b5024a851d2e1213ddd71342db5b76435123c3"
+      },
+      {
+        "orig_index": 6219,
+        "doc_id": "gsm8k_train_6219",
+        "path": null,
+        "utf8_bytes": 368,
+        "selection_hash": "04be941edd84d4c5640ccb71a01f11112b89d6e1d3bcdd572c33516d04b291c8"
+      },
+      {
+        "orig_index": 6136,
+        "doc_id": "gsm8k_train_6136",
+        "path": null,
+        "utf8_bytes": 1018,
+        "selection_hash": "04c64f67f29b2f38a4616b413bd45e1ca0ba670bb1a343292ed891bd13a7324e"
+      },
+      {
+        "orig_index": 4456,
+        "doc_id": "gsm8k_train_4456",
+        "path": null,
+        "utf8_bytes": 501,
+        "selection_hash": "04c94faee560b342df99a2afc9b34966570d3b7a7cd5ef6a01ab5253a0bee2df"
+      },
+      {
+        "orig_index": 1235,
+        "doc_id": "gsm8k_train_1235",
+        "path": null,
+        "utf8_bytes": 290,
+        "selection_hash": "04cb5f2595f08a0de8634e0fa139d9ded5dab29af5b9760c1b8475f16de7f9d5"
+      },
+      {
+        "orig_index": 6711,
+        "doc_id": "gsm8k_train_6711",
+        "path": null,
+        "utf8_bytes": 675,
+        "selection_hash": "04cbd9563a3b38098dafd445071303477d624691dc5689d26963adf2aeb0a776"
+      },
+      {
+        "orig_index": 2247,
+        "doc_id": "gsm8k_train_2247",
+        "path": null,
+        "utf8_bytes": 902,
+        "selection_hash": "04cda27eea7d156ed01ccd1c3861f3adaa789ff3dcf7b9beed8f73c3cfec38f5"
+      },
+      {
+        "orig_index": 566,
+        "doc_id": "gsm8k_train_566",
+        "path": null,
+        "utf8_bytes": 551,
+        "selection_hash": "04e73757f32e5d5fa9c096593299bc826d6579659a50c6ff1d2a5c578204fd5e"
+      },
+      {
+        "orig_index": 6687,
+        "doc_id": "gsm8k_train_6687",
+        "path": null,
+        "utf8_bytes": 544,
+        "selection_hash": "04e8cdc8f81f0e7649c9bc207c741b76b0474d45efbe07a5af3d2b4b578a5e06"
+      },
+      {
+        "orig_index": 3335,
+        "doc_id": "gsm8k_train_3335",
+        "path": null,
+        "utf8_bytes": 496,
+        "selection_hash": "051ac8cd474f94dbb64b779fbbcc58a07db75d75a920aea30ca22c9e7f21b493"
+      },
+      {
+        "orig_index": 336,
+        "doc_id": "gsm8k_train_336",
+        "path": null,
+        "utf8_bytes": 667,
+        "selection_hash": "051ecc02c0d4a7380ec6464859fc55714812c95709bf00faaeb9dc022b3c38a6"
+      },
+      {
+        "orig_index": 5409,
+        "doc_id": "gsm8k_train_5409",
+        "path": null,
+        "utf8_bytes": 782,
+        "selection_hash": "052451368331dd02cd258e4ce5126c82cc654785bdd96a416c31e02c4858cee4"
+      },
+      {
+        "orig_index": 500,
+        "doc_id": "gsm8k_train_500",
+        "path": null,
+        "utf8_bytes": 711,
+        "selection_hash": "0525bf1cbdfad8231b29a9f2797fd313a1d875d6be37c2a66b390535066f1354"
+      },
+      {
+        "orig_index": 601,
+        "doc_id": "gsm8k_train_601",
+        "path": null,
+        "utf8_bytes": 451,
+        "selection_hash": "052cf63ca9163531cc6d3ffb51d4beac4963ca7751d8a45bc67f2aafa8356a6b"
+      },
+      {
+        "orig_index": 6657,
+        "doc_id": "gsm8k_train_6657",
+        "path": null,
+        "utf8_bytes": 443,
+        "selection_hash": "0534b1ee50e3aac808f9221dcb8749c2162a4fbe9d49ee380dc0ce022914cb61"
+      },
+      {
+        "orig_index": 6318,
+        "doc_id": "gsm8k_train_6318",
+        "path": null,
+        "utf8_bytes": 663,
+        "selection_hash": "054ad2dca9211a51008e6dbb3f3385cd3ea0f06111eb424b5833c3b7d721098c"
+      },
+      {
+        "orig_index": 4390,
+        "doc_id": "gsm8k_train_4390",
+        "path": null,
+        "utf8_bytes": 789,
+        "selection_hash": "05554fbdbecd83012a60bdd073ae5b684ba963c469954dd1201cc4ba73ee4e17"
+      },
+      {
+        "orig_index": 4682,
+        "doc_id": "gsm8k_train_4682",
+        "path": null,
+        "utf8_bytes": 678,
+        "selection_hash": "0562a8c1064ba7c9042597d601de123df3643e3d9b598772484e8728909f0e53"
+      },
+      {
+        "orig_index": 4999,
+        "doc_id": "gsm8k_train_4999",
+        "path": null,
+        "utf8_bytes": 211,
+        "selection_hash": "05658a0e3fb261148e9de1f67b8c3aaee6b95b35d1998898ae68923c3c52e137"
+      },
+      {
+        "orig_index": 1431,
+        "doc_id": "gsm8k_train_1431",
+        "path": null,
+        "utf8_bytes": 413,
+        "selection_hash": "0575d53b9a0daaecc787f3b73f632ac98175f020152098d39f084f89ea167c83"
+      },
+      {
+        "orig_index": 3994,
+        "doc_id": "gsm8k_train_3994",
+        "path": null,
+        "utf8_bytes": 430,
+        "selection_hash": "057ad8aed6485642a1cbcea9d0f1aa07d46f0e271b28d2dddee0adca3abd65df"
+      },
+      {
+        "orig_index": 5195,
+        "doc_id": "gsm8k_train_5195",
+        "path": null,
+        "utf8_bytes": 554,
+        "selection_hash": "057f184fb12f911689a0a80b22002898b70714783c7e25fcbd5212374b2c8de3"
+      },
+      {
+        "orig_index": 4196,
+        "doc_id": "gsm8k_train_4196",
+        "path": null,
+        "utf8_bytes": 327,
+        "selection_hash": "0581ec5791f23da1ffeaf72b7ee78e8c3674b06296ed2e90fd13592f7ee62b56"
+      },
+      {
+        "orig_index": 2042,
+        "doc_id": "gsm8k_train_2042",
+        "path": null,
+        "utf8_bytes": 1065,
+        "selection_hash": "0585174eea632c42b354fae9de1e72a4b5295028cec4ef92f25e8e0b8a60ac30"
+      },
+      {
+        "orig_index": 1446,
+        "doc_id": "gsm8k_train_1446",
+        "path": null,
+        "utf8_bytes": 510,
+        "selection_hash": "0587d34e4e08a844426ae7bd5e0597908f1b212b062fd71226bfedc9cda87704"
+      },
+      {
+        "orig_index": 6036,
+        "doc_id": "gsm8k_train_6036",
+        "path": null,
+        "utf8_bytes": 436,
+        "selection_hash": "059e188f70785d4713ebab494050e878600d27dfe4c9c5f34bd774a77a1e747a"
+      },
+      {
+        "orig_index": 4173,
+        "doc_id": "gsm8k_train_4173",
+        "path": null,
+        "utf8_bytes": 681,
+        "selection_hash": "05a45b49a218aa812c8c76641039b3e7f9507ad062270a6c0aeab013f58e3b67"
+      },
+      {
+        "orig_index": 3428,
+        "doc_id": "gsm8k_train_3428",
+        "path": null,
+        "utf8_bytes": 471,
+        "selection_hash": "05c730062f22e2548cbc22ea11b05bd30515bb9ecd1122e36c38b4b322738e57"
+      },
+      {
+        "orig_index": 6169,
+        "doc_id": "gsm8k_train_6169",
+        "path": null,
+        "utf8_bytes": 324,
+        "selection_hash": "05d0f5ad225fcb29254f83088dd87b081ff6c652c9c242f401c2cdb2f709a4a1"
+      },
+      {
+        "orig_index": 5043,
+        "doc_id": "gsm8k_train_5043",
+        "path": null,
+        "utf8_bytes": 502,
+        "selection_hash": "05d4d2c93b1f57f132f0961ef585af04d173915378941f5a0af6a4dc01291f9a"
+      },
+      {
+        "orig_index": 2388,
+        "doc_id": "gsm8k_train_2388",
+        "path": null,
+        "utf8_bytes": 549,
+        "selection_hash": "05da490b9cb738da53e96569e2e5057208fdbc51567d6cd33543012c580807e5"
+      },
+      {
+        "orig_index": 5942,
+        "doc_id": "gsm8k_train_5942",
+        "path": null,
+        "utf8_bytes": 668,
+        "selection_hash": "05ddd868fd6501d48e095862a21a387d97d5b6a8e3cfa5b8a694c5c469a0886f"
+      },
+      {
+        "orig_index": 4840,
+        "doc_id": "gsm8k_train_4840",
+        "path": null,
+        "utf8_bytes": 386,
+        "selection_hash": "05e0b7c738d2441c183cc7baf892345b372acb8c22dd10df0c5f4f0c2e6fbdda"
+      },
+      {
+        "orig_index": 399,
+        "doc_id": "gsm8k_train_399",
+        "path": null,
+        "utf8_bytes": 441,
+        "selection_hash": "05ea695d5cda6b1fc4f930388dc48152de93560afd5c4506f01d9790245359d1"
+      },
+      {
+        "orig_index": 10,
+        "doc_id": "gsm8k_train_10",
+        "path": null,
+        "utf8_bytes": 370,
+        "selection_hash": "05f801a50526a017d00492a2dcbccdd5a474c529cbd1d37fb865923e802fe680"
+      },
+      {
+        "orig_index": 6622,
+        "doc_id": "gsm8k_train_6622",
+        "path": null,
+        "utf8_bytes": 388,
+        "selection_hash": "05f93eae6892e2c74c230144a151ec3f421a3e2c4b175ee9f0d0170abadc8d2a"
+      },
+      {
+        "orig_index": 4889,
+        "doc_id": "gsm8k_train_4889",
+        "path": null,
+        "utf8_bytes": 634,
+        "selection_hash": "0602f82ec38fa9020016dbc0a1b769d038054a4c8c14556c250b7a62f5ce4f5e"
+      },
+      {
+        "orig_index": 6557,
+        "doc_id": "gsm8k_train_6557",
+        "path": null,
+        "utf8_bytes": 636,
+        "selection_hash": "0605e5de1c2db19d5dd170c5435f40690104481e8ccd774f4fe2a213ee0f846a"
+      },
+      {
+        "orig_index": 6080,
+        "doc_id": "gsm8k_train_6080",
+        "path": null,
+        "utf8_bytes": 600,
+        "selection_hash": "060db6c7117fa0aa344c59a38695fcf9e08777663fa72320efc757fe3c764f5d"
+      },
+      {
+        "orig_index": 2894,
+        "doc_id": "gsm8k_train_2894",
+        "path": null,
+        "utf8_bytes": 766,
+        "selection_hash": "060ee5a66a0df27697713f046e8a1b36d49991e9d6292107dc726366eccf5b2a"
+      },
+      {
+        "orig_index": 1266,
+        "doc_id": "gsm8k_train_1266",
+        "path": null,
+        "utf8_bytes": 865,
+        "selection_hash": "06175d63e5b3a9b755df1bc8a077b960513d4813556804a9cf5b8ffb99ea1e28"
+      },
+      {
+        "orig_index": 1421,
+        "doc_id": "gsm8k_train_1421",
+        "path": null,
+        "utf8_bytes": 687,
+        "selection_hash": "061ad327b3184adb6a41e052b42f364d1d646a8cea9ab11ca1f09db7e99ea0dd"
+      },
+      {
+        "orig_index": 2211,
+        "doc_id": "gsm8k_train_2211",
+        "path": null,
+        "utf8_bytes": 377,
+        "selection_hash": "061d27c58e29cc08c104dd6520e3ae2e6a45aa0ff029ebb5512523bc6eb47356"
+      },
+      {
+        "orig_index": 6500,
+        "doc_id": "gsm8k_train_6500",
+        "path": null,
+        "utf8_bytes": 319,
+        "selection_hash": "0624d1718e730d3553abbe705ac59cebec18220c7abccb01e049d85dec62444e"
+      },
+      {
+        "orig_index": 2677,
+        "doc_id": "gsm8k_train_2677",
+        "path": null,
+        "utf8_bytes": 632,
+        "selection_hash": "0629c00ce5c0d6737ead6c14c4df4057025813f08d1ad894bd38f426837029fe"
+      },
+      {
+        "orig_index": 436,
+        "doc_id": "gsm8k_train_436",
+        "path": null,
+        "utf8_bytes": 653,
+        "selection_hash": "062b00b92989e5ac863ed0b43a01d566aebc3fcbe669b899fbda898b2c2b6ef3"
+      },
+      {
+        "orig_index": 124,
+        "doc_id": "gsm8k_train_124",
+        "path": null,
+        "utf8_bytes": 218,
+        "selection_hash": "063052fcb6ff9fdb6de07e1c0c3f3c8f00490a43597f38adc284080e820ec47d"
+      },
+      {
+        "orig_index": 3512,
+        "doc_id": "gsm8k_train_3512",
+        "path": null,
+        "utf8_bytes": 448,
+        "selection_hash": "0632ae3a93e2e78e0a053da5dfda226ad01d25161b3ab2035fcdef66a594c671"
+      },
+      {
+        "orig_index": 6305,
+        "doc_id": "gsm8k_train_6305",
+        "path": null,
+        "utf8_bytes": 373,
+        "selection_hash": "06451aa15cd75224b69193fdbbfc0c5a58746d28201665897b7b6f1d9df4fb53"
+      },
+      {
+        "orig_index": 203,
+        "doc_id": "gsm8k_train_203",
+        "path": null,
+        "utf8_bytes": 422,
+        "selection_hash": "0652f615220011dd2f9247c3e2a4a28167bbf77505b6967a80e104c392199da4"
+      },
+      {
+        "orig_index": 6265,
+        "doc_id": "gsm8k_train_6265",
+        "path": null,
+        "utf8_bytes": 625,
+        "selection_hash": "06575416a20fcd17c0ab3ce0f3c7158e4857444b81249f272b87bc4fad67ac92"
+      },
+      {
+        "orig_index": 5438,
+        "doc_id": "gsm8k_train_5438",
+        "path": null,
+        "utf8_bytes": 466,
+        "selection_hash": "065e52dfc052b89f9d3f3e336372f6c08b1a52065b37fb02aed7cf89befd7d05"
+      },
+      {
+        "orig_index": 289,
+        "doc_id": "gsm8k_train_289",
+        "path": null,
+        "utf8_bytes": 505,
+        "selection_hash": "066ae8d49a1c5be7bd234b669fa98e3396b4f5c212115798e36d6e976119aa2f"
+      },
+      {
+        "orig_index": 4903,
+        "doc_id": "gsm8k_train_4903",
+        "path": null,
+        "utf8_bytes": 1011,
+        "selection_hash": "0678f05c40af9a64796bf0f9eba047022e67c362e5d7df69fd82abde3fec1e0b"
+      },
+      {
+        "orig_index": 5513,
+        "doc_id": "gsm8k_train_5513",
+        "path": null,
+        "utf8_bytes": 405,
+        "selection_hash": "06791e3939f2839ccbd3ba5ede00fa94f682a1215169b5a0504f8fabd6768767"
+      },
+      {
+        "orig_index": 4170,
+        "doc_id": "gsm8k_train_4170",
+        "path": null,
+        "utf8_bytes": 224,
+        "selection_hash": "0685715910aacc2ff721cd3f148b75446df07e0166f1feb3f2658c242f601b19"
+      },
+      {
+        "orig_index": 919,
+        "doc_id": "gsm8k_train_919",
+        "path": null,
+        "utf8_bytes": 310,
+        "selection_hash": "068a2f7303499a3a16719276d1b40b037e4b664bf7b9a7586fdeb3a83ec60080"
+      },
+      {
+        "orig_index": 2898,
+        "doc_id": "gsm8k_train_2898",
+        "path": null,
+        "utf8_bytes": 425,
+        "selection_hash": "069004c70274431de72b2ca37e68c603a3bb0fa1c78e964784033e83f0031b80"
+      },
+      {
+        "orig_index": 5627,
+        "doc_id": "gsm8k_train_5627",
+        "path": null,
+        "utf8_bytes": 406,
+        "selection_hash": "069505d459d99b95f3a04e681273eecff4508a9042ce9d5c3f565300e97e41fc"
+      },
+      {
+        "orig_index": 6306,
+        "doc_id": "gsm8k_train_6306",
+        "path": null,
+        "utf8_bytes": 794,
+        "selection_hash": "069cee915e033d929d32fe07a315fa17ee3fd8b2159c94e20c8c6b19d1b98f9a"
+      },
+      {
+        "orig_index": 1120,
+        "doc_id": "gsm8k_train_1120",
+        "path": null,
+        "utf8_bytes": 1024,
+        "selection_hash": "06a5675cf27306fbc37d0b38ba7b0d6f967e0bae395e9365f57d03f7e0a3ff70"
+      },
+      {
+        "orig_index": 207,
+        "doc_id": "gsm8k_train_207",
+        "path": null,
+        "utf8_bytes": 268,
+        "selection_hash": "06a9aac7844969e222ee08263479f5efab9ca62c023173f15e403ba3d0a07f6f"
+      },
+      {
+        "orig_index": 5037,
+        "doc_id": "gsm8k_train_5037",
+        "path": null,
+        "utf8_bytes": 332,
+        "selection_hash": "06cff07cebb4449bf8b6ce1a9fd86910dc9315e442c890ed3d9c7bf3a6dccec6"
+      },
+      {
+        "orig_index": 3340,
+        "doc_id": "gsm8k_train_3340",
+        "path": null,
+        "utf8_bytes": 310,
+        "selection_hash": "06d6fc7841ead5ea34c2db8e4f80a03b248457a29f715f5301ea9a73861d14c7"
+      },
+      {
+        "orig_index": 2031,
+        "doc_id": "gsm8k_train_2031",
+        "path": null,
+        "utf8_bytes": 388,
+        "selection_hash": "06de6a95bbfb4cd4d8d9e13844f2448e5e15790dd0418ec74414e51ae909abfd"
+      },
+      {
+        "orig_index": 735,
+        "doc_id": "gsm8k_train_735",
+        "path": null,
+        "utf8_bytes": 943,
+        "selection_hash": "06df959ac2f641a9249a6c5cf73960987ed91ff7ce76b84200ad97d317caecdb"
+      },
+      {
+        "orig_index": 5777,
+        "doc_id": "gsm8k_train_5777",
+        "path": null,
+        "utf8_bytes": 987,
+        "selection_hash": "06eb142d56a030a99b0691bd0d82d276603252b61d09a714663f8628eb1d4f5b"
+      },
+      {
+        "orig_index": 2715,
+        "doc_id": "gsm8k_train_2715",
+        "path": null,
+        "utf8_bytes": 703,
+        "selection_hash": "06ec57a48056683f57d4ece180d8f0c9c47eb5ffd1d1dd59b1165322504a005a"
+      },
+      {
+        "orig_index": 2765,
+        "doc_id": "gsm8k_train_2765",
+        "path": null,
+        "utf8_bytes": 472,
+        "selection_hash": "06fb6abf8fbb1e1d90040940ad6161ce61955a2784060c1c1d588ee34eeb2935"
+      },
+      {
+        "orig_index": 4331,
+        "doc_id": "gsm8k_train_4331",
+        "path": null,
+        "utf8_bytes": 823,
+        "selection_hash": "07040d4919b2b5b5c0c32cbba71aa71a053df8f27f84637cdea46515acb7e354"
+      },
+      {
+        "orig_index": 6337,
+        "doc_id": "gsm8k_train_6337",
+        "path": null,
+        "utf8_bytes": 531,
+        "selection_hash": "0708e6771abec69bbfcb7b372ab481c8c4e1b65e26cf34f8917a14794b93377c"
+      },
+      {
+        "orig_index": 2432,
+        "doc_id": "gsm8k_train_2432",
+        "path": null,
+        "utf8_bytes": 678,
+        "selection_hash": "070f5d3effe633c382b8eb2aec3bd4ceacc27865c7af4adb7dbefe56f12c1f26"
+      },
+      {
+        "orig_index": 4243,
+        "doc_id": "gsm8k_train_4243",
+        "path": null,
+        "utf8_bytes": 383,
+        "selection_hash": "0712e64f9eab6123e4682f0ebccbcffbbf65560dc54a1848ac65808c2731e2db"
+      },
+      {
+        "orig_index": 6435,
+        "doc_id": "gsm8k_train_6435",
+        "path": null,
+        "utf8_bytes": 508,
+        "selection_hash": "071439c1c000b929e824b0d14be93f68b9292bfc67f67e73e85a3225d1bec681"
+      },
+      {
+        "orig_index": 5959,
+        "doc_id": "gsm8k_train_5959",
+        "path": null,
+        "utf8_bytes": 464,
+        "selection_hash": "07196d9aeac8ed5fb11666a151133282916b5e67f12fe970487547f7d14b9616"
+      },
+      {
+        "orig_index": 249,
+        "doc_id": "gsm8k_train_249",
+        "path": null,
+        "utf8_bytes": 324,
+        "selection_hash": "072b52609176bc79a570b38a40f710e2e1a15e6dcc5ee9173f09097c7a1bf679"
+      },
+      {
+        "orig_index": 1293,
+        "doc_id": "gsm8k_train_1293",
+        "path": null,
+        "utf8_bytes": 630,
+        "selection_hash": "07350f88da94a3ee05ee7971b1df41ff2522d71caf43744ba7b548a99f02814b"
+      },
+      {
+        "orig_index": 823,
+        "doc_id": "gsm8k_train_823",
+        "path": null,
+        "utf8_bytes": 760,
+        "selection_hash": "073e8ef24d23385ef8bf5adf7d9cc4d707643a2378e53eaf8d7ff1c3c3bb14ac"
+      },
+      {
+        "orig_index": 603,
+        "doc_id": "gsm8k_train_603",
+        "path": null,
+        "utf8_bytes": 323,
+        "selection_hash": "0745c57bc25034a73990e418f3118f1a4e37930319fb3f543ecfc2564e9914d7"
+      },
+      {
+        "orig_index": 2000,
+        "doc_id": "gsm8k_train_2000",
+        "path": null,
+        "utf8_bytes": 482,
+        "selection_hash": "07512f7f107cef37c71598d4324f1f14372801740aed8533d139aa27dfddd517"
+      },
+      {
+        "orig_index": 645,
+        "doc_id": "gsm8k_train_645",
+        "path": null,
+        "utf8_bytes": 801,
+        "selection_hash": "076af6edbfb2d5d0eafd73b4bbd28eaad1751e5f6b6cc1e029ee52cb7148d426"
+      },
+      {
+        "orig_index": 2793,
+        "doc_id": "gsm8k_train_2793",
+        "path": null,
+        "utf8_bytes": 537,
+        "selection_hash": "077079255ce32033d1e28b822837f4e4be50a1dbeeaedb0dcdf6ad487fffd355"
+      },
+      {
+        "orig_index": 4147,
+        "doc_id": "gsm8k_train_4147",
+        "path": null,
+        "utf8_bytes": 806,
+        "selection_hash": "0775a1550d1ef1a13a24b7e96e3a45d9dc5c8436516f6be73faf1f487b5ecf8d"
+      },
+      {
+        "orig_index": 4976,
+        "doc_id": "gsm8k_train_4976",
+        "path": null,
+        "utf8_bytes": 751,
+        "selection_hash": "079d45d6bcfd90baebccf81c56cda9ad5b582f825b489892f264ae2d3cf29c14"
+      },
+      {
+        "orig_index": 1852,
+        "doc_id": "gsm8k_train_1852",
+        "path": null,
+        "utf8_bytes": 633,
+        "selection_hash": "079d6cc3ede0e9b680ab2946ca1771f09bccab433b3a79ac9ca3ee805949e70a"
+      },
+      {
+        "orig_index": 3614,
+        "doc_id": "gsm8k_train_3614",
+        "path": null,
+        "utf8_bytes": 319,
+        "selection_hash": "07b9d9336b8273406defe3df7e881887b4771d79e3406c64f9cb832a7f766410"
+      },
+      {
+        "orig_index": 4319,
+        "doc_id": "gsm8k_train_4319",
+        "path": null,
+        "utf8_bytes": 374,
+        "selection_hash": "07cfca8baa19b0f3c7c9d7b91e9e8fb6b763df1923ec048d024d6d8f3b95b19c"
+      },
+      {
+        "orig_index": 3498,
+        "doc_id": "gsm8k_train_3498",
+        "path": null,
+        "utf8_bytes": 459,
+        "selection_hash": "07d855fa392eb57f20d8c216195570400a0814fa6a8be58e8a0b84e56fb7f7a8"
+      },
+      {
+        "orig_index": 4676,
+        "doc_id": "gsm8k_train_4676",
+        "path": null,
+        "utf8_bytes": 406,
+        "selection_hash": "07e607671c611461185f7deaaf9a4a35be8e9ffca61be1df9f3864ff7e836028"
+      },
+      {
+        "orig_index": 4787,
+        "doc_id": "gsm8k_train_4787",
+        "path": null,
+        "utf8_bytes": 780,
+        "selection_hash": "07e9a09677a7b5e6fecfa13443ac4b8f6aa34d4f4aa37ec4be709ae806a2223e"
+      },
+      {
+        "orig_index": 6274,
+        "doc_id": "gsm8k_train_6274",
+        "path": null,
+        "utf8_bytes": 377,
+        "selection_hash": "07ed50484df30b748d461030e3a576f6b6cd497de9008fd0726d8a974f995f5f"
+      },
+      {
+        "orig_index": 1851,
+        "doc_id": "gsm8k_train_1851",
+        "path": null,
+        "utf8_bytes": 332,
+        "selection_hash": "07feca0dd24767b9560b83c1409484a0e28fd0d8ca13490e10908be3797cef20"
+      },
+      {
+        "orig_index": 6270,
+        "doc_id": "gsm8k_train_6270",
+        "path": null,
+        "utf8_bytes": 555,
+        "selection_hash": "08016956f4cb709a47e7c01d9bafa7e913531220594598f4e8e77b370db40acb"
+      },
+      {
+        "orig_index": 4446,
+        "doc_id": "gsm8k_train_4446",
+        "path": null,
+        "utf8_bytes": 448,
+        "selection_hash": "0825f72388ead15e262d6d15032b2e70f79318bb857324c2464da97a628fd165"
+      },
+      {
+        "orig_index": 5989,
+        "doc_id": "gsm8k_train_5989",
+        "path": null,
+        "utf8_bytes": 574,
+        "selection_hash": "0844a16052576a985d27d59f8cc892b1861139605daa731c23cbbd0a9f93bd4a"
+      },
+      {
+        "orig_index": 1754,
+        "doc_id": "gsm8k_train_1754",
+        "path": null,
+        "utf8_bytes": 536,
+        "selection_hash": "084a3517c6ec2593484ff0c4a6dcc799966e69c7ba1aded19f409e08f40b1f6f"
+      },
+      {
+        "orig_index": 169,
+        "doc_id": "gsm8k_train_169",
+        "path": null,
+        "utf8_bytes": 694,
+        "selection_hash": "087c6886ff5239a8cb00c29ad43b988aa1c2e84d66e0727d36e9ce37fc64b3ae"
+      },
+      {
+        "orig_index": 4443,
+        "doc_id": "gsm8k_train_4443",
+        "path": null,
+        "utf8_bytes": 547,
+        "selection_hash": "087f416b778444e3060e717bfb6c24555a4c9d6ea36ed8e787fb4a3b3b99399b"
+      },
+      {
+        "orig_index": 4354,
+        "doc_id": "gsm8k_train_4354",
+        "path": null,
+        "utf8_bytes": 511,
+        "selection_hash": "088bc4f01d46f4383b6b1a9286244ed9ccb9912e63d70a8aa24c79bc097869eb"
+      },
+      {
+        "orig_index": 2486,
+        "doc_id": "gsm8k_train_2486",
+        "path": null,
+        "utf8_bytes": 685,
+        "selection_hash": "0891c183b21a6b070c86b65d02c5af4234ce3100326ea08043d7c490533608ec"
+      },
+      {
+        "orig_index": 6029,
+        "doc_id": "gsm8k_train_6029",
+        "path": null,
+        "utf8_bytes": 438,
+        "selection_hash": "0895856a8aad3d211b43fa98bd51faac7a1d24370e1a089f189745be0799d200"
+      },
+      {
+        "orig_index": 729,
+        "doc_id": "gsm8k_train_729",
+        "path": null,
+        "utf8_bytes": 764,
+        "selection_hash": "08ac3f57e9f22746cbea93ed4eb66c11c41ece42a54c64f4ec2e64e282b762f5"
+      },
+      {
+        "orig_index": 5666,
+        "doc_id": "gsm8k_train_5666",
+        "path": null,
+        "utf8_bytes": 483,
+        "selection_hash": "08aed1bfd7e3187aa0d33b7c23fcabf39899f2e1886c5a48edc23d74fc5647a4"
+      },
+      {
+        "orig_index": 3320,
+        "doc_id": "gsm8k_train_3320",
+        "path": null,
+        "utf8_bytes": 556,
+        "selection_hash": "08b6a62e2dc5303e65dfd6c7132e45b3dc087482dc1ff65f19d1c71ec151bb43"
+      },
+      {
+        "orig_index": 2973,
+        "doc_id": "gsm8k_train_2973",
+        "path": null,
+        "utf8_bytes": 584,
+        "selection_hash": "08d07ca185824aef3821e48819a8f3e62d8c2b348d0b776eae17e084eff3cabf"
+      },
+      {
+        "orig_index": 915,
+        "doc_id": "gsm8k_train_915",
+        "path": null,
+        "utf8_bytes": 567,
+        "selection_hash": "08d63f9b76a7386870571fbe45055f110aa46fd1e7199c09658fe4123a4b7298"
+      },
+      {
+        "orig_index": 1396,
+        "doc_id": "gsm8k_train_1396",
+        "path": null,
+        "utf8_bytes": 671,
+        "selection_hash": "08dcc7baa18b23d986ef36fbac41697c26e0fe143c89bcf2da5462c932d7115c"
+      },
+      {
+        "orig_index": 12,
+        "doc_id": "gsm8k_train_12",
+        "path": null,
+        "utf8_bytes": 288,
+        "selection_hash": "08e4b3de41b01c7bc4865b37114a41ea22502db045a9db989cc6e0568940ce55"
+      },
+      {
+        "orig_index": 1278,
+        "doc_id": "gsm8k_train_1278",
+        "path": null,
+        "utf8_bytes": 754,
+        "selection_hash": "08e53e968f22a0d1db065092ae2c2be0012a325408ad628de697c8ab8034c5c4"
+      },
+      {
+        "orig_index": 393,
+        "doc_id": "gsm8k_train_393",
+        "path": null,
+        "utf8_bytes": 564,
+        "selection_hash": "08eeaad7e2a160883440812f23440594ca1f0e8bb0a9e235204f684f259ce603"
+      },
+      {
+        "orig_index": 3543,
+        "doc_id": "gsm8k_train_3543",
+        "path": null,
+        "utf8_bytes": 555,
+        "selection_hash": "08f4b74cd24a6d90ee7a1b97943d8f814ff57405f00f4328e1f2f6282bf4e42a"
+      },
+      {
+        "orig_index": 6499,
+        "doc_id": "gsm8k_train_6499",
+        "path": null,
+        "utf8_bytes": 1041,
+        "selection_hash": "08f4dea126e18f5616b0ef0d029a5b3e4fddc5a7e9529edb6a1d9ca59f376679"
+      },
+      {
+        "orig_index": 5857,
+        "doc_id": "gsm8k_train_5857",
+        "path": null,
+        "utf8_bytes": 841,
+        "selection_hash": "0904917d6405626927cbec7ef539bbc43884c1866bb5d9567c03896735a37f3c"
+      },
+      {
+        "orig_index": 6413,
+        "doc_id": "gsm8k_train_6413",
+        "path": null,
+        "utf8_bytes": 512,
+        "selection_hash": "0911e0b0af09a50fa41a2946156af744edc2ebdab86116bd8853477dfa17d022"
+      },
+      {
+        "orig_index": 447,
+        "doc_id": "gsm8k_train_447",
+        "path": null,
+        "utf8_bytes": 432,
+        "selection_hash": "091a56d6185db0eae7ab3c106b21d042a2169d7a44995f7ed01f1fd59b273514"
+      },
+      {
+        "orig_index": 3908,
+        "doc_id": "gsm8k_train_3908",
+        "path": null,
+        "utf8_bytes": 224,
+        "selection_hash": "091aa09872497077722533fb9c325f1798a656190c62ce50da21267c44931353"
+      },
+      {
+        "orig_index": 6369,
+        "doc_id": "gsm8k_train_6369",
+        "path": null,
+        "utf8_bytes": 433,
+        "selection_hash": "09216b8b510a998387117e201d337eb4568c6abda9ba2642ed132630afe0e404"
+      },
+      {
+        "orig_index": 6487,
+        "doc_id": "gsm8k_train_6487",
+        "path": null,
+        "utf8_bytes": 590,
+        "selection_hash": "092c6cb702623354c0c63b24e449fad965517b073eccdbeb71f632df0c8e436f"
+      },
+      {
+        "orig_index": 6682,
+        "doc_id": "gsm8k_train_6682",
+        "path": null,
+        "utf8_bytes": 384,
+        "selection_hash": "09317a154a3454e0d04f191f19ab72d9daff012250b9af8e78f34798206bab4b"
+      },
+      {
+        "orig_index": 3465,
+        "doc_id": "gsm8k_train_3465",
+        "path": null,
+        "utf8_bytes": 518,
+        "selection_hash": "093479a7108790cc846b586c6f9ab52261d185b5c7ac91e8ee92aebc9dfbcf49"
+      }
+    ],
+    "cpython_stdlib": [
+      {
+        "orig_index": 171,
+        "doc_id": "codecs.py#chunk3",
+        "path": "codecs.py",
+        "utf8_bytes": 8007,
+        "selection_hash": "0015aa95d8086fc82b635120d385dc02295e335c1409c4cf4718d83f5b83d833"
+      },
+      {
+        "orig_index": 508,
+        "doc_id": "http/cookiejar.py#chunk2",
+        "path": "http/cookiejar.py",
+        "utf8_bytes": 8052,
+        "selection_hash": "005fb7b5d7551dba073aac6cdd7299b641850eb437e40d603bdce355183ed6ff"
+      },
+      {
+        "orig_index": 762,
+        "doc_id": "logging/__init__.py#chunk3",
+        "path": "logging/__init__.py",
+        "utf8_bytes": 8009,
+        "selection_hash": "00dbbae55a1d11bc892c6981f9870e6a2b345c5d1e246c5ae3a5988d50819615"
+      },
+      {
+        "orig_index": 1078,
+        "doc_id": "tempfile.py#chunk3",
+        "path": "tempfile.py",
+        "utf8_bytes": 8001,
+        "selection_hash": "00e15c52d181d33f4defef8ca0a66dc1f1b5b09d2a7c3706dfaf855c90b34091"
+      },
+      {
+        "orig_index": 648,
+        "doc_id": "importlib/metadata/_itertools.py",
+        "path": "importlib/metadata/_itertools.py",
+        "utf8_bytes": 2068,
+        "selection_hash": "00f51c08dd440685e6dc484e2b462afc14e7725408e2fcc8bc7a6823fc4be835"
+      },
+      {
+        "orig_index": 845,
+        "doc_id": "operator.py",
+        "path": "operator.py",
+        "utf8_bytes": 10965,
+        "selection_hash": "010a461d92fb0d136e85e12595688d6da2d8be3234943611291a98805c1f094b"
+      },
+      {
+        "orig_index": 565,
+        "doc_id": "idlelib/filelist.py",
+        "path": "idlelib/filelist.py",
+        "utf8_bytes": 3871,
+        "selection_hash": "016264aa62e1c2d481a623455f6edee1f05e50b5b25aa0bec15dc1a624cb9d8c"
+      },
+      {
+        "orig_index": 56,
+        "doc_id": "_strptime.py#chunk3",
+        "path": "_strptime.py",
+        "utf8_bytes": 4278,
+        "selection_hash": "016cd95756baa2c19fa79b286e85b83c2a732722c9df7c52ae6210c142d78de8"
+      },
+      {
+        "orig_index": 339,
+        "doc_id": "encodings/cp856.py",
+        "path": "encodings/cp856.py",
+        "utf8_bytes": 12423,
+        "selection_hash": "01a002d3d96a830df43c508d835deeadf0949ce394c654cc5de0cf3f5ccd5737"
+      },
+      {
+        "orig_index": 352,
+        "doc_id": "encodings/cp860.py#chunk2",
+        "path": "encodings/cp860.py",
+        "utf8_bytes": 8011,
+        "selection_hash": "01f5334ebb4c086f9ebb764e4bd75967ed62081b945940fc4edbd1aee5de4454"
+      },
+      {
+        "orig_index": 62,
+        "doc_id": "aifc.py#chunk2",
+        "path": "aifc.py",
+        "utf8_bytes": 8000,
+        "selection_hash": "02741c3d93fcb3e478d2bd0e0aafc70d9b315bc3aeb69674ab9a37c923f072ee"
+      },
+      {
+        "orig_index": 650,
+        "doc_id": "importlib/metadata/_text.py",
+        "path": "importlib/metadata/_text.py",
+        "utf8_bytes": 2166,
+        "selection_hash": "0276b843e322b3541c535dd55b4678c38dcf4c2e073b1dd068c539ae7a217840"
+      },
+      {
+        "orig_index": 1220,
+        "doc_id": "xml/etree/cElementTree.py",
+        "path": "xml/etree/cElementTree.py",
+        "utf8_bytes": 82,
+        "selection_hash": "027e393e690de28c04569db8c1e7507d9fea7d7e48b1f6f98bb709d73643b234"
+      },
+      {
+        "orig_index": 1209,
+        "doc_id": "xml/dom/minidom.py#chunk2",
+        "path": "xml/dom/minidom.py",
+        "utf8_bytes": 8009,
+        "selection_hash": "02c0035177ae25468b297d2651f8b8e28620748d874a80b265269f6a3b76d1d0"
+      },
+      {
+        "orig_index": 291,
+        "doc_id": "encodings/bz2_codec.py",
+        "path": "encodings/bz2_codec.py",
+        "utf8_bytes": 2249,
+        "selection_hash": "02d2975ea51e24ea90f865755878d7b2ccf875f56f392eb94e23991c8e5effee"
+      },
+      {
+        "orig_index": 40,
+        "doc_id": "_pydecimal.py#chunk18",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 8016,
+        "selection_hash": "02f7153143f71197e5bf25d22892041c038992dfbafdbd5c8f558ded3c02a764"
+      },
+      {
+        "orig_index": 681,
+        "doc_id": "lib2to3/__init__.py",
+        "path": "lib2to3/__init__.py",
+        "utf8_bytes": 156,
+        "selection_hash": "030e021f15da1b3c42c54c772f0693f37369bdc79fe834f9de91d62f64630533"
+      },
+      {
+        "orig_index": 360,
+        "doc_id": "encodings/cp862.py#chunk1",
+        "path": "encodings/cp862.py",
+        "utf8_bytes": 8024,
+        "selection_hash": "035621f846cb520634b4cf72a5e3bfd2d003585cd04919f8e249053bc96b8893"
+      },
+      {
+        "orig_index": 1164,
+        "doc_id": "urllib/request.py#chunk2",
+        "path": "urllib/request.py",
+        "utf8_bytes": 8027,
+        "selection_hash": "03d4e4f23d3079350eba6eb90ed5d9dc6abde04a58c3c3e87daad801ff56fefa"
+      },
+      {
+        "orig_index": 702,
+        "doc_id": "lib2to3/fixes/fix_itertools.py",
+        "path": "lib2to3/fixes/fix_itertools.py",
+        "utf8_bytes": 1548,
+        "selection_hash": "0423278df2c0d078245c54d9c55e9b4f2270f9bb4b909743d31289a980c19d8d"
+      },
+      {
+        "orig_index": 346,
+        "doc_id": "encodings/cp858.py#chunk1",
+        "path": "encodings/cp858.py",
+        "utf8_bytes": 8032,
+        "selection_hash": "045d6a483770aa73a0424902233f6ad1ec061bc25df12f1c1840b9d987e20022"
+      },
+      {
+        "orig_index": 190,
+        "doc_id": "contextlib.py#chunk3",
+        "path": "contextlib.py",
+        "utf8_bytes": 3556,
+        "selection_hash": "050cfc8334168bcbf8e50e95bfdf19c768140c2fbc3aab47967be4bf5ccc22d2"
+      },
+      {
+        "orig_index": 492,
+        "doc_id": "html/entities.py#chunk5",
+        "path": "html/entities.py",
+        "utf8_bytes": 7999,
+        "selection_hash": "050e8a727edd673563725ed43101e34a572d339e5a75dd823ba5c4c604cec632"
+      },
+      {
+        "orig_index": 1069,
+        "doc_id": "tarfile.py#chunk11",
+        "path": "tarfile.py",
+        "utf8_bytes": 8044,
+        "selection_hash": "0563300414ecbb07999aefc447299c2038cdfe69858c3a756ae7e1eaeaf79055"
+      },
+      {
+        "orig_index": 915,
+        "doc_id": "pydoc_data/topics.py#chunk3",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8049,
+        "selection_hash": "05bb17b319118820566d805ee37ce5bdfa85dba194c8546d92054704c3fdd605"
+      },
+      {
+        "orig_index": 1063,
+        "doc_id": "tarfile.py#chunk5",
+        "path": "tarfile.py",
+        "utf8_bytes": 8005,
+        "selection_hash": "060251aeaca7e1a9c2c4f10170d4672c5b85a6d10b38bea149d6f87529123880"
+      },
+      {
+        "orig_index": 555,
+        "doc_id": "idlelib/dynoption.py",
+        "path": "idlelib/dynoption.py",
+        "utf8_bytes": 1993,
+        "selection_hash": "0619e16642d73fedc1e594158566b7b2f14f48acc627b01a74b32288a1235d1d"
+      },
+      {
+        "orig_index": 682,
+        "doc_id": "lib2to3/btm_matcher.py",
+        "path": "lib2to3/btm_matcher.py",
+        "utf8_bytes": 6623,
+        "selection_hash": "063736f6dd78738ef1a76639e9a2652e405657f940954082c74b97fb297c8753"
+      },
+      {
+        "orig_index": 265,
+        "doc_id": "email/feedparser.py#chunk1",
+        "path": "email/feedparser.py",
+        "utf8_bytes": 8036,
+        "selection_hash": "066b8a0a65edc4eaee8cb1647bb1bc59244d510e740ebe8b2e59219913f7077c"
+      },
+      {
+        "orig_index": 99,
+        "doc_id": "asyncio/base_events.py#chunk9",
+        "path": "asyncio/base_events.py",
+        "utf8_bytes": 6361,
+        "selection_hash": "06c2aada34a959da214a0e6a3d75fd7feef85641137e1b255f97105583207fd0"
+      },
+      {
+        "orig_index": 810,
+        "doc_id": "multiprocessing/connection.py#chunk3",
+        "path": "multiprocessing/connection.py",
+        "utf8_bytes": 8044,
+        "selection_hash": "06cbb57405e97386f9713d8bacacea6e869f9c5a5354985ec53b404c2117bf37"
+      },
+      {
+        "orig_index": 1058,
+        "doc_id": "tarfile.py#chunk0",
+        "path": "tarfile.py",
+        "utf8_bytes": 8023,
+        "selection_hash": "06d495ee2e19f6ff23fc4860d98e2aefab03f0df55172b671fa1197c22c91452"
+      },
+      {
+        "orig_index": 764,
+        "doc_id": "logging/__init__.py#chunk5",
+        "path": "logging/__init__.py",
+        "utf8_bytes": 8001,
+        "selection_hash": "06fb519386a7778f89b12d2c8bd764849064bc30ca97eac8d33571fb55ee4b47"
+      },
+      {
+        "orig_index": 69,
+        "doc_id": "argparse.py#chunk3",
+        "path": "argparse.py",
+        "utf8_bytes": 8016,
+        "selection_hash": "0714f18509d1e4f3e88a021b8c5efd99a1848b96f23c95edace329cd04e70d0c"
+      },
+      {
+        "orig_index": 949,
+        "doc_id": "pydoc_data/topics.py#chunk37",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8063,
+        "selection_hash": "0728c31e7176b03f95d57960922c4fbd92152e13eba6dd17391a25399de55eca"
+      },
+      {
+        "orig_index": 36,
+        "doc_id": "_pydecimal.py#chunk14",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 8006,
+        "selection_hash": "076c22f12130ee2c196e82574fbb9a78e7ab22243a9c745e8bbf8caced0770b4"
+      },
+      {
+        "orig_index": 864,
+        "doc_id": "pathlib.py#chunk4",
+        "path": "pathlib.py",
+        "utf8_bytes": 8062,
+        "selection_hash": "0775193812d386846cc65da39da261ebe6aa4654cb1b44777f336647d7222580"
+      },
+      {
+        "orig_index": 608,
+        "doc_id": "idlelib/tree.py#chunk1",
+        "path": "idlelib/tree.py",
+        "utf8_bytes": 8041,
+        "selection_hash": "077d97f7f67107a1bfe57c0a47e3fa667ff75d558c90638200fe9aca45a469b0"
+      },
+      {
+        "orig_index": 709,
+        "doc_id": "lib2to3/fixes/fix_next.py",
+        "path": "lib2to3/fixes/fix_next.py",
+        "utf8_bytes": 3174,
+        "selection_hash": "084a3b4bb9fcc7232864993fa80c5b6b1b29d6fd06cf2f34732c5a458d5fdf7a"
+      },
+      {
+        "orig_index": 410,
+        "doc_id": "encodings/latin_1.py",
+        "path": "encodings/latin_1.py",
+        "utf8_bytes": 1264,
+        "selection_hash": "0856e109fad6c5ce64979e79cddb041d1c866d2427ff8b0b9b4cc3db283056db"
+      },
+      {
+        "orig_index": 233,
+        "doc_id": "difflib.py#chunk9",
+        "path": "difflib.py",
+        "utf8_bytes": 8000,
+        "selection_hash": "086fd3b5aad134c5879e6834e8a81aa4b59fdc89cd12214633ac2b1c59c4d7d0"
+      },
+      {
+        "orig_index": 55,
+        "doc_id": "_strptime.py#chunk2",
+        "path": "_strptime.py",
+        "utf8_bytes": 8030,
+        "selection_hash": "0877e465f9c8ce4ce80022fbc0fc9f3be34eebdce7ef2f1f8dc761fed540dc40"
+      },
+      {
+        "orig_index": 305,
+        "doc_id": "encodings/cp1257.py",
+        "path": "encodings/cp1257.py",
+        "utf8_bytes": 13374,
+        "selection_hash": "08a101f03f5158d4101d73745d68724ebe183fb185feaa967c80d62b2ae4d4dc"
+      },
+      {
+        "orig_index": 1267,
+        "doc_id": "zipimport.py#chunk2",
+        "path": "zipimport.py",
+        "utf8_bytes": 8046,
+        "selection_hash": "092b20834011d0db71d0058ef758182548e11d322b02b03ef3d8f95ab7352603"
+      },
+      {
+        "orig_index": 559,
+        "doc_id": "idlelib/editor.py#chunk3",
+        "path": "idlelib/editor.py",
+        "utf8_bytes": 8026,
+        "selection_hash": "093981b861c8237c9c580d96d4e5707201cd55ec8d0ccca720131bdd227ab636"
+      },
+      {
+        "orig_index": 104,
+        "doc_id": "asyncio/coroutines.py",
+        "path": "asyncio/coroutines.py",
+        "utf8_bytes": 3342,
+        "selection_hash": "0a09499a17d7f0cf47c63582644db8b9e243d3f9655f1fbceab1e3f47a766cb4"
+      },
+      {
+        "orig_index": 1232,
+        "doc_id": "xml/parsers/__init__.py",
+        "path": "xml/parsers/__init__.py",
+        "utf8_bytes": 167,
+        "selection_hash": "0a15398ad421e894f939fb36b1178446e3d3d5240e2caae9b9feba95ed541a9c"
+      },
+      {
+        "orig_index": 351,
+        "doc_id": "encodings/cp860.py#chunk1",
+        "path": "encodings/cp860.py",
+        "utf8_bytes": 8030,
+        "selection_hash": "0a286d65b8f711d5e80a1a512a6d28e7aeed457a840477a742f4c0279513c815"
+      },
+      {
+        "orig_index": 887,
+        "doc_id": "pkgutil.py#chunk1",
+        "path": "pkgutil.py",
+        "utf8_bytes": 8062,
+        "selection_hash": "0a51cf9c6da7da88c31be8886695e844c5cba1de49b7e46730dec465cd00a147"
+      },
+      {
+        "orig_index": 1150,
+        "doc_id": "unittest/main.py",
+        "path": "unittest/main.py",
+        "utf8_bytes": 11991,
+        "selection_hash": "0b1e2fe08a0d7464251ae7e516e9f409ae55a76d0a594b65903ebac755077928"
+      },
+      {
+        "orig_index": 732,
+        "doc_id": "lib2to3/pgen2/literals.py",
+        "path": "lib2to3/pgen2/literals.py",
+        "utf8_bytes": 1635,
+        "selection_hash": "0b89460664aecf354ad902b48e40d8a6e85b4a9177c3fb4b30a4d69b284e5d1c"
+      },
+      {
+        "orig_index": 143,
+        "doc_id": "asyncio/windows_events.py#chunk4",
+        "path": "asyncio/windows_events.py",
+        "utf8_bytes": 444,
+        "selection_hash": "0bd14f7abe6249d32ca719f80be9fdcb02ef6783787c35da8130b030fb594dc5"
+      },
+      {
+        "orig_index": 878,
+        "doc_id": "pickle.py#chunk2",
+        "path": "pickle.py",
+        "utf8_bytes": 8026,
+        "selection_hash": "0c804dc1302cb690b5d0dc44ebbb1b37093891bcd2a81fb20b5cf2b704162c71"
+      },
+      {
+        "orig_index": 973,
+        "doc_id": "pydoc_data/topics.py#chunk61",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8031,
+        "selection_hash": "0c9db7570a0f4f44c0e17ceeb634591980836f671db0b88e6607d1de81809d9e"
+      },
+      {
+        "orig_index": 577,
+        "doc_id": "idlelib/parenmatch.py",
+        "path": "idlelib/parenmatch.py",
+        "utf8_bytes": 7204,
+        "selection_hash": "0cda3720b308596690f630a44c73ced1cc9dd7923d86ec8f313ce94525155c79"
+      },
+      {
+        "orig_index": 497,
+        "doc_id": "http/__init__.py",
+        "path": "http/__init__.py",
+        "utf8_bytes": 8308,
+        "selection_hash": "0d091b8bde1cc2bb812888fffc783f6138bc77c23533f72f3ba169284dfb4479"
+      },
+      {
+        "orig_index": 1175,
+        "doc_id": "urllib/response.py",
+        "path": "urllib/response.py",
+        "utf8_bytes": 2361,
+        "selection_hash": "0d1738b2a71d3bfea251091c269869ce7aa1d3aa85eebca1d6ef1db973609888"
+      },
+      {
+        "orig_index": 374,
+        "doc_id": "encodings/cp949.py",
+        "path": "encodings/cp949.py",
+        "utf8_bytes": 1023,
+        "selection_hash": "0d3735cdfdc5968c226e7e419e1623f0ccef57cedeb2ea49bf9e9dab208ef80d"
+      },
+      {
+        "orig_index": 255,
+        "doc_id": "email/_parseaddr.py#chunk0",
+        "path": "email/_parseaddr.py",
+        "utf8_bytes": 8020,
+        "selection_hash": "0d6e2a03d6ebdde539298a2b7267ce6c800e1db7039c02b104b48224ab3b4102"
+      },
+      {
+        "orig_index": 1184,
+        "doc_id": "wave.py#chunk2",
+        "path": "wave.py",
+        "utf8_bytes": 6744,
+        "selection_hash": "0db907cab466489bbb70fba6131ef0c5b39ca39c3004b18e45f2bd76e54171b3"
+      },
+      {
+        "orig_index": 94,
+        "doc_id": "asyncio/base_events.py#chunk4",
+        "path": "asyncio/base_events.py",
+        "utf8_bytes": 8013,
+        "selection_hash": "0e007d22b49254989e93ac459a565dbb63bd1ae76a2dbdd17fc979bc5b8e0014"
+      },
+      {
+        "orig_index": 624,
+        "doc_id": "importlib/_bootstrap.py#chunk2",
+        "path": "importlib/_bootstrap.py",
+        "utf8_bytes": 8061,
+        "selection_hash": "0e06e85c07e3a0c000cfcaa90409df0181ffe3633cce1c16343c97bb983c9f11"
+      },
+      {
+        "orig_index": 254,
+        "doc_id": "email/_header_value_parser.py#chunk13",
+        "path": "email/_header_value_parser.py",
+        "utf8_bytes": 6772,
+        "selection_hash": "0e59cde2c97babc8e4852c27c0c74947fe2bf22923792f84cba87433d6463582"
+      },
+      {
+        "orig_index": 893,
+        "doc_id": "platform.py#chunk4",
+        "path": "platform.py",
+        "utf8_bytes": 8033,
+        "selection_hash": "0e926410eb3cddf103703cb6ab55941562a635bb1ff9e1e0e3a1ffdd3f42322e"
+      },
+      {
+        "orig_index": 1275,
+        "doc_id": "zoneinfo/_zoneinfo.py#chunk3",
+        "path": "zoneinfo/_zoneinfo.py",
+        "utf8_bytes": 612,
+        "selection_hash": "0efe63b766de245c0a0cf8df7471a235dee09f73a8901b25356cfa06f66de4fe"
+      },
+      {
+        "orig_index": 1062,
+        "doc_id": "tarfile.py#chunk4",
+        "path": "tarfile.py",
+        "utf8_bytes": 8007,
+        "selection_hash": "0f1268fa5357be5592547f3ba528cf8557f5b6c74025fe97ff88c4eda0cbbd23"
+      },
+      {
+        "orig_index": 605,
+        "doc_id": "idlelib/statusbar.py",
+        "path": "idlelib/statusbar.py",
+        "utf8_bytes": 1474,
+        "selection_hash": "0f4cf9d13ea82ce38556f47e9f526fab3ead84f45ab00be60ce669df4bfe92c6"
+      },
+      {
+        "orig_index": 744,
+        "doc_id": "lib2to3/refactor.py#chunk0",
+        "path": "lib2to3/refactor.py",
+        "utf8_bytes": 8012,
+        "selection_hash": "0f4d75a311b8e19e21cc0e8c7672747de81daec02f7f7e650012f4bb8b1522a6"
+      },
+      {
+        "orig_index": 466,
+        "doc_id": "ftplib.py#chunk2",
+        "path": "ftplib.py",
+        "utf8_bytes": 8037,
+        "selection_hash": "1051993717e15069a2eaf9b252b91fe0c5b78db95dd26b538a3be8dbd7a61c4f"
+      },
+      {
+        "orig_index": 706,
+        "doc_id": "lib2to3/fixes/fix_metaclass.py",
+        "path": "lib2to3/fixes/fix_metaclass.py",
+        "utf8_bytes": 8197,
+        "selection_hash": "11085c4ca41d94aec45c690bdc8433c02f89150d0deaee6cb0fa5a618f1bdce4"
+      },
+      {
+        "orig_index": 411,
+        "doc_id": "encodings/mac_arabic.py#chunk0",
+        "path": "encodings/mac_arabic.py",
+        "utf8_bytes": 8032,
+        "selection_hash": "1159f270e47519ef0cebaafcd9f636cef6b8898ee203ac4b12b95d62ffe6b750"
+      },
+      {
+        "orig_index": 667,
+        "doc_id": "inspect.py#chunk9",
+        "path": "inspect.py",
+        "utf8_bytes": 8004,
+        "selection_hash": "1194dd2ea8ac4fb921cada0aa58995c07ba9bbd69719f5c4cf4fd98cec8d6e95"
+      },
+      {
+        "orig_index": 473,
+        "doc_id": "functools.py#chunk4",
+        "path": "functools.py",
+        "utf8_bytes": 5853,
+        "selection_hash": "11bf397de569808bfdcf7b7cc1db54b1e96666dd02805eec9198c26a25284a46"
+      },
+      {
+        "orig_index": 1273,
+        "doc_id": "zoneinfo/_zoneinfo.py#chunk1",
+        "path": "zoneinfo/_zoneinfo.py",
+        "utf8_bytes": 8013,
+        "selection_hash": "11c0ca9ce19d5ee0a0682a5d3ef698a36224f7cb3473d00826254304b8e79da6"
+      },
+      {
+        "orig_index": 186,
+        "doc_id": "configparser.py#chunk6",
+        "path": "configparser.py",
+        "utf8_bytes": 5654,
+        "selection_hash": "11ff0539e486350befffa6b0a6e95cee7011273467986fff58671ae10558b944"
+      },
+      {
+        "orig_index": 303,
+        "doc_id": "encodings/cp1255.py",
+        "path": "encodings/cp1255.py",
+        "utf8_bytes": 12466,
+        "selection_hash": "1213ae18ab1eadcac9e9783b4437362402fd56582d90c44ccbea6ddd803d03f9"
+      },
+      {
+        "orig_index": 1067,
+        "doc_id": "tarfile.py#chunk9",
+        "path": "tarfile.py",
+        "utf8_bytes": 8035,
+        "selection_hash": "12a5f15781619ef3ed4a42c7f44f74e8b2ba5f30499d94a18f87b6a7e0c05a10"
+      },
+      {
+        "orig_index": 620,
+        "doc_id": "importlib/__init__.py",
+        "path": "importlib/__init__.py",
+        "utf8_bytes": 4784,
+        "selection_hash": "13154b1760dbff615f827d50e4f3c8e56a713381efaf87113c0749820450f857"
+      },
+      {
+        "orig_index": 75,
+        "doc_id": "argparse.py#chunk9",
+        "path": "argparse.py",
+        "utf8_bytes": 8028,
+        "selection_hash": "13240d7e5abf61ecd8d71beb9156b3e23d627b8453262978fac00eeee9829c18"
+      },
+      {
+        "orig_index": 653,
+        "doc_id": "importlib/resources/_itertools.py",
+        "path": "importlib/resources/_itertools.py",
+        "utf8_bytes": 1277,
+        "selection_hash": "1324dae6abe92ceb42086efdad21910bb79f00adc576ae574df3ffff69f7cbc5"
+      },
+      {
+        "orig_index": 567,
+        "doc_id": "idlelib/history.py",
+        "path": "idlelib/history.py",
+        "utf8_bytes": 4065,
+        "selection_hash": "13529438c3ed76ca75f509151ee3647d0ff2682426f9df6d00bfa55a15adf090"
+      },
+      {
+        "orig_index": 1073,
+        "doc_id": "telnetlib.py#chunk1",
+        "path": "telnetlib.py",
+        "utf8_bytes": 8040,
+        "selection_hash": "136aa8ab2e9ca404f129ce9eb9ad81b6ba20fc01cc3511a4f924c27e0d60f9a4"
+      },
+      {
+        "orig_index": 714,
+        "doc_id": "lib2to3/fixes/fix_raise.py",
+        "path": "lib2to3/fixes/fix_raise.py",
+        "utf8_bytes": 2926,
+        "selection_hash": "137faa95eab73965e5e6e44f29cc74a43ee04f236d7914fa605b0a6ad32ec9fe"
+      },
+      {
+        "orig_index": 54,
+        "doc_id": "_strptime.py#chunk1",
+        "path": "_strptime.py",
+        "utf8_bytes": 8048,
+        "selection_hash": "13bb993b269d8f803f2e8006af05ab8a7deae7c553cbfcb3506076bb06c8b788"
+      },
+      {
+        "orig_index": 544,
+        "doc_id": "idlelib/configdialog.py#chunk9",
+        "path": "idlelib/configdialog.py",
+        "utf8_bytes": 8026,
+        "selection_hash": "1481d42df2a1fe285336a707e68ac58ebac3d0a98a330c8a597498bd663f97d7"
+      },
+      {
+        "orig_index": 479,
+        "doc_id": "gzip.py#chunk1",
+        "path": "gzip.py",
+        "utf8_bytes": 7999,
+        "selection_hash": "14b8ddbb00a91176a133adc0ddc0800e1e18341db3a506feffdfc3b3fec2ec78"
+      },
+      {
+        "orig_index": 201,
+        "doc_id": "ctypes/_aix.py",
+        "path": "ctypes/_aix.py",
+        "utf8_bytes": 12505,
+        "selection_hash": "14bf78fac2a00474b19806c640ad3b243488f352f061bfdc1699b0bddb4cb62b"
+      },
+      {
+        "orig_index": 1088,
+        "doc_id": "tkinter/scrolledtext.py",
+        "path": "tkinter/scrolledtext.py",
+        "utf8_bytes": 1816,
+        "selection_hash": "1564b70bd439c5ebac60b693447d36b931971f669d592c632dc33e7b9f5a7b88"
+      },
+      {
+        "orig_index": 1153,
+        "doc_id": "unittest/suite.py",
+        "path": "unittest/suite.py",
+        "utf8_bytes": 13512,
+        "selection_hash": "157ccaa6e93e2a703ed4ddbc6d3b8aad5a3eff38b07121bbbc32229016aac9ee"
+      },
+      {
+        "orig_index": 1191,
+        "doc_id": "wsgiref/__init__.py",
+        "path": "wsgiref/__init__.py",
+        "utf8_bytes": 657,
+        "selection_hash": "167c4ab26b8d584b2dcd6c95435362591474ed5fb98c3970f7680eeda9c45c2e"
+      },
+      {
+        "orig_index": 553,
+        "doc_id": "idlelib/debugobj.py",
+        "path": "idlelib/debugobj.py",
+        "utf8_bytes": 4177,
+        "selection_hash": "171661fd0f86aec4c43f64c703d0d540d8e022c5f272c8bb590481b5795abedf"
+      },
+      {
+        "orig_index": 92,
+        "doc_id": "asyncio/base_events.py#chunk2",
+        "path": "asyncio/base_events.py",
+        "utf8_bytes": 8007,
+        "selection_hash": "178c6df6fca29da1f8be2d623eb0aa236799bfad19d8d999bc0493ad0051627c"
+      },
+      {
+        "orig_index": 701,
+        "doc_id": "lib2to3/fixes/fix_isinstance.py",
+        "path": "lib2to3/fixes/fix_isinstance.py",
+        "utf8_bytes": 1608,
+        "selection_hash": "17b639c7bc2f6c5bee9e23402b894ef7eb94a67fa1902909aed86930bf84d10b"
+      },
+      {
+        "orig_index": 1265,
+        "doc_id": "zipimport.py#chunk0",
+        "path": "zipimport.py",
+        "utf8_bytes": 8031,
+        "selection_hash": "17e23d23ecb36b6035719b8b43b24db7c39967c9ee598c67134109c5efb6c873"
+      },
+      {
+        "orig_index": 556,
+        "doc_id": "idlelib/editor.py#chunk0",
+        "path": "idlelib/editor.py",
+        "utf8_bytes": 8015,
+        "selection_hash": "1858ec40fca5a9f67d2272ec8084f12686590230336fe2ce83293fc53c1bbdb5"
+      },
+      {
+        "orig_index": 879,
+        "doc_id": "pickle.py#chunk3",
+        "path": "pickle.py",
+        "utf8_bytes": 8010,
+        "selection_hash": "18a03bfd25fa34904cb4f4e47e3510e341cbe68ea80ddfb91df5e339793f3013"
+      },
+      {
+        "orig_index": 249,
+        "doc_id": "email/_header_value_parser.py#chunk8",
+        "path": "email/_header_value_parser.py",
+        "utf8_bytes": 8043,
+        "selection_hash": "193794bec905222df250cc4b54c3367e18af10eafb1e12604bae7406d185ca59"
+      },
+      {
+        "orig_index": 301,
+        "doc_id": "encodings/cp1253.py",
+        "path": "encodings/cp1253.py",
+        "utf8_bytes": 13094,
+        "selection_hash": "195c24aa4952dc9ee524e3f1bd9182bef920e33c97bfd7e98e4efe70758499ce"
+      },
+      {
+        "orig_index": 258,
+        "doc_id": "email/base64mime.py",
+        "path": "email/base64mime.py",
+        "utf8_bytes": 3551,
+        "selection_hash": "19b24afb35e4eee238eb293856e12d25a4b266fdeeb034f61fdfd6ae16fc565f"
+      },
+      {
+        "orig_index": 612,
+        "doc_id": "idlelib/zoomheight.py",
+        "path": "idlelib/zoomheight.py",
+        "utf8_bytes": 4203,
+        "selection_hash": "19d40f56626f7c292b5457179a5107a64c99f5f8f155b694290cd830c9df8ad2"
+      },
+      {
+        "orig_index": 842,
+        "doc_id": "nntplib.py#chunk5",
+        "path": "nntplib.py",
+        "utf8_bytes": 1017,
+        "selection_hash": "1a3449c5f4efa93f39a1c672a8cfc2bd5c3b45fd8857f311d3d2f0883a1b152e"
+      },
+      {
+        "orig_index": 277,
+        "doc_id": "email/mime/application.py",
+        "path": "email/mime/application.py",
+        "utf8_bytes": 1321,
+        "selection_hash": "1a678f5ef372f47acfcffe6d8339a46dbb27b870b41ce0d6622bc8a07da4b7e0"
+      },
+      {
+        "orig_index": 657,
+        "doc_id": "importlib/resources/simple.py",
+        "path": "importlib/resources/simple.py",
+        "utf8_bytes": 2584,
+        "selection_hash": "1a7669055bb26c9c995aaf47307811a3afe431b5e22351ca3a53a886b57258c5"
+      },
+      {
+        "orig_index": 262,
+        "doc_id": "email/encoders.py",
+        "path": "email/encoders.py",
+        "utf8_bytes": 1778,
+        "selection_hash": "1acdf005fd9240b29ad66f7046f57688346f5f74bfd38af1592d94d25d0e1b8a"
+      },
+      {
+        "orig_index": 1126,
+        "doc_id": "turtledemo/paint.py",
+        "path": "turtledemo/paint.py",
+        "utf8_bytes": 1291,
+        "selection_hash": "1b10d46f2086e38e10d29a61e3309f2821cbd5528b2d2dd73c93457ca3470f68"
+      },
+      {
+        "orig_index": 536,
+        "doc_id": "idlelib/configdialog.py#chunk1",
+        "path": "idlelib/configdialog.py",
+        "utf8_bytes": 8025,
+        "selection_hash": "1b158fd996ef1063a4ba21f760ef48f301450c7c286b24d12db2a77b88bc72da"
+      },
+      {
+        "orig_index": 470,
+        "doc_id": "functools.py#chunk1",
+        "path": "functools.py",
+        "utf8_bytes": 8008,
+        "selection_hash": "1b34e6cad2b744e075e71d85a386adb579f15a0a381c8c0ecfc538ae146de8fa"
+      },
+      {
+        "orig_index": 120,
+        "doc_id": "asyncio/selector_events.py#chunk3",
+        "path": "asyncio/selector_events.py",
+        "utf8_bytes": 8048,
+        "selection_hash": "1b5091fd98f53093c3fc6a72caebc177559588ebc67ef865f874a21cd130c0f3"
+      },
+      {
+        "orig_index": 438,
+        "doc_id": "encodings/utf_32_le.py",
+        "path": "encodings/utf_32_le.py",
+        "utf8_bytes": 930,
+        "selection_hash": "1b63ed4ca6ec0e73e556c7fa802e8cc0a7957f1142d3349292394979139e2747"
+      },
+      {
+        "orig_index": 1042,
+        "doc_id": "statistics.py#chunk3",
+        "path": "statistics.py",
+        "utf8_bytes": 8056,
+        "selection_hash": "1be1cb0ae9c39acab5940295cb986f84af1d28810078f1b69e80a95137170064"
+      },
+      {
+        "orig_index": 72,
+        "doc_id": "argparse.py#chunk6",
+        "path": "argparse.py",
+        "utf8_bytes": 8033,
+        "selection_hash": "1be723b6db4b5005ee993541dd92f5065f3edb558475a2463fe95cbb6896f5b3"
+      },
+      {
+        "orig_index": 124,
+        "doc_id": "asyncio/streams.py#chunk0",
+        "path": "asyncio/streams.py",
+        "utf8_bytes": 8024,
+        "selection_hash": "1c0fcd40c53d3f3b84879caafb9cf3e286978ef43f7bc242e1379e1a2f099d24"
+      },
+      {
+        "orig_index": 1255,
+        "doc_id": "zipfile/__init__.py#chunk2",
+        "path": "zipfile/__init__.py",
+        "utf8_bytes": 8013,
+        "selection_hash": "1c7c1f3c9ed8f38d87fa3f670c2a72fc3960e9b15d257e7279735afbaa82111f"
+      },
+      {
+        "orig_index": 442,
+        "doc_id": "encodings/zlib_codec.py",
+        "path": "encodings/zlib_codec.py",
+        "utf8_bytes": 2204,
+        "selection_hash": "1c7e4302a4c191347b30e8d0139aeff63d956f569fa76bce6029a4c2f0d01ffe"
+      },
+      {
+        "orig_index": 37,
+        "doc_id": "_pydecimal.py#chunk15",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 7999,
+        "selection_hash": "1c99cfd7883dad85a1f671df7faeb5101dd77a05e91e4ef65e367aaeba872aa0"
+      },
+      {
+        "orig_index": 149,
+        "doc_id": "bdb.py#chunk1",
+        "path": "bdb.py",
+        "utf8_bytes": 8007,
+        "selection_hash": "1d3f70b6a8d55776181a68671409b86c7ae030f8e91f4a722d5c9eaae7b6f36d"
+      },
+      {
+        "orig_index": 380,
+        "doc_id": "encodings/gb18030.py",
+        "path": "encodings/gb18030.py",
+        "utf8_bytes": 1031,
+        "selection_hash": "1d47666580eacc614d8476728bf8d4df6fbc46ded6e9a4077eb12f3cad9704d2"
+      },
+      {
+        "orig_index": 84,
+        "doc_id": "ast.py#chunk5",
+        "path": "ast.py",
+        "utf8_bytes": 7999,
+        "selection_hash": "1d63d08816d2b39f7a9778a3915566d484d93afd67e330cd610783cb2a5d9a15"
+      },
+      {
+        "orig_index": 954,
+        "doc_id": "pydoc_data/topics.py#chunk42",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8035,
+        "selection_hash": "1d69238e01a295a503d6f714467b0c5c4a03fb302de732bf14102c080ac46720"
+      },
+      {
+        "orig_index": 409,
+        "doc_id": "encodings/kz1048.py",
+        "path": "encodings/kz1048.py",
+        "utf8_bytes": 13723,
+        "selection_hash": "1d69317d53ee78e13df40d32ea7c082c85b721d2b6bce7828643463e22fbd035"
+      },
+      {
+        "orig_index": 113,
+        "doc_id": "asyncio/log.py",
+        "path": "asyncio/log.py",
+        "utf8_bytes": 124,
+        "selection_hash": "1d816474763762637d1b5b49e3971021e34eef855e08d31d239a55e1ba84ee3f"
+      },
+      {
+        "orig_index": 778,
+        "doc_id": "mailbox.py#chunk2",
+        "path": "mailbox.py",
+        "utf8_bytes": 8028,
+        "selection_hash": "1ded842e82236c6fa846cd80e02a393d5cd9bbcffbb7a1fc5ebb6c2a1e8ef7fd"
+      },
+      {
+        "orig_index": 131,
+        "doc_id": "asyncio/transports.py",
+        "path": "asyncio/transports.py",
+        "utf8_bytes": 10722,
+        "selection_hash": "1dfe248cbd6b1c586454b6c9503858e702f191da7552418654f528b80a45f295"
+      },
+      {
+        "orig_index": 541,
+        "doc_id": "idlelib/configdialog.py#chunk6",
+        "path": "idlelib/configdialog.py",
+        "utf8_bytes": 8032,
+        "selection_hash": "1e564eea94cc6ebe0b4191652b940df2f9dd3dd3cecce3c0dababecf10134c77"
+      },
+      {
+        "orig_index": 71,
+        "doc_id": "argparse.py#chunk5",
+        "path": "argparse.py",
+        "utf8_bytes": 8033,
+        "selection_hash": "1e852b8497e741c45337292e4cd9aa55efb5e58aec38b8ec009058fa1f08ba89"
+      },
+      {
+        "orig_index": 230,
+        "doc_id": "difflib.py#chunk6",
+        "path": "difflib.py",
+        "utf8_bytes": 8020,
+        "selection_hash": "1ed1daf05a26e2e685c1d9835fd06d17188bb1646a2c6e05509c56422acd3796"
+      },
+      {
+        "orig_index": 184,
+        "doc_id": "configparser.py#chunk4",
+        "path": "configparser.py",
+        "utf8_bytes": 8013,
+        "selection_hash": "1f64ce9336e62e24d4f9c9c4fe11969b94b46721f25293f638a3f3e45185c23c"
+      },
+      {
+        "orig_index": 836,
+        "doc_id": "netrc.py",
+        "path": "netrc.py",
+        "utf8_bytes": 6922,
+        "selection_hash": "1f70f6b8e8aed64bbb43f61bcfa66725d52c51392a86e9b3c56f54d4eeae7669"
+      },
+      {
+        "orig_index": 49,
+        "doc_id": "_pydecimal.py#chunk27",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 8050,
+        "selection_hash": "1fc230276463a7e62d75994d9c0a9e375d36c3f46fae1108ca96e358dddae155"
+      },
+      {
+        "orig_index": 950,
+        "doc_id": "pydoc_data/topics.py#chunk38",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8046,
+        "selection_hash": "2008602b6eb88f84198571f72578715893e83229faec75f352abd1edb04a68a1"
+      },
+      {
+        "orig_index": 1269,
+        "doc_id": "zoneinfo/__init__.py",
+        "path": "zoneinfo/__init__.py",
+        "utf8_bytes": 703,
+        "selection_hash": "203e51d9d21e6f69b3569b4130583505512286cdf897d1e97ba9c20fd2c42cd3"
+      },
+      {
+        "orig_index": 981,
+        "doc_id": "random.py#chunk2",
+        "path": "random.py",
+        "utf8_bytes": 8004,
+        "selection_hash": "205b0213632ddcebd51cd00e68e8792d11d998d994a34ab1857a17a5b864b831"
+      },
+      {
+        "orig_index": 807,
+        "doc_id": "multiprocessing/connection.py#chunk0",
+        "path": "multiprocessing/connection.py",
+        "utf8_bytes": 8044,
+        "selection_hash": "214c6667dd57bf3d82499df92570728bbd22b11290ad555b7a266fb5404058ca"
+      },
+      {
+        "orig_index": 685,
+        "doc_id": "lib2to3/fixes/fix_apply.py",
+        "path": "lib2to3/fixes/fix_apply.py",
+        "utf8_bytes": 2346,
+        "selection_hash": "217631799cb901d9c82bfec70dc040eabae13ccd3847b0d958bd3772659a9453"
+      },
+      {
+        "orig_index": 23,
+        "doc_id": "_pydecimal.py#chunk1",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 8047,
+        "selection_hash": "218217f223bd90df666692caada34f5721ac0f383aeaed0d78df888645a019e1"
+      },
+      {
+        "orig_index": 614,
+        "doc_id": "imaplib.py#chunk1",
+        "path": "imaplib.py",
+        "utf8_bytes": 8054,
+        "selection_hash": "218f3a590f02c805809c741f8bfbe3e96ca707d0d66d80a83ee48a635b563116"
+      },
+      {
+        "orig_index": 659,
+        "doc_id": "inspect.py#chunk1",
+        "path": "inspect.py",
+        "utf8_bytes": 8005,
+        "selection_hash": "21909ea959232ee02de6ff588064fea412c6af3e5006f62fe5f239265454726a"
+      },
+      {
+        "orig_index": 546,
+        "doc_id": "idlelib/configdialog.py#chunk11",
+        "path": "idlelib/configdialog.py",
+        "utf8_bytes": 8002,
+        "selection_hash": "219b7421af5bf7df71bbffc3a07414e3c02812d275d7cb26e390f7ca2416bd9c"
+      },
+      {
+        "orig_index": 1112,
+        "doc_id": "tracemalloc.py#chunk0",
+        "path": "tracemalloc.py",
+        "utf8_bytes": 8002,
+        "selection_hash": "21bd6f82e18ecc0b23b398d5660edfe4aa38defc2004e02fe6f769520d01d44e"
+      },
+      {
+        "orig_index": 341,
+        "doc_id": "encodings/cp857.py#chunk1",
+        "path": "encodings/cp857.py",
+        "utf8_bytes": 8013,
+        "selection_hash": "21d1818fc54373e7e14c846ce8903462788fc612a228cfd6f1a512005637b62c"
+      },
+      {
+        "orig_index": 639,
+        "doc_id": "importlib/abc.py",
+        "path": "importlib/abc.py",
+        "utf8_bytes": 7612,
+        "selection_hash": "21db29bd7f5179d29c28ffc0621aa4f5c2922d39c24f1ade5a90a7171a81aa21"
+      },
+      {
+        "orig_index": 43,
+        "doc_id": "_pydecimal.py#chunk21",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 8001,
+        "selection_hash": "21f52404a1565fcef9bbc7ed23843ca13b18597d9f1323b7cfc7d5c5ba39c8da"
+      },
+      {
+        "orig_index": 213,
+        "doc_id": "dataclasses.py#chunk1",
+        "path": "dataclasses.py",
+        "utf8_bytes": 8043,
+        "selection_hash": "221d53b70fb5b9fae0770444f128287c0034a5462a98886ca758e6d7a2d9a5c2"
+      },
+      {
+        "orig_index": 1169,
+        "doc_id": "urllib/request.py#chunk7",
+        "path": "urllib/request.py",
+        "utf8_bytes": 8008,
+        "selection_hash": "222d6b12a4bfadd4b4ebd5c2e0f8c864302523a1784084f6c7112265bee3ea6b"
+      },
+      {
+        "orig_index": 377,
+        "doc_id": "encodings/euc_jisx0213.py",
+        "path": "encodings/euc_jisx0213.py",
+        "utf8_bytes": 1051,
+        "selection_hash": "222fedfe670a2e88b2a37d674dbfac70912694eb239641b4f1d255d48f3c641c"
+      },
+      {
+        "orig_index": 193,
+        "doc_id": "cProfile.py",
+        "path": "cProfile.py",
+        "utf8_bytes": 6556,
+        "selection_hash": "226b7ee1e9a35932095430c06d2861a549eae30b7ade7e5efb277ab31c69593a"
+      },
+      {
+        "orig_index": 869,
+        "doc_id": "pdb.py#chunk2",
+        "path": "pdb.py",
+        "utf8_bytes": 8010,
+        "selection_hash": "22f22a71ec11446a500eb6577461add12d68b6cc9aa40018489a32bd13dbf23c"
+      },
+      {
+        "orig_index": 642,
+        "doc_id": "importlib/metadata/__init__.py#chunk1",
+        "path": "importlib/metadata/__init__.py",
+        "utf8_bytes": 8019,
+        "selection_hash": "22f5aaa157781c90447e4c4102dfe6682c43031c9600fbf95396e516f3d6c2ae"
+      },
+      {
+        "orig_index": 849,
+        "doc_id": "optparse.py#chunk3",
+        "path": "optparse.py",
+        "utf8_bytes": 8053,
+        "selection_hash": "231217aca5de5058f2efe968d48e0b6368de2fa4267adc40dbd955c38dd73b61"
+      },
+      {
+        "orig_index": 919,
+        "doc_id": "pydoc_data/topics.py#chunk7",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8018,
+        "selection_hash": "231270bac9bd73b4fe82ae1a596375ccbc6fc1de3fedb0bcea54199740ed3aa6"
+      },
+      {
+        "orig_index": 924,
+        "doc_id": "pydoc_data/topics.py#chunk12",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8084,
+        "selection_hash": "231dae03cafa2bba73c581378f2151fea996537215c06aa0246e55afe37dcb6b"
+      },
+      {
+        "orig_index": 1065,
+        "doc_id": "tarfile.py#chunk7",
+        "path": "tarfile.py",
+        "utf8_bytes": 8004,
+        "selection_hash": "2350978ef36e2161a9e9db37e1b618413661403c6b87a41a9aa6bbe2654fa561"
+      },
+      {
+        "orig_index": 1085,
+        "doc_id": "tkinter/filedialog.py",
+        "path": "tkinter/filedialog.py",
+        "utf8_bytes": 14939,
+        "selection_hash": "2383d060caa8e1fcd1039bbd1c8613fb1f11494ef1a6866bd341dbcea8f33809"
+      },
+      {
+        "orig_index": 654,
+        "doc_id": "importlib/resources/_legacy.py",
+        "path": "importlib/resources/_legacy.py",
+        "utf8_bytes": 2949,
+        "selection_hash": "239656cf71193761c14aca7bf84a11604e058388085d9d4c33fb8aed45505b6d"
+      },
+      {
+        "orig_index": 606,
+        "doc_id": "idlelib/textview.py",
+        "path": "idlelib/textview.py",
+        "utf8_bytes": 6808,
+        "selection_hash": "2443f9ba9a94435df9c16edf5ba7ef72b45848d8d5ad195b5ac2b084b582f51f"
+      },
+      {
+        "orig_index": 1068,
+        "doc_id": "tarfile.py#chunk10",
+        "path": "tarfile.py",
+        "utf8_bytes": 8017,
+        "selection_hash": "24875d776b7096c2d3a4b75cf21b7b9d1372db96a9b82961bc95847dc284b3ba"
+      },
+      {
+        "orig_index": 905,
+        "doc_id": "profile.py#chunk2",
+        "path": "profile.py",
+        "utf8_bytes": 7082,
+        "selection_hash": "2525fdb09bc70ba46a17d0b99f88710971b8d7d6046a38dc6e860495f7a6557e"
+      },
+      {
+        "orig_index": 1216,
+        "doc_id": "xml/dom/NodeFilter.py",
+        "path": "xml/dom/NodeFilter.py",
+        "utf8_bytes": 936,
+        "selection_hash": "252a313055a21e149e4e7b97243b1801a00810718a13089d91565a59d11b1580"
+      },
+      {
+        "orig_index": 677,
+        "doc_id": "json/encoder.py#chunk0",
+        "path": "json/encoder.py",
+        "utf8_bytes": 8003,
+        "selection_hash": "25669f49efeb0b1dd995bc3d0e735b2d27d5e324c1179161e37c370c488662e2"
+      },
+      {
+        "orig_index": 661,
+        "doc_id": "inspect.py#chunk3",
+        "path": "inspect.py",
+        "utf8_bytes": 8014,
+        "selection_hash": "25828871115724693d2a6714e6895d000a007c376802f2f98c3dca0a6deca6a5"
+      },
+      {
+        "orig_index": 465,
+        "doc_id": "ftplib.py#chunk1",
+        "path": "ftplib.py",
+        "utf8_bytes": 8004,
+        "selection_hash": "2586ae026645a88611d8ab74d75e74875744f0fc2f0dc26a008afa88138efc2b"
+      },
+      {
+        "orig_index": 266,
+        "doc_id": "email/feedparser.py#chunk2",
+        "path": "email/feedparser.py",
+        "utf8_bytes": 6709,
+        "selection_hash": "258ff5b51b3011ea8970e66ce2530ee6c3881d01e13f32631f819f5e3f899418"
+      },
+      {
+        "orig_index": 989,
+        "doc_id": "re/_parser.py#chunk0",
+        "path": "re/_parser.py",
+        "utf8_bytes": 8014,
+        "selection_hash": "25b5bf241cdf6bab81ee161b25d6637a17d6ce012d122c7513b819f0c01d2b96"
+      },
+      {
+        "orig_index": 406,
+        "doc_id": "encodings/johab.py",
+        "path": "encodings/johab.py",
+        "utf8_bytes": 1023,
+        "selection_hash": "25fbb7302d9f5adf5e8b00c64c6fe4876a86ebe9b82f34dde6b244416f67869c"
+      },
+      {
+        "orig_index": 999,
+        "doc_id": "selectors.py#chunk0",
+        "path": "selectors.py",
+        "utf8_bytes": 8026,
+        "selection_hash": "2611a8e048e8dce0b708bdc8eb455345c91c28b73cb87af42be60659b7beab6b"
+      },
+      {
+        "orig_index": 1019,
+        "doc_id": "smtplib.py#chunk4",
+        "path": "smtplib.py",
+        "utf8_bytes": 8020,
+        "selection_hash": "263808ffcb6ca114e5e436b1ef717e26b0ae4d474ee94481d5229ef2a3f34b04"
+      },
+      {
+        "orig_index": 592,
+        "doc_id": "idlelib/rpc.py#chunk2",
+        "path": "idlelib/rpc.py",
+        "utf8_bytes": 5011,
+        "selection_hash": "26616f10db9e4df7d58db6155dac0fe7efbb1a3596cf4c8902c8ba97c4b59366"
+      },
+      {
+        "orig_index": 603,
+        "doc_id": "idlelib/squeezer.py",
+        "path": "idlelib/squeezer.py",
+        "utf8_bytes": 12834,
+        "selection_hash": "26bbad2bb8879b3f5c32017fbe621d0450fdc271cd2dd5096ab317e2aa501bf9"
+      },
+      {
+        "orig_index": 364,
+        "doc_id": "encodings/cp865.py#chunk0",
+        "path": "encodings/cp865.py",
+        "utf8_bytes": 8003,
+        "selection_hash": "2701e3e40803215f395150980e2e68eb29ec6e473a5dc5e63108fc18da6ca747"
+      },
+      {
+        "orig_index": 1155,
+        "doc_id": "urllib/error.py",
+        "path": "urllib/error.py",
+        "utf8_bytes": 2415,
+        "selection_hash": "27216a114faf9a329e299a8c474bc7e697687fd5a6df5765dd1857eb490de8cd"
+      },
+      {
+        "orig_index": 668,
+        "doc_id": "inspect.py#chunk10",
+        "path": "inspect.py",
+        "utf8_bytes": 8041,
+        "selection_hash": "2741fc94850bb2ba99b0eca5b4aa1ea9d4f2983025170b4d3f14c548c6851403"
+      },
+      {
+        "orig_index": 563,
+        "doc_id": "idlelib/editor.py#chunk7",
+        "path": "idlelib/editor.py",
+        "utf8_bytes": 8004,
+        "selection_hash": "276b4aa3d547dcb64fdb9122be9ae309edef55a110ee8fcf9fc38ca4432056b6"
+      },
+      {
+        "orig_index": 787,
+        "doc_id": "mimetypes.py#chunk0",
+        "path": "mimetypes.py",
+        "utf8_bytes": 8032,
+        "selection_hash": "27d579ea6118812febb5e7f87fca082a5a581f6e2470a8e13e59cd82aa7ddbfd"
+      },
+      {
+        "orig_index": 18,
+        "doc_id": "_pydatetime.py#chunk8",
+        "path": "_pydatetime.py",
+        "utf8_bytes": 8015,
+        "selection_hash": "28c831eb465c7a03a552763028c4c4d0e8af88252497d2c690f2d28090ba0646"
+      },
+      {
+        "orig_index": 687,
+        "doc_id": "lib2to3/fixes/fix_buffer.py",
+        "path": "lib2to3/fixes/fix_buffer.py",
+        "utf8_bytes": 590,
+        "selection_hash": "28cc63ba377e6764aba856f82826f5954b8cc7115fee3abde8f86207a14c603d"
+      },
+      {
+        "orig_index": 314,
+        "doc_id": "encodings/cp737.py#chunk0",
+        "path": "encodings/cp737.py",
+        "utf8_bytes": 8050,
+        "selection_hash": "291c3fbc030183c8d8d0b157fe6806c494a2a8cbc6ca788bd49c07ef4198b5d8"
+      },
+      {
+        "orig_index": 678,
+        "doc_id": "json/encoder.py#chunk1",
+        "path": "json/encoder.py",
+        "utf8_bytes": 8009,
+        "selection_hash": "293ce457328136545507f3fd23c5b5041abe188814984176a5ce034a1a8fe64b"
+      },
+      {
+        "orig_index": 589,
+        "doc_id": "idlelib/redirector.py",
+        "path": "idlelib/redirector.py",
+        "utf8_bytes": 6777,
+        "selection_hash": "2967043d5160db48ed3a5d678d9c21bb4a98397ec436b38f6444da0ced4dede9"
+      },
+      {
+        "orig_index": 1192,
+        "doc_id": "wsgiref/handlers.py#chunk0",
+        "path": "wsgiref/handlers.py",
+        "utf8_bytes": 8029,
+        "selection_hash": "296fbba55d302147b7b6492842414a96db3ed1da526b071c6ae7479bde19a8cb"
+      },
+      {
+        "orig_index": 1207,
+        "doc_id": "xml/dom/minidom.py#chunk0",
+        "path": "xml/dom/minidom.py",
+        "utf8_bytes": 8008,
+        "selection_hash": "297b71bc63212ab7343ff45887e2d81603e8325874a27bec46cc0b04d6729a58"
+      },
+      {
+        "orig_index": 808,
+        "doc_id": "multiprocessing/connection.py#chunk1",
+        "path": "multiprocessing/connection.py",
+        "utf8_bytes": 7999,
+        "selection_hash": "2984e61c277186af4d79a4a39bd4aa532372b2ef2484fa3fe82ad120be101ef7"
+      },
+      {
+        "orig_index": 198,
+        "doc_id": "ctypes/__init__.py#chunk0",
+        "path": "ctypes/__init__.py",
+        "utf8_bytes": 8029,
+        "selection_hash": "299c8f351b8957961118ebea4f3d145af7288307fa80190aea1203bb8840f9ab"
+      },
+      {
+        "orig_index": 515,
+        "doc_id": "http/cookiejar.py#chunk9",
+        "path": "http/cookiejar.py",
+        "utf8_bytes": 5107,
+        "selection_hash": "2a1c2e8a06d2705322e637799b0dafc43aa1d1619246ad9ff0111343651c94ea"
+      },
+      {
+        "orig_index": 1100,
+        "doc_id": "tomllib/_re.py",
+        "path": "tomllib/_re.py",
+        "utf8_bytes": 2943,
+        "selection_hash": "2a9b6c2e83ebe2ce11cf4bd92c990380e26b5d3415c1d7f9067dbc1cb7f51ae3"
+      },
+      {
+        "orig_index": 1242,
+        "doc_id": "xmlrpc/client.py#chunk1",
+        "path": "xmlrpc/client.py",
+        "utf8_bytes": 8015,
+        "selection_hash": "2adf5fdb0d46b3e622c8606bfcae8938377ab581cd94723d0377b282435cdda8"
+      },
+      {
+        "orig_index": 144,
+        "doc_id": "asyncio/windows_utils.py",
+        "path": "asyncio/windows_utils.py",
+        "utf8_bytes": 5060,
+        "selection_hash": "2b475d34de7c888dfa533747b2d403f3a328e06ea9dacb628c689b46a92e0fe5"
+      },
+      {
+        "orig_index": 680,
+        "doc_id": "json/tool.py",
+        "path": "json/tool.py",
+        "utf8_bytes": 3339,
+        "selection_hash": "2b6c5b335bb9bb903830f0a13a1c42d52f7669b712cd6479d907cac62b49a05e"
+      },
+      {
+        "orig_index": 560,
+        "doc_id": "idlelib/editor.py#chunk4",
+        "path": "idlelib/editor.py",
+        "utf8_bytes": 8008,
+        "selection_hash": "2c3b9cfb9c8b7219efd269cc3422eb40f917d17040c9bbc631a7c23c9b1d9cbb"
+      },
+      {
+        "orig_index": 285,
+        "doc_id": "email/quoprimime.py",
+        "path": "email/quoprimime.py",
+        "utf8_bytes": 9864,
+        "selection_hash": "2c3de6a2882a90d5c6bc9059039cce062876e441b0a50501fd9daf6a2af2f2d8"
+      },
+      {
+        "orig_index": 539,
+        "doc_id": "idlelib/configdialog.py#chunk4",
+        "path": "idlelib/configdialog.py",
+        "utf8_bytes": 8034,
+        "selection_hash": "2c48768fd4409c6e43126f04e4c6b528cdbc1e42375d8c5271d79250d2e9515e"
+      },
+      {
+        "orig_index": 809,
+        "doc_id": "multiprocessing/connection.py#chunk2",
+        "path": "multiprocessing/connection.py",
+        "utf8_bytes": 8058,
+        "selection_hash": "2c60e8e5b99285eef74f19bf4e136dabd9bb44e96d6a34941de42f46bad3d251"
+      },
+      {
+        "orig_index": 550,
+        "doc_id": "idlelib/debugger.py#chunk1",
+        "path": "idlelib/debugger.py",
+        "utf8_bytes": 8014,
+        "selection_hash": "2cbefb974ae31c08ff55832ad3c7db83b917c27a996198fbef8945cb2b79410b"
+      },
+      {
+        "orig_index": 237,
+        "doc_id": "dis.py#chunk2",
+        "path": "dis.py",
+        "utf8_bytes": 8015,
+        "selection_hash": "2d147d681a95f688c77490d5e923878bbfe54522a8cad9a9bc28e78b9fc85519"
+      },
+      {
+        "orig_index": 1082,
+        "doc_id": "tkinter/commondialog.py",
+        "path": "tkinter/commondialog.py",
+        "utf8_bytes": 1289,
+        "selection_hash": "2d3276d9c0d738a81d4a71959208e2e44728a33907eead8431c2493e0d7eb7fa"
+      },
+      {
+        "orig_index": 504,
+        "doc_id": "http/client.py#chunk6",
+        "path": "http/client.py",
+        "utf8_bytes": 8016,
+        "selection_hash": "2d427e0268282a5f054a1c0d8648d8e23172a7f4f8671649a81799fd3891b45b"
+      },
+      {
+        "orig_index": 361,
+        "doc_id": "encodings/cp862.py#chunk2",
+        "path": "encodings/cp862.py",
+        "utf8_bytes": 8007,
+        "selection_hash": "2d5508af915b873c490031fe6b81a9ef65e2b3c96bd4eb064ad1523fa944687b"
+      },
+      {
+        "orig_index": 876,
+        "doc_id": "pickle.py#chunk0",
+        "path": "pickle.py",
+        "utf8_bytes": 8024,
+        "selection_hash": "2d61cf1acfa2d7558b6c746e332feb363f29405e93b2aff9f410d4491883715a"
+      },
+      {
+        "orig_index": 761,
+        "doc_id": "logging/__init__.py#chunk2",
+        "path": "logging/__init__.py",
+        "utf8_bytes": 8036,
+        "selection_hash": "2d81c22b0b8fc7d1b2e4458ff8bba5762409c0078832170f5ab9a68cbc93ad6e"
+      },
+      {
+        "orig_index": 770,
+        "doc_id": "logging/config.py#chunk0",
+        "path": "logging/config.py",
+        "utf8_bytes": 8012,
+        "selection_hash": "2d81db005723b244da64c2c48321350a5542dfc9bd9dcc96d6a54f995302d440"
+      },
+      {
+        "orig_index": 401,
+        "doc_id": "encodings/iso8859_4.py",
+        "path": "encodings/iso8859_4.py",
+        "utf8_bytes": 13376,
+        "selection_hash": "2da2f08ef45437e35705c8524f648c7f18644eeba9c93eb4f36854419072a356"
+      },
+      {
+        "orig_index": 1194,
+        "doc_id": "wsgiref/handlers.py#chunk2",
+        "path": "wsgiref/handlers.py",
+        "utf8_bytes": 5592,
+        "selection_hash": "2dd59215b77ee4e675da5a501ae9f40e65faed7c84f93ade8ba73f37b3a2cf75"
+      },
+      {
+        "orig_index": 397,
+        "doc_id": "encodings/iso8859_15.py",
+        "path": "encodings/iso8859_15.py",
+        "utf8_bytes": 13212,
+        "selection_hash": "2e9648898ab1873aff08697f80f950e0e3a8e58d4243b783f6f13701d849e2ee"
+      },
+      {
+        "orig_index": 511,
+        "doc_id": "http/cookiejar.py#chunk5",
+        "path": "http/cookiejar.py",
+        "utf8_bytes": 8033,
+        "selection_hash": "2edb3e21dd5be42c39bf2cf254136069ca1e40299f2c751f2855c6829f15ce54"
+      },
+      {
+        "orig_index": 837,
+        "doc_id": "nntplib.py#chunk0",
+        "path": "nntplib.py",
+        "utf8_bytes": 8016,
+        "selection_hash": "2ee7b9ed3f8438cc4275fbcd9def852d2c4aef2171a3d4e69fbb27953a4aeee1"
+      },
+      {
+        "orig_index": 1096,
+        "doc_id": "tkinter/ttk.py#chunk6",
+        "path": "tkinter/ttk.py",
+        "utf8_bytes": 8055,
+        "selection_hash": "2f045ba5d6287a888f293f0a3d32baa7976ee3a8ddeb9de1475d4115f327ce50"
+      },
+      {
+        "orig_index": 789,
+        "doc_id": "mimetypes.py#chunk2",
+        "path": "mimetypes.py",
+        "utf8_bytes": 6980,
+        "selection_hash": "2f29939f28d2c27baf9750f1837a36a48c4c9c7751f186d779e5651fc79edce1"
+      },
+      {
+        "orig_index": 1215,
+        "doc_id": "xml/dom/minidom.py#chunk8",
+        "path": "xml/dom/minidom.py",
+        "utf8_bytes": 3897,
+        "selection_hash": "2f9640c5753ae58adbc9b0a3ae8bb10ba4bfe810277a098e0145b7ab3a4ebaf9"
+      },
+      {
+        "orig_index": 316,
+        "doc_id": "encodings/cp737.py#chunk2",
+        "path": "encodings/cp737.py",
+        "utf8_bytes": 8016,
+        "selection_hash": "2fa01086ec31ab521ffddfce23684dcd0e590ef8817a004224b755f8c97f9a48"
+      },
+      {
+        "orig_index": 1003,
+        "doc_id": "shlex.py",
+        "path": "shlex.py",
+        "utf8_bytes": 13353,
+        "selection_hash": "3085df6b093b29b046a6e03bb5747b314570c1c77eacc7b4325b5d8884984b6f"
+      },
+      {
+        "orig_index": 154,
+        "doc_id": "bz2.py",
+        "path": "bz2.py",
+        "utf8_bytes": 11847,
+        "selection_hash": "30d1c0658da3874dddb269f659f010b4fbd778df8c2dd1d8a7e836b15787a270"
+      },
+      {
+        "orig_index": 172,
+        "doc_id": "codecs.py#chunk4",
+        "path": "codecs.py",
+        "utf8_bytes": 4720,
+        "selection_hash": "30d57973744a475917ac0e922251a75a7634beef21aabb15e43725b942247aaa"
+      },
+      {
+        "orig_index": 1116,
+        "doc_id": "turtledemo/__init__.py",
+        "path": "turtledemo/__init__.py",
+        "utf8_bytes": 314,
+        "selection_hash": "312b0d33cb7295e8fd042902335c28507b9f53d78376c8a6fa48940e9aaa0fcd"
+      },
+      {
+        "orig_index": 920,
+        "doc_id": "pydoc_data/topics.py#chunk8",
+        "path": "pydoc_data/topics.py",
+        "utf8_bytes": 8051,
+        "selection_hash": "3159b92f326029a78911af5b21f935c58fa4d488a84026caa101dce3f5397af9"
+      },
+      {
+        "orig_index": 1001,
+        "doc_id": "selectors.py#chunk2",
+        "path": "selectors.py",
+        "utf8_bytes": 3642,
+        "selection_hash": "3185eb476068d43db84c7b96c659581683e15509b7698749ff7151f700ecc6d5"
+      },
+      {
+        "orig_index": 993,
+        "doc_id": "re/_parser.py#chunk4",
+        "path": "re/_parser.py",
+        "utf8_bytes": 8000,
+        "selection_hash": "31afd3b3b74c8c3abc280095511fd26b4b57b3e59cea1b4440a22a89ea8ba627"
+      },
+      {
+        "orig_index": 416,
+        "doc_id": "encodings/mac_croatian.py",
+        "path": "encodings/mac_croatian.py",
+        "utf8_bytes": 13633,
+        "selection_hash": "31f13b24b80442d5d8818dc55772c711ba5a0c341fb93d9e0c03b4fbed077abe"
+      },
+      {
+        "orig_index": 564,
+        "doc_id": "idlelib/editor.py#chunk8",
+        "path": "idlelib/editor.py",
+        "utf8_bytes": 5414,
+        "selection_hash": "3235de903450b765f088d19e8e6828f3dd957a7a6f571e2af65f6b43bbcae339"
+      },
+      {
+        "orig_index": 47,
+        "doc_id": "_pydecimal.py#chunk25",
+        "path": "_pydecimal.py",
+        "utf8_bytes": 8022,
+        "selection_hash": "323cdf5b308b68c33b4ab3feab4c97c0f68c303a3ed9e55c24510e5c93cea5c5"
+      },
+      {
+        "orig_index": 738,
+        "doc_id": "lib2to3/pgen2/tokenize.py#chunk2",
+        "path": "lib2to3/pgen2/tokenize.py",
+        "utf8_bytes": 5032,
+        "selection_hash": "3293a17371269b5bd902422fdeae6d322320d53dad0e6779197442b7f160c043"
+      },
+      {
+        "orig_index": 1176,
+        "doc_id": "uu.py",
+        "path": "uu.py",
+        "utf8_bytes": 7365,
+        "selection_hash": "32c2fa81b547832320086c6b442f4fa5623691b2d2fa16fd1e27a34c35406a1e"
+      },
+      {
+        "orig_index": 1170,
+        "doc_id": "urllib/request.py#chunk8",
+        "path": "urllib/request.py",
+        "utf8_bytes": 8012,
+        "selection_hash": "32ca0f3b7c65a1547d877ab166db055322f9577ec5349bfc6b210685a20a2780"
+      },
+      {
+        "orig_index": 350,
+        "doc_id": "encodings/cp860.py#chunk0",
+        "path": "encodings/cp860.py",
+        "utf8_bytes": 8024,
+        "selection_hash": "32f84a4b54a8a7faa02543b3bacb1611920e6fa0836c002b8f9013f7cba49273"
+      },
+      {
+        "orig_index": 633,
+        "doc_id": "importlib/_bootstrap_external.py#chunk3",
+        "path": "importlib/_bootstrap_external.py",
+        "utf8_bytes": 8046,
+        "selection_hash": "336663fc1fd3b687e8892a1011ddc6bcb58df0dd2931e8c626435cc15c6dcbd1"
+      },
+      {
+        "orig_index": 518,
+        "doc_id": "http/server.py#chunk2",
+        "path": "http/server.py",
+        "utf8_bytes": 8032,
+        "selection_hash": "33a5f8f4f250f59b7ec942ac0780bf9f7495f8507c0ce168a05fda28e58faaa7"
+      },
+      {
+        "orig_index": 619,
+        "doc_id": "imaplib.py#chunk6",
+        "path": "imaplib.py",
+        "utf8_bytes": 5797,
+        "selection_hash": "33f73ceb864f6b36291f6b16b82e6e515a77170ef2d38330c369512230577f69"
+      },
+      {
+        "orig_index": 390,
+        "doc_id": "encodings/iso2022_jp_2004.py",
+        "path": "encodings/iso2022_jp_2004.py",
+        "utf8_bytes": 1073,
+        "selection_hash": "3449a28c286510f59f76f4c742369b8ddc88880df16ff881d58e61ff7492512e"
+      },
+      {
+        "orig_index": 259,
+        "doc_id": "email/charset.py#chunk0",
+        "path": "email/charset.py",
+        "utf8_bytes": 8029,
+        "selection_hash": "346d7a0c9d6816bf1e7728c759f56a144ed2ca918756016d0efd96ed9cace9ce"
+      },
+      {
+        "orig_index": 197,
+        "doc_id": "csv.py#chunk2",
+        "path": "csv.py",
+        "utf8_bytes": 325,
+        "selection_hash": "3499d2f4b2fd5466b67bd16b826944d9d66f374f7202973661df27e0b8efe229"
+      },
+      {
+        "orig_index": 662,
+        "doc_id": "inspect.py#chunk4",
+        "path": "inspect.py",
+        "utf8_bytes": 8006,
+        "selection_hash": "34d566340ed7d649b6e4c0079fe1c5ab3eeb5f8d916cae5adfb42c49f038f17d"
+      },
+      {
+        "orig_index": 910,
+        "doc_id": "py_compile.py",
+        "path": "py_compile.py",
+        "utf8_bytes": 7837,
+        "selection_hash": "34d9af3079b79740b0883a37cffaf146fb8f235435934dc5f38914246344335a"
+      },
+      {
+        "orig_index": 395,
+        "doc_id": "encodings/iso8859_13.py",
+        "path": "encodings/iso8859_13.py",
+        "utf8_bytes": 13271,
+        "selection_hash": "34ee04d14b3de56c839be706f1938c48287f7e1fb6482f2136090ef9fbfe7b5b"
+      },
+      {
+        "orig_index": 1036,
+        "doc_id": "ssl.py#chunk4",
+        "path": "ssl.py",
+        "utf8_bytes": 8003,
+        "selection_hash": "352e82e1e34cf02cbaadd823c94341fca6f9064927f2c6c0352fe364d4a599c1"
+      },
+      {
+        "orig_index": 884,
+        "doc_id": "pickle.py#chunk8",
+        "path": "pickle.py",
+        "utf8_bytes": 2725,
+        "selection_hash": "35350d7b4d8b1b2147b5255604decaf0cca7ec7a6078494af00f4d3176546a70"
+      },
+      {
+        "orig_index": 80,
+        "doc_id": "ast.py#chunk1",
+        "path": "ast.py",
+        "utf8_bytes": 8024,
+        "selection_hash": "356db7f22df36149afcad7de10a6352082ac54f419da4c8f6c3393c93d9d8cd6"
+      },
+      {
+        "orig_index": 731,
+        "doc_id": "lib2to3/pgen2/grammar.py",
+        "path": "lib2to3/pgen2/grammar.py",
+        "utf8_bytes": 5552,
+        "selection_hash": "3582a93cfc42816bcb802f8b1e69565da58e4262a9947df309bfe9202666ad07"
+      },
+      {
+        "orig_index": 841,
+        "doc_id": "nntplib.py#chunk4",
+        "path": "nntplib.py",
+        "utf8_bytes": 8002,
+        "selection_hash": "35c1183efecd781910bcf45900aba80f8306ae07ca503f56e620771d21454af6"
+      },
+      {
+        "orig_index": 485,
+        "doc_id": "heapq.py#chunk2",
+        "path": "heapq.py",
+        "utf8_bytes": 6958,
+        "selection_hash": "35ea25f7a7fa4771c5cd7dfb70c2b7a74f92152d426d8c8033766269d98835e0"
+      },
+      {
+        "orig_index": 455,
+        "doc_id": "enum.py#chunk10",
+        "path": "enum.py",
+        "utf8_bytes": 1143,
+        "selection_hash": "36071b1978b056ba1b741e14c615293e45b8790797637029055eb810b74ed77c"
+      },
+      {
+        "orig_index": 985,
+        "doc_id": "re/__init__.py#chunk1",
+        "path": "re/__init__.py",
+        "utf8_bytes": 8009,
+        "selection_hash": "360806726faa5ff64100f55fc98ea021f8aec7b28f42f2706b4e181335cfec79"
+      },
+      {
+        "orig_index": 586,
+        "doc_id": "idlelib/pyshell.py#chunk6",
+        "path": "idlelib/pyshell.py",
+        "utf8_bytes": 8020,
+        "selection_hash": "362aaf87403ba2ae47556c512e4022fd5b3d7367cc238b775e4f7d9508c1223d"
+      },
+      {
+        "orig_index": 275,
+        "doc_id": "email/headerregistry.py#chunk2",
+        "path": "email/headerregistry.py",
+        "utf8_bytes": 4787,
+        "selection_hash": "3649f09c41616fbae3a4d5c920d7fc669a66c85e4f7f2eeed7c3f9e3fa67a480"
+      },
+      {
+        "orig_index": 737,
+        "doc_id": "lib2to3/pgen2/tokenize.py#chunk1",
+        "path": "lib2to3/pgen2/tokenize.py",
+        "utf8_bytes": 8048,
+        "selection_hash": "366ca18c28c0f5d10ec65fa01939c6df5167f6222382f9a2e5538b5901a65805"
+      },
+      {
+        "orig_index": 704,
+        "doc_id": "lib2to3/fixes/fix_long.py",
+        "path": "lib2to3/fixes/fix_long.py",
+        "utf8_bytes": 476,
+        "selection_hash": "36c14eb63feea8e205a3776fb89b79ba69432048d62bcd0341344faeeacc9db0"
+      },
+      {
+        "orig_index": 79,
+        "doc_id": "ast.py#chunk0",
+        "path": "ast.py",
+        "utf8_bytes": 8065,
+        "selection_hash": "36c2bab431ae49d7938cc52dd1921654a941762902650c1bac1310dc3f5cb158"
+      },
+      {
+        "orig_index": 459,
+        "doc_id": "fractions.py#chunk0",
+        "path": "fractions.py",
+        "utf8_bytes": 8000,
+        "selection_hash": "3735ac901917ae62188e9f6175a47c09997a0d0325c7342bdc47f163ec12af08"
+      },
+      {
+        "orig_index": 824,
+        "doc_id": "multiprocessing/popen_spawn_posix.py",
+        "path": "multiprocessing/popen_spawn_posix.py",
+        "utf8_bytes": 2029,
+        "selection_hash": "3742fe66765050a4c0ddbe0beae57c45153bfa3385793fb108f7b642da555830"
+      },
+      {
+        "orig_index": 1105,
+        "doc_id": "trace.py#chunk3",
+        "path": "trace.py",
+        "utf8_bytes": 5235,
+        "selection_hash": "377fcc39f50992bb88680afa3993cb677b62552692677c33bc74e52096756fff"
+      },
+      {
+        "orig_index": 1139,
+        "doc_id": "unittest/case.py#chunk0",
+        "path": "unittest/case.py",
+        "utf8_bytes": 8006,
+        "selection_hash": "37950530a51c4e8e4cac933c2528a34c807b9ee5b4fac1ef11012312070a7c1f"
+      },
+      {
+        "orig_index": 192,
+        "doc_id": "copy.py",
+        "path": "copy.py",
+        "utf8_bytes": 8412,
+        "selection_hash": "379a251aeba54dfc5ef15d1c7d21ffcd1733f4334b248a58e8557da664602bb0"
+      },
+      {
+        "orig_index": 860,
+        "doc_id": "pathlib.py#chunk0",
+        "path": "pathlib.py",
+        "utf8_bytes": 8011,
+        "selection_hash": "37b7b037a67898c37c10ac36903be845df15cf7d0c9193acbbe998980dd2b34c"
+      }
+    ]
+  }
+}

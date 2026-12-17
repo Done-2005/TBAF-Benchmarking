@@ -1,0 +1,46 @@
+{
+  "campaign_id": "TBAF_PHASE6_SCIENTIFIC_REMEDIATION_001",
+  "generated": "2026-12-17T21:40:00+05:30",
+  "status": "LOCKED_FOR_REMEDIATION_EXECUTION",
+  "governing_constraints": {
+    "preserves_original_phase6_intact": true,
+    "preserves_rtf_0_2_1_identity": true,
+    "nrtf_status": "NON_CANONICAL_INTERNAL_PROTOTYPE_0_1_0",
+    "inferential_policy": "Descriptive + analytical paired comparisons with paired Cohen's dz; no confirmatory population-level superiority claims from n=3 or n=5 seed-only jitter."
+  },
+  "tracks": {
+    "E1_RTF_FACTORED_V2_CHAIN_RULE": {
+      "purpose": "Fix Critical Issue 6 (eliminate <none> cross-entropy sum penalty via exact partition classifier + masked single active-head CE; test measurable benefit over RTF_FLAT and V1).",
+      "arms": ["RTF_FACTORED_V2"],
+      "datasets": [
+        {"id": "gsm8k_main", "max_steps": 600, "batch_size": 8, "grad_accum": 4},
+        {"id": "cpython_stdlib", "max_steps": 600, "batch_size": 2, "grad_accum": 16}
+      ],
+      "seeds": [20261221, 20261222, 20261223]
+    },
+    "E2_MATCHED_CORPUS_EXPOSURE_2EPOCHS": {
+      "purpose": "Fix Critical Issue 3 training-exposure confound on gsm8k_main by matching 2.0 full corpus epochs across arms (32 sequences/step).",
+      "arms": [
+        {"arm_id": "BYTE_260", "train_chunks": 17656, "max_steps": 1104},
+        {"arm_id": "BPE_2K", "train_chunks": 7743, "max_steps": 484},
+        {"arm_id": "RTF_FLAT", "train_chunks": 11212, "max_steps": 701},
+        {"arm_id": "NRTF_CLEANROOM", "train_chunks": 6737, "max_steps": 421}
+      ],
+      "dataset": "gsm8k_main",
+      "batch_size": 8,
+      "grad_accum": 4,
+      "seeds": [20261221, 20261222, 20261223]
+    },
+    "E3_PARAM_MATCHED_SUBWORD_REF": {
+      "purpose": "Fix Critical Issue 3 total-parameter confound on gsm8k_main by scaling BPE_2K transformer to d_model=320, n_layers=5, n_heads=8, ffn=1344 (~7,107,840 total params vs RTF_FLAT 7,092,736) at both 600 steps and 2.0 epochs (484 steps).",
+      "arm_id": "BPE_2K_CAP_7M",
+      "model_cfg": {"d_model": 320, "n_layers": 5, "n_heads": 8, "ffn": 1344, "ctx": 256, "dropout": 0.1},
+      "dataset": "gsm8k_main",
+      "step_budgets": [600, 484],
+      "batch_size": 8,
+      "grad_accum": 4,
+      "seeds": [20261221, 20261222, 20261223]
+    }
+  },
+  "total_new_runs": 24
+}
