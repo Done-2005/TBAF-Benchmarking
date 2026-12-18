@@ -1,0 +1,13 @@
+dataset,arm,label,fallback_pct,fallback_token_count,total_tokens
+gsm8k_main,RTF_0_3_0_exact,RTF 0.3.0 (P7),4.03,28648,711514
+cpython_stdlib,RTF_0_3_0_exact,RTF 0.3.0 (P7),31.54,462327,1466002
+mbpp_sanitized,RTF_0_3_0_exact,RTF 0.3.0 (P7),15.94,24060,150964
+gsm8k_main,RTF_0_4_0_exact,RTF 0.4.0 (P8),3.73,26451,709176
+cpython_stdlib,RTF_0_4_0_exact,RTF 0.4.0 (P8),4.73,42923,907422
+mbpp_sanitized,RTF_0_4_0_exact,RTF 0.4.0 (P8),13.21,19370,146672
+gsm8k_main,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),8.68,32279,371920
+cpython_stdlib,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),29.98,199201,664512
+mbpp_sanitized,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),34.49,29095,84357
+gsm8k_main,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),8.69,32310,371941
+cpython_stdlib,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),17.09,89986,526495
+mbpp_sanitized,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),24.28,18234,75097

@@ -1,0 +1,10 @@
+dataset,arm,version_label,tokens_per_byte,vocab_size,vocab_utilization_pct
+gsm8k_main,RTF_0_2_1_orig,RTF 0.2.1 (orig),0.5672,15107,34.46
+cpython_stdlib,RTF_0_2_1_orig,RTF 0.2.1 (orig),0.2598,62759,12.13
+mbpp_sanitized,RTF_0_2_1_orig,RTF 0.2.1 (orig),0.5887,1303,41.29
+gsm8k_main,RTF_0_3_0_exact,RTF 0.3.0 (P7),0.9753,12002,41.41
+cpython_stdlib,RTF_0_3_0_exact,RTF 0.3.0 (P7),1.1268,21706,30.28
+mbpp_sanitized,RTF_0_3_0_exact,RTF 0.3.0 (P7),1.2585,935,60.96
+gsm8k_main,RTF_0_4_0_exact,RTF 0.4.0 (P8),0.9721,12050,41.18
+cpython_stdlib,RTF_0_4_0_exact,RTF 0.4.0 (P8),0.6975,38496,23.2
+mbpp_sanitized,RTF_0_4_0_exact,RTF 0.4.0 (P8),1.2227,1171,50.81

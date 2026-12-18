@@ -1,0 +1,11 @@
+panel,dataset,phase,arm,epochs_mean,total_params,test_bpb_mean,test_bpb_sd,value_known_acc_pct,value_known_acc_sd
+A. Track A RTF Exact vs. Lossless P6 Baselines,gsm8k_main,P6,BYTE_260,1.083,3291648,2.9213,0.0225,40.16,0.47
+A. Track A RTF Exact vs. Lossless P6 Baselines,gsm8k_main,P6,BPE_2K,2.465,3749376,1.9024,0.0035,28.84,0.11
+A. Track A RTF Exact vs. Lossless P6 Baselines,gsm8k_main,P7,RTF_0_3_0_EXACT,1.153,6296064,2.0914,0.0082,53.01,0.24
+A. Track A RTF Exact vs. Lossless P6 Baselines,cpython_stdlib,P6,BPE_2K,1.619,3749376,1.9255,0.0043,26.11,0.25
+A. Track A RTF Exact vs. Lossless P6 Baselines,cpython_stdlib,P7,RTF_0_3_0_EXACT,0.567,10810112,2.7592,0.0051,32.87,0.14
+A. Track A RTF Exact vs. Lossless P6 Baselines,cpython_stdlib,P8,RTF_0_4_0_EXACT,0.88,13080064,2.0193,0.0108,42.27,0.29
+B. Track B NRTF Exact* (8.2k Cap) vs. P6 BPE Ref,gsm8k_main,P7,NRTF_0_2_0_EXACT,1.931,5322240,1.9679,0.0107,50.25,0.26
+B. Track B NRTF Exact* (8.2k Cap) vs. P6 BPE Ref,cpython_stdlib,P7,NRTF_0_2_0_EXACT,1.142,5322240,1.9898,0.0066,43.12,0.2
+B. Track B NRTF Exact* (8.2k Cap) vs. P6 BPE Ref,cpython_stdlib,P8,NRTF_0_3_0_EXACT,1.381,5322240,1.801,0.0043,41.13,0.14
+B. Track B NRTF Exact* (8.2k Cap) vs. P6 BPE Ref,cpython_stdlib,P6,BPE_2K,1.619,3749376,1.9255,0.0043,26.11,0.25

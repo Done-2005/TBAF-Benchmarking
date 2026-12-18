@@ -1,0 +1,10 @@
+dataset,arm,version_label,exact_byte_pct,exact_str_pct,oov_pct,oov_unk_count,fallback_pct
+gsm8k_main,NRTF_0_1_0_proto,NRTF 0.1.0*,0.0,0.0,5.9509,8009,0.0
+cpython_stdlib,NRTF_0_1_0_proto,NRTF 0.1.0*,0.0,0.0,16.6439,23651,0.0
+mbpp_sanitized,NRTF_0_1_0_proto,NRTF 0.1.0*,0.0,0.0,27.8962,4751,0.0
+gsm8k_main,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),100.0,100.0,0.0,0,8.68
+cpython_stdlib,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),100.0,100.0,0.0,0,29.98
+mbpp_sanitized,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),100.0,100.0,0.0,0,34.49
+gsm8k_main,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),100.0,100.0,0.0,0,8.69
+cpython_stdlib,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),100.0,100.0,0.0,0,17.09
+mbpp_sanitized,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),100.0,100.0,0.0,0,24.28

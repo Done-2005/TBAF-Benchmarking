@@ -1,0 +1,10 @@
+dataset,arm,version_label,enc_mean_mb_s,enc_sd_mb_s,dec_mean_mb_s,dec_sd_mb_s,decode_bench_mode
+gsm8k_main,NRTF_0_1_0_proto,NRTF 0.1.0*,34.5,1.7,26.67,1.6,legacy_string_or_sym_decode
+cpython_stdlib,NRTF_0_1_0_proto,NRTF 0.1.0*,41.48,4.8,41.57,0.73,legacy_string_or_sym_decode
+mbpp_sanitized,NRTF_0_1_0_proto,NRTF 0.1.0*,53.32,4.71,37.07,2.78,legacy_string_or_sym_decode
+gsm8k_main,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),8.17,0.19,6.24,0.1,raw_byte_decode
+cpython_stdlib,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),9.62,0.54,5.61,0.06,raw_byte_decode
+mbpp_sanitized,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),7.37,0.2,4.22,0.06,raw_byte_decode
+gsm8k_main,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),8.67,0.25,16.41,0.45,raw_byte_decode
+cpython_stdlib,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),12.28,0.81,22.28,0.27,raw_byte_decode
+mbpp_sanitized,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),9.22,0.29,14.61,0.22,raw_byte_decode

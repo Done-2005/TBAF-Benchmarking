@@ -1,0 +1,10 @@
+dataset,arm,version_label,exact_byte_pct,exact_str_pct,oov_pct,oov_unk_count,fallback_pct
+gsm8k_main,RTF_0_2_1_orig,RTF 0.2.1 (orig),0.0,0.0,0.8272,3423,0.0
+cpython_stdlib,RTF_0_2_1_orig,RTF 0.2.1 (orig),0.0,0.0,3.688,12466,0.0
+mbpp_sanitized,RTF_0_2_1_orig,RTF 0.2.1 (orig),0.0,0.0,5.2409,3701,0.0
+gsm8k_main,RTF_0_3_0_exact,RTF 0.3.0 (P7),100.0,100.0,0.0,0,4.03
+cpython_stdlib,RTF_0_3_0_exact,RTF 0.3.0 (P7),100.0,100.0,0.0,0,31.54
+mbpp_sanitized,RTF_0_3_0_exact,RTF 0.3.0 (P7),100.0,100.0,0.0,0,15.94
+gsm8k_main,RTF_0_4_0_exact,RTF 0.4.0 (P8),100.0,100.0,0.0,0,3.73
+cpython_stdlib,RTF_0_4_0_exact,RTF 0.4.0 (P8),100.0,100.0,0.0,0,4.73
+mbpp_sanitized,RTF_0_4_0_exact,RTF 0.4.0 (P8),100.0,100.0,0.0,0,13.21

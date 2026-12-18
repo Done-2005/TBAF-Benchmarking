@@ -1,0 +1,18 @@
+# Phase 8 Chart Catalog (Comparative Audit Figures `CompFig01`–`CompFig12`)
+
+Every figure below is generated reproducibly from verified CSV/JSON evidence via `scripts/generate_phase8_comparative_audit.py` with `PNG_300DPI`, `SVG`, and `Source_Data/*.csv` files retained alongside captions, sample sizes, units, and explicit limitations.
+
+| ID | Title | Source CSV | Key Scientific Finding & Condition |
+|---|---|---|---|
+| `CompFig01` | RTF Version Evolution — Tokenization Efficiency | `Source_Data/CompFig01_RTF_Tokenization_Efficiency.csv` | Shows CPython Stdlib `tok/B` falling `-38.1%` (`1.127 -> 0.698`) from `0.3.0` to `0.4.0` while remaining above lossy `0.2.1` (`0.260`). |
+| `CompFig02` | RTF Version Evolution — CPU Encode & Decode | `Source_Data/CompFig02_RTF_CPU_Encode_Decode.csv` | Shows `0.4.0` recovering `+96.6%` encode (`5.23 MB/s`) & `3.05x` raw-byte decode (`12.73 MB/s`) on Stdlib (`repeat=5`, mean ± SD). Explicitly notes `0.2.1` decode is legacy symbol dump (`54.71 MB/s`, lossy). |
+| `CompFig03` | RTF Version Evolution — Storage Footprint | `Source_Data/CompFig03_RTF_Storage_Footprint.csv` | Snapshot JSON drops `-90.9%` vs `0.2.1` (`6.77 MB -> 619 KB`) and `-22%` to `-60%` vs `0.3.0`; binary `uint32` stream drops `-38.1%` on Stdlib (`5.86 -> 3.63 MB`). |
+| `CompFig04` | RTF Version Evolution — Reconstruction & OOV | `Source_Data/CompFig04_RTF_Reconstruction_OOV.csv` | Exact SHA-256 byte round-trip jumps `0% -> 100%` (`1,755/1,755` docs) and OOV drops `0.83%–5.24% -> 0.00%` in `0.3.0` and `0.4.0`. |
+| `CompFig05` | NRTF* Version Evolution — Tokenization Efficiency | `Source_Data/CompFig05_NRTF_Tokenization_Efficiency.csv` | Bounded `V=8,192` boosts Stdlib utilization `8.7% -> 62.8%`; `0.3.0*` cuts Stdlib `tok/B` `-20.8%` (`0.511 -> 0.405`) vs `0.2.0*`. |
+| `CompFig06` | NRTF* Version Evolution — CPU Encode & Decode | `Source_Data/CompFig06_NRTF_CPU_Encode_Decode.csv` | `0.3.0*` boosts raw-byte decode **`3.97x`** (`5.61 -> 22.28 MB/s`) on Stdlib and **`3.46x`** on MBPP (`repeat=5`), while still trailing lossy `0.1.0*` (`41.57 MB/s`). |
+| `CompFig07` | NRTF* Version Evolution — Storage Footprint | `Source_Data/CompFig07_NRTF_Storage_Footprint.csv` | Snapshot JSON shrinks `4,164 KB -> 86 KB` (`-97.9%` vs `0.1.0*`, `-37.3%` vs `0.2.0*`); `uint32` Stdlib stream drops `-20.8%` (`2.66 -> 2.11 MB`). |
+| `CompFig08` | NRTF* Version Evolution — Reconstruction & OOV | `Source_Data/CompFig08_NRTF_Reconstruction_OOV.csv` | Raw byte parity improves `0% -> 100%` (`1,755/1,755` docs) and OOV drops `5.95%–27.90% -> 0.00%` in `0.2.0*` and `0.3.0*`. |
+| `CompFig09` | LM Byte-Exact Test BPB Separated by Track | `Source_Data/CompFig09_LM_BPB_By_Architecture.csv` | Tracks `0.3.0 -> 0.4.0` (`2.759 -> 2.019 BPB`) and `0.2.0* -> 0.3.0*` (`1.990 -> 1.801 BPB`) alongside `P6` `BYTE_260`/`BPE_2K` with explicit `[params, epochs]` labels. GSM8K & MBPP `0.4.0`/`0.3.0*` LM are NOT MEASURED. |
+| `CompFig10` | Value-Known Content Accuracy Comparison | `Source_Data/CompFig10_Value_Known_Accuracy.csv` | Excludes `T:/R:` structural inflation and `<unk>`; notes cross-vocabulary top-1 accuracy is stream-dependent rather than quality-equivalent. |
+| `CompFig11` | UTF-8 Byte-Fallback Overhead Evolution | `Source_Data/CompFig11_Byte_Fallback_Evolution.csv` | Quantifies Phase 8 fallback cuts on Stdlib (`RTF 31.5% -> 4.7%`; `NRTF* 30.0% -> 17.1%`) & MBPP (`15.9% -> 13.2%`; `34.5% -> 24.3%`). |
+| `CompFig12` | Overall Engineering Improvement & Regression Balance | `Source_Data/CompFig12_Improvement_and_Regression_Summary.csv` | Shows both positive Phase 8 gains (`+204.5%`, `+297.1%`, `-38.1%`) AND negative lossless trade-offs vs lossy baselines (`-76.7%`, `-168.5%`, `-46.4%`). |

@@ -1,0 +1,13 @@
+comparison_item,pct_delta_signed_favorable,category
+RTF Stdlib Exact Decode (0.4 vs 0.3),204.55,Improvement
+RTF Stdlib Encode (0.4 vs 0.3),96.62,Improvement
+RTF Stdlib tok/B Reduction (0.4 vs 0.3),38.1,Improvement
+RTF Stdlib Snapshot Shrinking (0.4 vs 0.3),22.34,Improvement
+"RTF Stdlib BPB Gain (0.4 vs 0.3, 600st)",26.82,Improvement
+RTF 0.4 Exact Decode vs 0.2.1 Lossy Sym*,-76.73,Trade-off/Regress vs Lossy
+RTF 0.4 Stdlib tok/B vs 0.2.1 Lossy*,-168.48,Expansion vs Lossy
+NRTF* Stdlib Exact Decode (0.3 vs 0.2),297.15,Improvement
+NRTF* Stdlib Encode (0.3 vs 0.2),27.65,Improvement
+NRTF* Stdlib tok/B Reduction (0.3 vs 0.2),20.77,Improvement
+NRTF* Stdlib Snapshot Shrinking (0.3 vs 0.2),37.34,Improvement
+NRTF* 0.3 Decode vs 0.1.0 Lossy*,-46.4,Trade-off/Regress vs Lossy

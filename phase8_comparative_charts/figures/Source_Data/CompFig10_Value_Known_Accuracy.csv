@@ -1,0 +1,15 @@
+dataset,phase,arm,value_known_acc_pct,sd_pct,epochs_mean,total_params
+gsm8k_main,P6,BYTE_260,40.16,0.47,1.083,3291648
+gsm8k_main,P6,BPE_2K,28.84,0.11,2.465,3749376
+gsm8k_main,P6,RTF_FLAT,31.91,0.3,1.702,7092736
+gsm8k_main,P7,RTF_0_3_0_EXACT,53.01,0.24,1.153,6296064
+gsm8k_main,P6,NRTF_CLEANROOM,22.16,0.17,2.82,15285760
+gsm8k_main,P7,NRTF_0_2_0_EXACT,50.25,0.26,1.931,5322240
+cpython_stdlib,P6,BYTE_260,45.91,0.1,0.552,3291648
+cpython_stdlib,P6,BPE_2K,26.11,0.25,1.619,3749376
+cpython_stdlib,P6,RTF_FLAT,40.1,0.61,1.856,19291648
+cpython_stdlib,P7,RTF_0_3_0_EXACT,32.87,0.14,0.567,10810112
+cpython_stdlib,P8,RTF_0_4_0_EXACT,42.27,0.29,0.88,13080064
+cpython_stdlib,P6,NRTF_CLEANROOM,21.69,0.29,4.414,39587840
+cpython_stdlib,P7,NRTF_0_2_0_EXACT,43.12,0.2,1.142,5322240
+cpython_stdlib,P8,NRTF_0_3_0_EXACT,41.13,0.14,1.381,5322240

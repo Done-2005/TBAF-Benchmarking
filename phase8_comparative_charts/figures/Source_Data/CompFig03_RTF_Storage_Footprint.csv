@@ -1,0 +1,10 @@
+dataset,arm,version_label,snapshot_json_bytes,encoded_stream_u32_bytes,encoded_stream_u16_bytes,fit_peak_mb,encode_peak_mb
+gsm8k_main,RTF_0_2_1_orig,RTF 0.2.1 (orig),479926,1655144,827572,2.268,3.46
+cpython_stdlib,RTF_0_2_1_orig,RTF 0.2.1 (orig),6766786,1352056,676028,11.748,2.982
+mbpp_sanitized,RTF_0_2_1_orig,RTF 0.2.1 (orig),41465,282472,141236,0.259,0.596
+gsm8k_main,RTF_0_3_0_exact,RTF 0.3.0 (P7),360641,2846056,1423028,3.229,5.907
+cpython_stdlib,RTF_0_3_0_exact,RTF 0.3.0 (P7),796785,5864008,2932004,9.603,12.091
+mbpp_sanitized,RTF_0_3_0_exact,RTF 0.3.0 (P7),25604,603856,301928,0.196,1.288
+gsm8k_main,RTF_0_4_0_exact,RTF 0.4.0 (P8),144766,2836704,1418352,5.221,7.028
+cpython_stdlib,RTF_0_4_0_exact,RTF 0.4.0 (P8),618806,3629688,1814844,20.187,13.782
+mbpp_sanitized,RTF_0_4_0_exact,RTF 0.4.0 (P8),14525,586688,293344,0.466,1.754

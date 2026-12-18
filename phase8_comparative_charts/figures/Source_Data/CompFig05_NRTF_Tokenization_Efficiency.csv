@@ -1,0 +1,10 @@
+dataset,arm,version_label,tokens_per_byte,vocab_size,vocab_utilization_pct
+gsm8k_main,NRTF_0_1_0_proto,NRTF 0.1.0*,0.1845,47112,20.26
+cpython_stdlib,NRTF_0_1_0_proto,NRTF 0.1.0*,0.1092,142042,8.67
+mbpp_sanitized,NRTF_0_1_0_proto,NRTF 0.1.0*,0.142,2433,27.87
+gsm8k_main,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),0.5098,8192,51.5
+cpython_stdlib,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),0.5108,8192,60.52
+mbpp_sanitized,NRTF_0_2_0_proto,NRTF 0.2.0* (P7),0.7032,953,48.48
+gsm8k_main,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),0.5098,8192,51.49
+cpython_stdlib,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),0.4047,8192,62.82
+mbpp_sanitized,NRTF_0_3_0_proto,NRTF 0.3.0* (P8),0.626,1063,48.45
