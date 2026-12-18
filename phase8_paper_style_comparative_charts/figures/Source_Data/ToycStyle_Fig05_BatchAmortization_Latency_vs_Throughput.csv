@@ -1,0 +1,9 @@
+dataset,arm,batch_size_docs,batch_utf8_bytes,mean_s_per_kib,encode_mb_s
+cpython_stdlib,BPE_2K_BATCH,1,4021,0.000345453,2.964
+cpython_stdlib,BPE_2K_BATCH,5,36106,0.000130959,7.819
+cpython_stdlib,BPE_2K_BATCH,10,82550,0.000120057,8.529
+cpython_stdlib,BPE_2K_BATCH,25,189722,8.8342e-05,11.591
+cpython_stdlib,BPE_2K_BATCH,50,388866,9.7878e-05,10.462
+cpython_stdlib,BPE_2K_BATCH,100,729587,8.7099e-05,11.757
+cpython_stdlib,BPE_2K_BATCH,250,1836049,9.0762e-05,11.282
+cpython_stdlib,BPE_2K_BATCH,500,3637924,0.000102346,10.005

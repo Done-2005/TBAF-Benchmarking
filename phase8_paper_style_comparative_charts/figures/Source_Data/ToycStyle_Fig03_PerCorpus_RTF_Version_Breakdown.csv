@@ -1,0 +1,10 @@
+track,dataset,arm,decode_mode,enc_mean_mb_s,enc_sd_mb_s,dec_mean_mb_s,dec_sd_mb_s
+TrackA_RTF,gsm8k_main,RTF_0_2_1_orig,legacy_string_or_sym_decode,2.53,0.02,22.32,0.88
+TrackA_RTF,gsm8k_main,RTF_0_3_0_exact,raw_byte_decode,1.73,0.14,4.26,0.29
+TrackA_RTF,gsm8k_main,RTF_0_4_0_exact,raw_byte_decode,2.6,0.13,8.87,0.45
+TrackA_RTF,cpython_stdlib,RTF_0_2_1_orig,legacy_string_or_sym_decode,5.94,0.11,54.71,1.02
+TrackA_RTF,cpython_stdlib,RTF_0_3_0_exact,raw_byte_decode,2.66,0.18,4.18,0.37
+TrackA_RTF,cpython_stdlib,RTF_0_4_0_exact,raw_byte_decode,5.23,0.42,12.73,0.13
+TrackA_RTF,mbpp_sanitized,RTF_0_2_1_orig,legacy_string_or_sym_decode,2.68,0.04,25.66,1.12
+TrackA_RTF,mbpp_sanitized,RTF_0_3_0_exact,raw_byte_decode,1.76,0.01,3.87,0.07
+TrackA_RTF,mbpp_sanitized,RTF_0_4_0_exact,raw_byte_decode,2.84,0.1,7.54,0.53

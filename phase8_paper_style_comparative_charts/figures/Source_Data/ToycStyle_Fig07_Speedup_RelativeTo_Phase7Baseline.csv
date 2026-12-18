@@ -1,0 +1,7 @@
+comparison,dataset,encode_speedup_x,raw_decode_speedup_x
+TrackA_RTF_0.4_vs_0.3,gsm8k_main,1.503,2.082
+TrackB_NRTF_0.3_vs_0.2,gsm8k_main,1.061,2.63
+TrackA_RTF_0.4_vs_0.3,cpython_stdlib,1.966,3.045
+TrackB_NRTF_0.3_vs_0.2,cpython_stdlib,1.277,3.971
+TrackA_RTF_0.4_vs_0.3,mbpp_sanitized,1.614,1.948
+TrackB_NRTF_0.3_vs_0.2,mbpp_sanitized,1.251,3.462

@@ -1,0 +1,5 @@
+track,stage,component,verified_metric
+TrackA_RTF_v0_4_0,Segment,tokenize_atoms_v4 + T/R/V,0.6975 tok/B Stdlib
+TrackA_RTF_v0_4_0,Decode,decode_bytes(strict=True),"12.73 MB/s, 100% SHA-256"
+TrackB_NRTF_v0_3_0*,Segment,_SPAN_RE (max_vocab=8192),0.4047 tok/B Stdlib
+TrackB_NRTF_v0_3_0*,Decode,_id_to_bytes LUT,"22.28 MB/s, 100% SHA-256"

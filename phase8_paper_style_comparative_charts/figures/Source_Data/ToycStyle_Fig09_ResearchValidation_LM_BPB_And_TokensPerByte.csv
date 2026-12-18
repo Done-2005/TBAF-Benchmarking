@@ -1,0 +1,13 @@
+arm_label,metric,mean_value,sd_or_zero
+"BPE_2K (P6, 3.75M)",test_bpb,1.9255,0.0043
+"BYTE_260 (P6, 3.29M)",test_bpb,2.8794,0.0037
+"RTF 0.3.0 (P7, 10.81M)",test_bpb,2.7592,0.0051
+"RTF 0.4.0 (P8, 13.08M)",test_bpb,2.0193,0.0108
+"NRTF 0.2* (P7, 5.32M)",test_bpb,1.9898,0.0066
+"NRTF 0.3* (P8, 5.32M)",test_bpb,1.801,0.0043
+RTF 0.2.1*,cpython_stdlib_tok_per_byte,0.2598,0.0
+RTF 0.3.0,cpython_stdlib_tok_per_byte,1.1268,0.0
+RTF 0.4.0,cpython_stdlib_tok_per_byte,0.6975,0.0
+NRTF 0.1*,cpython_stdlib_tok_per_byte,0.1092,0.0
+NRTF 0.2*,cpython_stdlib_tok_per_byte,0.5108,0.0
+NRTF 0.3*,cpython_stdlib_tok_per_byte,0.4047,0.0

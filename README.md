@@ -20,6 +20,7 @@
 | [`phase7_tokenizer_validation/`](phase7_tokenizer_validation/) | Phase 7 | Before/after CPU benchmarks (`RTF 0.3.0` vs `0.2.1`, `NRTF 0.2.0*` vs `0.1.0*`), scripts & regression tests (`phase7_lm_runs.json` excluded publicly per `DEF-P7-01`) |
 | [`phase8_final_benchmark/`](phase8_final_benchmark/) | Phase 8 | Idle multi-repeat (`repeat=5, warmup=1`) CPU/reconstruction/OOV benchmarks, `phase8_lm_bounded_runs.json`, `P8Fig1`–`P8Fig3`, scripts & 9-test shared suite |
 | [`phase8_comparative_charts/`](phase8_comparative_charts/) | Phase 8 Supplementary Audit | Complete 12-chart version-evolution suite (`CompFig01`–`CompFig12` in `PNG_300DPI`, `SVG`, `Source_Data`), `scripts/generate_phase8_comparative_audit.py`, `PHASE8_CHART_CATALOG.md`, `MANIFEST.sha256` |
+| [`phase8_paper_style_comparative_charts/`](phase8_paper_style_comparative_charts/) | Final Technical Audit | 10 paper-style comparison charts (`ToycStyle_Fig01`–`Fig10` PNG/SVG/CSV), `scripts/generate_toyc_style_charts.py`, `PAPER_STYLE_CHART_CATALOG.md`, `PAPER_STYLE_CHART_VALIDATION_REPORT.md`, `MANIFEST.sha256` |
 
 ---
 
