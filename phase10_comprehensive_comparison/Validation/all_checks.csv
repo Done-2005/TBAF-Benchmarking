@@ -1,0 +1,1098 @@
+chart_id,category,name,passed,detail
+Fig01,source_csv,row_count_18,True,18
+Fig01,source_csv,expected_dataset_arm_keys,True,[]
+Fig01,value_vs_evidence,gsm8k_main|BYTE_260|tokens_per_byte,True,csv=1.0036158780634903 evidence=1.0036158780634903 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|BYTE_260|vocab_size,True,csv=260.0 evidence=260.0 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|BPE_2K|tokens_per_byte,True,csv=0.3463580788420418 evidence=0.3463580788420418 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|BPE_2K|vocab_size,True,csv=2048.0 evidence=2048.0 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|tokens_per_byte,True,csv=0.9752645430122265 evidence=0.9752645430122265 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|vocab_size,True,csv=12002.0 evidence=12002.0 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|tokens_per_byte,True,csv=0.9721 evidence=0.9721 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|vocab_size,True,csv=12050.0 evidence=12050.0 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|tokens_per_byte,True,csv=0.5097867207631998 evidence=0.5097867207631998 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|vocab_size,True,csv=8192.0 evidence=8192.0 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|tokens_per_byte,True,csv=0.5098 evidence=0.5098 diff=0.0
+Fig01,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|vocab_size,True,csv=8192.0 evidence=8192.0 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|BYTE_260|tokens_per_byte,True,csv=1.0002751649067898 evidence=1.0002751649067898 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|BYTE_260|vocab_size,True,csv=260.0 evidence=260.0 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|BPE_2K|tokens_per_byte,True,csv=0.33003724718263416 evidence=0.33003724718263416 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|BPE_2K|vocab_size,True,csv=2048.0 evidence=2048.0 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|tokens_per_byte,True,csv=1.1267941443678047 evidence=1.1267941443678047 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|vocab_size,True,csv=21706.0 evidence=21706.0 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|tokens_per_byte,True,csv=0.6975 evidence=0.6975 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|vocab_size,True,csv=38496.0 evidence=38496.0 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|tokens_per_byte,True,csv=0.5107552584936028 evidence=0.5107552584936028 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|vocab_size,True,csv=8192.0 evidence=8192.0 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|tokens_per_byte,True,csv=0.4047 evidence=0.4047 diff=0.0
+Fig01,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|vocab_size,True,csv=8192.0 evidence=8192.0 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|BYTE_260|tokens_per_byte,True,csv=1.0042849044649704 evidence=1.0042849044649704 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|BYTE_260|vocab_size,True,csv=260.0 evidence=260.0 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|BPE_2K|tokens_per_byte,True,csv=0.41183433925772783 evidence=0.41183433925772783 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|BPE_2K|vocab_size,True,csv=1880.0 evidence=1880.0 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|tokens_per_byte,True,csv=1.258494781419854 evidence=1.258494781419854 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|vocab_size,True,csv=935.0 evidence=935.0 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|tokens_per_byte,True,csv=1.2227 evidence=1.2227 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|vocab_size,True,csv=1171.0 evidence=1171.0 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|tokens_per_byte,True,csv=0.7032328520457501 evidence=0.7032328520457501 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|vocab_size,True,csv=953.0 evidence=953.0 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|tokens_per_byte,True,csv=0.626 evidence=0.626 diff=0.0
+Fig01,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|vocab_size,True,csv=1063.0 evidence=1063.0 diff=0.0
+Fig02,source_csv,row_count_18,True,18
+Fig02,missing_values,measured_count_10,True,10
+Fig02,missing_values,not_measured_count_8,True,8
+Fig02,missing_values,not_measured_cells_expected,True,"[('gsm8k_main', 'NRTF_0_3_0_EXACT'), ('gsm8k_main', 'RTF_0_4_0_EXACT'), ('mbpp_sanitized', 'BPE_2K'), ('mbpp_sanitized', 'BYTE_260'), ('mbpp_sanitized', 'NRTF_0_2_0_EXACT'), ('mbpp_sanitized', 'NRTF_0_3_0_EXACT'), ('mbpp_sanitized', 'RTF_0_3_0_EXACT'), ('mbpp_sanitized', 'RTF_0_4_0_EXACT')]"
+Fig02,missing_values,no_imputation|gsm8k_main|RTF_0_4_0_EXACT,True,
+Fig02,missing_values,no_imputation|gsm8k_main|NRTF_0_3_0_EXACT,True,
+Fig02,missing_values,no_imputation|mbpp_sanitized|BYTE_260,True,
+Fig02,missing_values,no_imputation|mbpp_sanitized|BPE_2K,True,
+Fig02,missing_values,no_imputation|mbpp_sanitized|RTF_0_3_0_EXACT,True,
+Fig02,missing_values,no_imputation|mbpp_sanitized|RTF_0_4_0_EXACT,True,
+Fig02,missing_values,no_imputation|mbpp_sanitized|NRTF_0_2_0_EXACT,True,
+Fig02,missing_values,no_imputation|mbpp_sanitized|NRTF_0_3_0_EXACT,True,
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|bpb_mean,True,csv=2.9213225631574726 evidence=2.9213225631574726 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|bpb_sd,True,csv=0.022464899197997757 evidence=0.022464899197997757 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|total_params,True,csv=3291648.0 evidence=3291648.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|train_corpus_epochs,True,csv=1.0827945241434747 evidence=1.0827945241434747 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|value_known_acc_test_pct,True,csv=40.15851586258476 evidence=40.15851586258476 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BYTE_260|value_known_acc_sd_pct,True,csv=0.46874819311456234 evidence=0.46874819311456234 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|bpb_mean,True,csv=1.9024004600912847 evidence=1.9024004600912847 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|bpb_sd,True,csv=0.003500948917464614 evidence=0.003500948917464614 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|total_params,True,csv=3749376.0 evidence=3749376.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|train_corpus_epochs,True,csv=2.4652415557438783 evidence=2.4652415557438783 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|value_known_acc_test_pct,True,csv=28.842503832437433 evidence=28.842503832437433 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|BPE_2K|value_known_acc_sd_pct,True,csv=0.10700789056979808 evidence=0.10700789056979808 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|bpb_mean,True,csv=2.091374238207448 evidence=2.091374238207448 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|bpb_sd,True,csv=0.008239180570933887 evidence=0.008239180570933887 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|total_params,True,csv=6296064.0 evidence=6296064.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|train_corpus_epochs,True,csv=1.153130174285776 evidence=1.153130174285776 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|value_known_acc_test_pct,True,csv=53.00930918998694 evidence=53.00930918998694 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.2418123859231324 evidence=0.2418123859231324 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|bpb_mean,True,csv=1.9679313888845371 evidence=1.9679313888845371 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|bpb_sd,True,csv=0.010685014192953986 evidence=0.010685014192953986 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|total_params,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|train_corpus_epochs,True,csv=1.9314251569175769 evidence=1.9314251569175769 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|value_known_acc_test_pct,True,csv=50.24782474991407 evidence=50.24782474991407 diff=0.0
+Fig02,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|value_known_acc_sd_pct,True,csv=0.26442651745905005 evidence=0.26442651745905005 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|bpb_mean,True,csv=2.8793872520759654 evidence=2.8793872520759654 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|bpb_sd,True,csv=0.003668088669534394 evidence=0.003668088669534394 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|total_params,True,csv=3291648.0 evidence=3291648.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|train_corpus_epochs,True,csv=0.5524062055229366 evidence=0.5524062055229366 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|value_known_acc_test_pct,True,csv=45.909881437563755 evidence=45.909881437563755 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BYTE_260|value_known_acc_sd_pct,True,csv=0.09827099780699315 evidence=0.09827099780699315 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|bpb_mean,True,csv=1.9255435879637248 evidence=1.9255435879637248 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|bpb_sd,True,csv=0.0043471280486616784 evidence=0.0043471280486616784 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|total_params,True,csv=3749376.0 evidence=3749376.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|train_corpus_epochs,True,csv=1.6194645006859094 evidence=1.6194645006859094 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|value_known_acc_test_pct,True,csv=26.113726114053637 evidence=26.113726114053637 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|BPE_2K|value_known_acc_sd_pct,True,csv=0.2541029120316252 evidence=0.2541029120316252 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|bpb_mean,True,csv=2.759201680432863 evidence=2.759201680432863 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|bpb_sd,True,csv=0.005075368506713017 evidence=0.005075368506713017 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|total_params,True,csv=10810112.0 evidence=10810112.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|train_corpus_epochs,True,csv=0.5668468332529755 evidence=0.5668468332529755 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|value_known_acc_test_pct,True,csv=32.870651438810974 evidence=32.870651438810974 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.14258658705903418 evidence=0.14258658705903418 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|bpb_mean,True,csv=2.0192585616252337 evidence=2.0192585616252337 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|bpb_sd,True,csv=0.010798671156759478 evidence=0.010798671156759478 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|total_params,True,csv=13080064.0 evidence=13080064.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|train_corpus_epochs,True,csv=0.8804045645638526 evidence=0.8804045645638526 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|value_known_acc_test_pct,True,csv=42.26850545496828 evidence=42.26850545496828 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|value_known_acc_sd_pct,True,csv=0.28508040424941483 evidence=0.28508040424941483 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|bpb_mean,True,csv=1.9898032868275302 evidence=1.9898032868275302 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|bpb_sd,True,csv=0.006562911978604359 evidence=0.006562911978604359 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|total_params,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|train_corpus_epochs,True,csv=1.1415580175438298 evidence=1.1415580175438298 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|value_known_acc_test_pct,True,csv=43.12002821229754 evidence=43.12002821229754 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|value_known_acc_sd_pct,True,csv=0.20040512623064263 evidence=0.20040512623064263 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|bpb_mean,True,csv=1.8010123544278123 evidence=1.8010123544278123 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|bpb_sd,True,csv=0.004314885571036968 evidence=0.004314885571036968 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|total_params,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|train_corpus_epochs,True,csv=1.3807467284438741 evidence=1.3807467284438741 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|value_known_acc_test_pct,True,csv=41.131734466822984 evidence=41.131734466822984 diff=0.0
+Fig02,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.14101872905000765 evidence=0.14101872905000765 diff=0.0
+Fig02,phase_provenance,P6_rows_hatched_reference,True,
+Fig02,phase_provenance,P7_P8_rows_solid_measured,True,
+Fig03,source_csv,row_count_15,True,15
+Fig03,value_vs_evidence,A|gsm8k_main|RTF_0_3_0_EXACT|enc_mean,True,csv=1.73 evidence=1.73 diff=0.0
+Fig03,value_vs_evidence,A|gsm8k_main|RTF_0_3_0_EXACT|enc_sd,True,csv=0.14 evidence=0.14 diff=0.0
+Fig03,phase_provenance,A|gsm8k_main|RTF_0_3_0_EXACT|phase,True,P8 measurement (P7 version) vs P8 measurement (P7 version)
+Fig03,value_vs_evidence,A|gsm8k_main|RTF_0_4_0_EXACT|enc_mean,True,csv=2.6 evidence=2.6 diff=0.0
+Fig03,value_vs_evidence,A|gsm8k_main|RTF_0_4_0_EXACT|enc_sd,True,csv=0.13 evidence=0.13 diff=0.0
+Fig03,phase_provenance,A|gsm8k_main|RTF_0_4_0_EXACT|phase,True,P8 measurement (P8 version) vs P8 measurement (P8 version)
+Fig03,value_vs_evidence,A|gsm8k_main|NRTF_0_2_0_EXACT|enc_mean,True,csv=8.17 evidence=8.17 diff=0.0
+Fig03,value_vs_evidence,A|gsm8k_main|NRTF_0_2_0_EXACT|enc_sd,True,csv=0.19 evidence=0.19 diff=0.0
+Fig03,phase_provenance,A|gsm8k_main|NRTF_0_2_0_EXACT|phase,True,P8 measurement (P7 version) vs P8 measurement (P7 version)
+Fig03,value_vs_evidence,A|gsm8k_main|NRTF_0_3_0_EXACT|enc_mean,True,csv=8.67 evidence=8.67 diff=0.0
+Fig03,value_vs_evidence,A|gsm8k_main|NRTF_0_3_0_EXACT|enc_sd,True,csv=0.25 evidence=0.25 diff=0.0
+Fig03,phase_provenance,A|gsm8k_main|NRTF_0_3_0_EXACT|phase,True,P8 measurement (P8 version) vs P8 measurement (P8 version)
+Fig03,value_vs_evidence,A|cpython_stdlib|RTF_0_3_0_EXACT|enc_mean,True,csv=2.66 evidence=2.66 diff=0.0
+Fig03,value_vs_evidence,A|cpython_stdlib|RTF_0_3_0_EXACT|enc_sd,True,csv=0.18 evidence=0.18 diff=0.0
+Fig03,phase_provenance,A|cpython_stdlib|RTF_0_3_0_EXACT|phase,True,P8 measurement (P7 version) vs P8 measurement (P7 version)
+Fig03,value_vs_evidence,A|cpython_stdlib|RTF_0_4_0_EXACT|enc_mean,True,csv=5.23 evidence=5.23 diff=0.0
+Fig03,value_vs_evidence,A|cpython_stdlib|RTF_0_4_0_EXACT|enc_sd,True,csv=0.42 evidence=0.42 diff=0.0
+Fig03,phase_provenance,A|cpython_stdlib|RTF_0_4_0_EXACT|phase,True,P8 measurement (P8 version) vs P8 measurement (P8 version)
+Fig03,value_vs_evidence,A|cpython_stdlib|NRTF_0_2_0_EXACT|enc_mean,True,csv=9.62 evidence=9.62 diff=0.0
+Fig03,value_vs_evidence,A|cpython_stdlib|NRTF_0_2_0_EXACT|enc_sd,True,csv=0.54 evidence=0.54 diff=0.0
+Fig03,phase_provenance,A|cpython_stdlib|NRTF_0_2_0_EXACT|phase,True,P8 measurement (P7 version) vs P8 measurement (P7 version)
+Fig03,value_vs_evidence,A|cpython_stdlib|NRTF_0_3_0_EXACT|enc_mean,True,csv=12.28 evidence=12.28 diff=0.0
+Fig03,value_vs_evidence,A|cpython_stdlib|NRTF_0_3_0_EXACT|enc_sd,True,csv=0.81 evidence=0.81 diff=0.0
+Fig03,phase_provenance,A|cpython_stdlib|NRTF_0_3_0_EXACT|phase,True,P8 measurement (P8 version) vs P8 measurement (P8 version)
+Fig03,value_vs_evidence,A|mbpp_sanitized|RTF_0_3_0_EXACT|enc_mean,True,csv=1.76 evidence=1.76 diff=0.0
+Fig03,value_vs_evidence,A|mbpp_sanitized|RTF_0_3_0_EXACT|enc_sd,True,csv=0.01 evidence=0.01 diff=0.0
+Fig03,phase_provenance,A|mbpp_sanitized|RTF_0_3_0_EXACT|phase,True,P8 measurement (P7 version) vs P8 measurement (P7 version)
+Fig03,value_vs_evidence,A|mbpp_sanitized|RTF_0_4_0_EXACT|enc_mean,True,csv=2.84 evidence=2.84 diff=0.0
+Fig03,value_vs_evidence,A|mbpp_sanitized|RTF_0_4_0_EXACT|enc_sd,True,csv=0.1 evidence=0.1 diff=0.0
+Fig03,phase_provenance,A|mbpp_sanitized|RTF_0_4_0_EXACT|phase,True,P8 measurement (P8 version) vs P8 measurement (P8 version)
+Fig03,value_vs_evidence,A|mbpp_sanitized|NRTF_0_2_0_EXACT|enc_mean,True,csv=7.37 evidence=7.37 diff=0.0
+Fig03,value_vs_evidence,A|mbpp_sanitized|NRTF_0_2_0_EXACT|enc_sd,True,csv=0.2 evidence=0.2 diff=0.0
+Fig03,phase_provenance,A|mbpp_sanitized|NRTF_0_2_0_EXACT|phase,True,P8 measurement (P7 version) vs P8 measurement (P7 version)
+Fig03,value_vs_evidence,A|mbpp_sanitized|NRTF_0_3_0_EXACT|enc_mean,True,csv=9.22 evidence=9.22 diff=0.0
+Fig03,value_vs_evidence,A|mbpp_sanitized|NRTF_0_3_0_EXACT|enc_sd,True,csv=0.29 evidence=0.29 diff=0.0
+Fig03,phase_provenance,A|mbpp_sanitized|NRTF_0_3_0_EXACT|phase,True,P8 measurement (P8 version) vs P8 measurement (P8 version)
+Fig03,value_vs_evidence,B|cpython_stdlib|BYTE_260|enc,True,csv=46.500781437899604 evidence=46.500781437899604 diff=0.0
+Fig03,missing_values,B|BYTE_260|sd_nan,True,nan
+Fig03,value_vs_evidence,B|cpython_stdlib|BPE_2K|enc,True,csv=3.2414933791724705 evidence=3.2414933791724705 diff=0.0
+Fig03,missing_values,B|BPE_2K|sd_nan,True,nan
+Fig03,value_vs_evidence,B|cpython_stdlib|BPE_2K_BATCH|enc,True,csv=10.005276669721827 evidence=10.005276669721827 diff=0.0
+Fig03,missing_values,B|BPE_2K_BATCH|sd_nan,True,nan
+Fig04,source_csv,row_count_21,True,21
+Fig04,value_vs_evidence,A|gsm8k_main|RTF_0_3_0_EXACT|dec_mean,True,csv=4.26 evidence=4.26 diff=0.0
+Fig04,value_vs_evidence,A|gsm8k_main|RTF_0_3_0_EXACT|dec_sd,True,csv=0.29 evidence=0.29 diff=0.0
+Fig04,version_labels,A|RTF_0_3_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|gsm8k_main|RTF_0_4_0_EXACT|dec_mean,True,csv=8.87 evidence=8.87 diff=0.0
+Fig04,value_vs_evidence,A|gsm8k_main|RTF_0_4_0_EXACT|dec_sd,True,csv=0.45 evidence=0.45 diff=0.0
+Fig04,version_labels,A|RTF_0_4_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|gsm8k_main|NRTF_0_2_0_EXACT|dec_mean,True,csv=6.24 evidence=6.24 diff=0.0
+Fig04,value_vs_evidence,A|gsm8k_main|NRTF_0_2_0_EXACT|dec_sd,True,csv=0.1 evidence=0.1 diff=0.0
+Fig04,version_labels,A|NRTF_0_2_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|gsm8k_main|NRTF_0_3_0_EXACT|dec_mean,True,csv=16.41 evidence=16.41 diff=0.0
+Fig04,value_vs_evidence,A|gsm8k_main|NRTF_0_3_0_EXACT|dec_sd,True,csv=0.45 evidence=0.45 diff=0.0
+Fig04,version_labels,A|NRTF_0_3_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|cpython_stdlib|RTF_0_3_0_EXACT|dec_mean,True,csv=4.18 evidence=4.18 diff=0.0
+Fig04,value_vs_evidence,A|cpython_stdlib|RTF_0_3_0_EXACT|dec_sd,True,csv=0.37 evidence=0.37 diff=0.0
+Fig04,version_labels,A|RTF_0_3_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|cpython_stdlib|RTF_0_4_0_EXACT|dec_mean,True,csv=12.73 evidence=12.73 diff=0.0
+Fig04,value_vs_evidence,A|cpython_stdlib|RTF_0_4_0_EXACT|dec_sd,True,csv=0.13 evidence=0.13 diff=0.0
+Fig04,version_labels,A|RTF_0_4_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|cpython_stdlib|NRTF_0_2_0_EXACT|dec_mean,True,csv=5.61 evidence=5.61 diff=0.0
+Fig04,value_vs_evidence,A|cpython_stdlib|NRTF_0_2_0_EXACT|dec_sd,True,csv=0.06 evidence=0.06 diff=0.0
+Fig04,version_labels,A|NRTF_0_2_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|cpython_stdlib|NRTF_0_3_0_EXACT|dec_mean,True,csv=22.28 evidence=22.28 diff=0.0
+Fig04,value_vs_evidence,A|cpython_stdlib|NRTF_0_3_0_EXACT|dec_sd,True,csv=0.27 evidence=0.27 diff=0.0
+Fig04,version_labels,A|NRTF_0_3_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|mbpp_sanitized|RTF_0_3_0_EXACT|dec_mean,True,csv=3.87 evidence=3.87 diff=0.0
+Fig04,value_vs_evidence,A|mbpp_sanitized|RTF_0_3_0_EXACT|dec_sd,True,csv=0.07 evidence=0.07 diff=0.0
+Fig04,version_labels,A|RTF_0_3_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|mbpp_sanitized|RTF_0_4_0_EXACT|dec_mean,True,csv=7.54 evidence=7.54 diff=0.0
+Fig04,value_vs_evidence,A|mbpp_sanitized|RTF_0_4_0_EXACT|dec_sd,True,csv=0.53 evidence=0.53 diff=0.0
+Fig04,version_labels,A|RTF_0_4_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|mbpp_sanitized|NRTF_0_2_0_EXACT|dec_mean,True,csv=4.22 evidence=4.22 diff=0.0
+Fig04,value_vs_evidence,A|mbpp_sanitized|NRTF_0_2_0_EXACT|dec_sd,True,csv=0.06 evidence=0.06 diff=0.0
+Fig04,version_labels,A|NRTF_0_2_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,A|mbpp_sanitized|NRTF_0_3_0_EXACT|dec_mean,True,csv=14.61 evidence=14.61 diff=0.0
+Fig04,value_vs_evidence,A|mbpp_sanitized|NRTF_0_3_0_EXACT|dec_sd,True,csv=0.22 evidence=0.22 diff=0.0
+Fig04,version_labels,A|NRTF_0_3_0_EXACT|raw_byte_decode,True,
+Fig04,value_vs_evidence,B|cpython_stdlib|BYTE_260|dec,True,csv=21.676877992761924 evidence=21.676877992761924 diff=0.0
+Fig04,missing_values,B|BYTE_260|sd_nan,True,nan
+Fig04,value_vs_evidence,B|cpython_stdlib|BPE_2K|dec,True,csv=15.543638137601311 evidence=15.543638137601311 diff=0.0
+Fig04,missing_values,B|BPE_2K|sd_nan,True,nan
+Fig04,value_vs_evidence,B|cpython_stdlib|BPE_2K_BATCH|dec,True,csv=18.06949669649648 evidence=18.06949669649648 diff=0.0
+Fig04,missing_values,B|BPE_2K_BATCH|sd_nan,True,nan
+Fig04,value_vs_evidence,C|gsm8k_main|RTF_0_2_1_ORIG|dec_mean,True,csv=22.32 evidence=22.32 diff=0.0
+Fig04,value_vs_evidence,C|gsm8k_main|RTF_0_2_1_ORIG|dec_sd,True,csv=0.88 evidence=0.88 diff=0.0
+Fig04,version_labels,C|RTF_0_2_1_ORIG|lossy_label,True,legacy_string_or_sym_decode
+Fig04,value_vs_evidence,C|gsm8k_main|NRTF_0_1_0_PROTO|dec_mean,True,csv=26.67 evidence=26.67 diff=0.0
+Fig04,value_vs_evidence,C|gsm8k_main|NRTF_0_1_0_PROTO|dec_sd,True,csv=1.6 evidence=1.6 diff=0.0
+Fig04,version_labels,C|NRTF_0_1_0_PROTO|lossy_label,True,legacy_string_or_sym_decode
+Fig04,value_vs_evidence,C|cpython_stdlib|RTF_0_2_1_ORIG|dec_mean,True,csv=54.71 evidence=54.71 diff=0.0
+Fig04,value_vs_evidence,C|cpython_stdlib|RTF_0_2_1_ORIG|dec_sd,True,csv=1.02 evidence=1.02 diff=0.0
+Fig04,version_labels,C|RTF_0_2_1_ORIG|lossy_label,True,legacy_string_or_sym_decode
+Fig04,value_vs_evidence,C|cpython_stdlib|NRTF_0_1_0_PROTO|dec_mean,True,csv=41.57 evidence=41.57 diff=0.0
+Fig04,value_vs_evidence,C|cpython_stdlib|NRTF_0_1_0_PROTO|dec_sd,True,csv=0.73 evidence=0.73 diff=0.0
+Fig04,version_labels,C|NRTF_0_1_0_PROTO|lossy_label,True,legacy_string_or_sym_decode
+Fig04,value_vs_evidence,C|mbpp_sanitized|RTF_0_2_1_ORIG|dec_mean,True,csv=25.66 evidence=25.66 diff=0.0
+Fig04,value_vs_evidence,C|mbpp_sanitized|RTF_0_2_1_ORIG|dec_sd,True,csv=1.12 evidence=1.12 diff=0.0
+Fig04,version_labels,C|RTF_0_2_1_ORIG|lossy_label,True,legacy_string_or_sym_decode
+Fig04,value_vs_evidence,C|mbpp_sanitized|NRTF_0_1_0_PROTO|dec_mean,True,csv=37.07 evidence=37.07 diff=0.0
+Fig04,value_vs_evidence,C|mbpp_sanitized|NRTF_0_1_0_PROTO|dec_sd,True,csv=2.78 evidence=2.78 diff=0.0
+Fig04,version_labels,C|NRTF_0_1_0_PROTO|lossy_label,True,legacy_string_or_sym_decode
+Fig05,source_csv,row_count_21,True,21
+Fig05,source_csv,arms_expected,True,"['NRTF_0_1_0_PROTO', 'NRTF_0_2_0_EXACT', 'NRTF_0_3_0_EXACT', 'RTF_0_2_1_ORIG', 'RTF_0_3_0_EXACT', 'RTF_0_4_0_EXACT', 'RTF_0_4_0_STRUCT_BF']"
+Fig05,version_labels,gsm8k_main|RTF_0_2_1_ORIG|arm_mapping,True,RTF_0_2_1_orig vs RTF_0_2_1_orig
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|oov_unk_count,True,csv=3423.0 evidence=3423.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|oov_pct,True,csv=0.8272 evidence=0.8272 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|fallback_token_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_2_1_ORIG|fallback_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,version_labels,gsm8k_main|RTF_0_3_0_EXACT|arm_mapping,True,RTF_0_3_0_exact vs RTF_0_3_0_exact
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|exact_byte_sha256_hits,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|fallback_token_count,True,csv=28648.0 evidence=28648.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|fallback_pct,True,csv=4.03 evidence=4.03 diff=0.0
+Fig05,version_labels,gsm8k_main|RTF_0_4_0_STRUCT_BF|arm_mapping,True,RTF_0_4_0_struct_bf vs RTF_0_4_0_struct_bf
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|fallback_token_count,True,csv=26451.0 evidence=26451.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_STRUCT_BF|fallback_pct,True,csv=5.97 evidence=5.97 diff=0.0
+Fig05,version_labels,gsm8k_main|RTF_0_4_0_EXACT|arm_mapping,True,RTF_0_4_0_exact vs RTF_0_4_0_exact
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|exact_byte_sha256_hits,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|fallback_token_count,True,csv=26451.0 evidence=26451.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|RTF_0_4_0_EXACT|fallback_pct,True,csv=3.73 evidence=3.73 diff=0.0
+Fig05,version_labels,gsm8k_main|NRTF_0_1_0_PROTO|arm_mapping,True,NRTF_0_1_0_proto vs NRTF_0_1_0_proto
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|oov_unk_count,True,csv=8009.0 evidence=8009.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|oov_pct,True,csv=5.9509 evidence=5.9509 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|fallback_token_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_1_0_PROTO|fallback_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,version_labels,gsm8k_main|NRTF_0_2_0_EXACT|arm_mapping,True,NRTF_0_2_0_proto vs NRTF_0_2_0_proto
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|exact_byte_sha256_hits,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|fallback_token_count,True,csv=32279.0 evidence=32279.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|fallback_pct,True,csv=8.68 evidence=8.68 diff=0.0
+Fig05,version_labels,gsm8k_main|NRTF_0_3_0_EXACT|arm_mapping,True,NRTF_0_3_0_proto vs NRTF_0_3_0_proto
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|docs_tested,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|exact_byte_sha256_hits,True,csv=1319.0 evidence=1319.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|fallback_token_count,True,csv=32310.0 evidence=32310.0 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|NRTF_0_3_0_EXACT|fallback_pct,True,csv=8.69 evidence=8.69 diff=0.0
+Fig05,version_labels,cpython_stdlib|RTF_0_2_1_ORIG|arm_mapping,True,RTF_0_2_1_orig vs RTF_0_2_1_orig
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|oov_unk_count,True,csv=12466.0 evidence=12466.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|oov_pct,True,csv=3.688 evidence=3.688 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|fallback_token_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_2_1_ORIG|fallback_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,version_labels,cpython_stdlib|RTF_0_3_0_EXACT|arm_mapping,True,RTF_0_3_0_exact vs RTF_0_3_0_exact
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|exact_byte_sha256_hits,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|fallback_token_count,True,csv=462327.0 evidence=462327.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|fallback_pct,True,csv=31.54 evidence=31.54 diff=0.0
+Fig05,version_labels,cpython_stdlib|RTF_0_4_0_STRUCT_BF|arm_mapping,True,RTF_0_4_0_struct_bf vs RTF_0_4_0_struct_bf
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|fallback_token_count,True,csv=42923.0 evidence=42923.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_STRUCT_BF|fallback_pct,True,csv=5.92 evidence=5.92 diff=0.0
+Fig05,version_labels,cpython_stdlib|RTF_0_4_0_EXACT|arm_mapping,True,RTF_0_4_0_exact vs RTF_0_4_0_exact
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|exact_byte_sha256_hits,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|fallback_token_count,True,csv=42923.0 evidence=42923.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|fallback_pct,True,csv=4.73 evidence=4.73 diff=0.0
+Fig05,version_labels,cpython_stdlib|NRTF_0_1_0_PROTO|arm_mapping,True,NRTF_0_1_0_proto vs NRTF_0_1_0_proto
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|oov_unk_count,True,csv=23651.0 evidence=23651.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|oov_pct,True,csv=16.6439 evidence=16.6439 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|fallback_token_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_1_0_PROTO|fallback_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,version_labels,cpython_stdlib|NRTF_0_2_0_EXACT|arm_mapping,True,NRTF_0_2_0_proto vs NRTF_0_2_0_proto
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|exact_byte_sha256_hits,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|fallback_token_count,True,csv=199201.0 evidence=199201.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|fallback_pct,True,csv=29.98 evidence=29.98 diff=0.0
+Fig05,version_labels,cpython_stdlib|NRTF_0_3_0_EXACT|arm_mapping,True,NRTF_0_3_0_proto vs NRTF_0_3_0_proto
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|docs_tested,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|exact_byte_sha256_hits,True,csv=179.0 evidence=179.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|fallback_token_count,True,csv=89986.0 evidence=89986.0 diff=0.0
+Fig05,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|fallback_pct,True,csv=17.09 evidence=17.09 diff=0.0
+Fig05,version_labels,mbpp_sanitized|RTF_0_2_1_ORIG|arm_mapping,True,RTF_0_2_1_orig vs RTF_0_2_1_orig
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|oov_unk_count,True,csv=3701.0 evidence=3701.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|oov_pct,True,csv=5.2409 evidence=5.2409 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|fallback_token_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_2_1_ORIG|fallback_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,version_labels,mbpp_sanitized|RTF_0_3_0_EXACT|arm_mapping,True,RTF_0_3_0_exact vs RTF_0_3_0_exact
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|exact_byte_sha256_hits,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|fallback_token_count,True,csv=24060.0 evidence=24060.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_3_0_EXACT|fallback_pct,True,csv=15.94 evidence=15.94 diff=0.0
+Fig05,version_labels,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|arm_mapping,True,RTF_0_4_0_struct_bf vs RTF_0_4_0_struct_bf
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|fallback_token_count,True,csv=19382.0 evidence=19382.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_STRUCT_BF|fallback_pct,True,csv=17.23 evidence=17.23 diff=0.0
+Fig05,version_labels,mbpp_sanitized|RTF_0_4_0_EXACT|arm_mapping,True,RTF_0_4_0_exact vs RTF_0_4_0_exact
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|exact_byte_sha256_hits,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|fallback_token_count,True,csv=19370.0 evidence=19370.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|RTF_0_4_0_EXACT|fallback_pct,True,csv=13.21 evidence=13.21 diff=0.0
+Fig05,version_labels,mbpp_sanitized|NRTF_0_1_0_PROTO|arm_mapping,True,NRTF_0_1_0_proto vs NRTF_0_1_0_proto
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|exact_byte_sha256_hits,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|exact_byte_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|oov_unk_count,True,csv=4751.0 evidence=4751.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|oov_pct,True,csv=27.8962 evidence=27.8962 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|fallback_token_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_1_0_PROTO|fallback_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,version_labels,mbpp_sanitized|NRTF_0_2_0_EXACT|arm_mapping,True,NRTF_0_2_0_proto vs NRTF_0_2_0_proto
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|exact_byte_sha256_hits,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|fallback_token_count,True,csv=29095.0 evidence=29095.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_2_0_EXACT|fallback_pct,True,csv=34.49 evidence=34.49 diff=0.0
+Fig05,version_labels,mbpp_sanitized|NRTF_0_3_0_EXACT|arm_mapping,True,NRTF_0_3_0_proto vs NRTF_0_3_0_proto
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|docs_tested,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|exact_byte_sha256_hits,True,csv=257.0 evidence=257.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|exact_byte_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|oov_unk_count,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|oov_pct,True,csv=0.0 evidence=0.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|fallback_token_count,True,csv=18234.0 evidence=18234.0 diff=0.0
+Fig05,value_vs_evidence,mbpp_sanitized|NRTF_0_3_0_EXACT|fallback_pct,True,csv=24.28 evidence=24.28 diff=0.0
+Fig05,value_vs_evidence,gsm8k_main|docs_tested_constant,True,1319
+Fig05,value_vs_evidence,cpython_stdlib|docs_tested_constant,True,179
+Fig05,value_vs_evidence,mbpp_sanitized|docs_tested_constant,True,257
+Fig05,value_vs_evidence,derived|total_docs_3datasets,True,csv=1755.0 evidence=1755.0 diff=0.0
+Fig05,derived_consistency,exact_arms_100pct_0oov,True,12
+Fig05,missing_values,no_nan_numeric,True,
+Fig06,source_csv,row_count_4,True,4
+Fig06,source_csv,panels_expected,True,"[('equal_epoch_context_annotation', 'BPE_2K_CAP_7M'), ('equal_epoch_context_annotation', 'RTF_FLAT'), ('matched_600_step_primary', 'BPE_2K_CAP_7M'), ('matched_600_step_primary', 'RTF_FLAT')]"
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|vk,True,csv=31.87066974595843 evidence=31.87066974595843 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|vksd,True,csv=0.2559818029392899 evidence=0.2559818029392899 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|params,True,csv=7107840.0 evidence=7107840.0 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|epochs,True,csv=2.4631246774265487 evidence=2.4631246774265487 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|bpb,True,csv=1.7897667526039909 evidence=1.7897667526039909 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|bpbsd,True,csv=0.005968365783741092 evidence=0.005968365783741092 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|BPE_2K_CAP_7M|n,True,csv=3.0 evidence=3.0 diff=0.0
+Fig06,version_labels,matched_600_step_primary|BPE_2K_CAP_7M|steps_600,True,600
+Fig06,value_vs_evidence,matched_600_step_primary|RTF_FLAT|vk,True,csv=31.91416616143043 evidence=31.91416616143043 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|RTF_FLAT|vksd,True,csv=0.29975671376936025 evidence=0.29975671376936025 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|RTF_FLAT|params,True,csv=7092736.0 evidence=7092736.0 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|RTF_FLAT|epochs,True,csv=1.7019948138526206 evidence=1.7019948138526206 diff=0.0
+Fig06,value_vs_evidence,matched_600_step_primary|RTF_FLAT|n,True,csv=5.0 evidence=5.0 diff=0.0
+Fig06,version_labels,matched_600_step_primary|RTF_FLAT|steps_600,True,600
+Fig06,missing_values,matched_600_step_primary|RTF_FLAT|bpb_nan_nc,True,NOT COMPARABLE (lossy RTF 0.2.1; no byte-exact BPB)
+Fig06,value_vs_evidence,equal_epoch_context_annotation|BPE_2K_CAP_7M|vk,True,csv=29.694218856526085 evidence=29.694218856526085 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|BPE_2K_CAP_7M|vksd,True,csv=0.20697315235631916 evidence=0.20697315235631916 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|BPE_2K_CAP_7M|params,True,csv=7107840.0 evidence=7107840.0 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|BPE_2K_CAP_7M|epochs,True,csv=1.987649817447321 evidence=1.987649817447321 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|BPE_2K_CAP_7M|bpb,True,csv=1.8749288045692483 evidence=1.8749288045692483 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|BPE_2K_CAP_7M|n,True,csv=3.0 evidence=3.0 diff=0.0
+Fig06,version_labels,equal_epoch_context_annotation|BPE_2K_CAP_7M|steps_484,True,484
+Fig06,value_vs_evidence,equal_epoch_context_annotation|RTF_FLAT|vk,True,csv=33.67755657817578 evidence=33.67755657817578 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|RTF_FLAT|vksd,True,csv=0.058634215981438004 evidence=0.058634215981438004 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|RTF_FLAT|params,True,csv=7092736.0 evidence=7092736.0 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|RTF_FLAT|epochs,True,csv=1.9891232539436936 evidence=1.9891232539436936 diff=0.0
+Fig06,value_vs_evidence,equal_epoch_context_annotation|RTF_FLAT|n,True,csv=3.0 evidence=3.0 diff=0.0
+Fig06,version_labels,equal_epoch_context_annotation|RTF_FLAT|steps_701,True,701
+Fig06,missing_values,equal_epoch_context_annotation|RTF_FLAT|bpb_nan_nc,True,NOT COMPARABLE (lossy RTF 0.2.1; no byte-exact BPB)
+Fig06,derived_consistency,primary_600step_RTF_not_E2_701step,True,"primary=31.9142 n=5, E2=33.6776 n=3"
+Fig07,source_csv,row_count_30,True,30
+Fig07,version_labels,RTF|gsm8k_main|tokens_per_byte|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|gsm8k_main|tokens_per_byte|phase7_value,True,csv=0.9753 evidence=0.9753 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|tokens_per_byte|phase8_value,True,csv=0.9721 evidence=0.9721 diff=0.0
+Fig07,missing_values,RTF|gsm8k_main|tokens_per_byte|no_sd_expected,True,
+Fig07,derived_consistency,RTF|gsm8k_main|tokens_per_byte|delta_abs,True,csv=-0.0031999999999999806 evidence=-0.0031999999999999806 diff=0.0
+Fig07,derived_consistency,RTF|gsm8k_main|tokens_per_byte|pct_change,True,csv=-0.3281041730749493 evidence=-0.3281041730749493 diff=0.0
+Fig07,version_labels,RTF|gsm8k_main|encode_mb_s|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|gsm8k_main|encode_mb_s|phase7_value,True,csv=1.73 evidence=1.73 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|encode_mb_s|phase8_value,True,csv=2.6 evidence=2.6 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|encode_mb_s|phase7_sd,True,csv=0.14 evidence=0.14 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|encode_mb_s|phase8_sd,True,csv=0.13 evidence=0.13 diff=0.0
+Fig07,derived_consistency,RTF|gsm8k_main|encode_mb_s|delta_abs,True,csv=0.8700000000000001 evidence=0.8700000000000001 diff=0.0
+Fig07,derived_consistency,RTF|gsm8k_main|encode_mb_s|pct_change,True,csv=50.28901734104046 evidence=50.28901734104046 diff=0.0
+Fig07,version_labels,RTF|gsm8k_main|decode_mb_s|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|gsm8k_main|decode_mb_s|phase7_value,True,csv=4.26 evidence=4.26 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|decode_mb_s|phase8_value,True,csv=8.87 evidence=8.87 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|decode_mb_s|phase7_sd,True,csv=0.29 evidence=0.29 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|decode_mb_s|phase8_sd,True,csv=0.45 evidence=0.45 diff=0.0
+Fig07,derived_consistency,RTF|gsm8k_main|decode_mb_s|delta_abs,True,csv=4.609999999999999 evidence=4.609999999999999 diff=0.0
+Fig07,derived_consistency,RTF|gsm8k_main|decode_mb_s|pct_change,True,csv=108.21596244131455 evidence=108.21596244131455 diff=0.0
+Fig07,version_labels,RTF|gsm8k_main|exact_byte_pct|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|gsm8k_main|exact_byte_pct|phase7_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|exact_byte_pct|phase8_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,missing_values,RTF|gsm8k_main|exact_byte_pct|no_sd_expected,True,
+Fig07,derived_consistency,RTF|gsm8k_main|exact_byte_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,RTF|gsm8k_main|exact_byte_pct|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,RTF|gsm8k_main|oov_pct|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|gsm8k_main|oov_pct|phase7_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,value_vs_evidence,RTF|gsm8k_main|oov_pct|phase8_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,RTF|gsm8k_main|oov_pct|no_sd_expected,True,
+Fig07,derived_consistency,RTF|gsm8k_main|oov_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,RTF|gsm8k_main|oov_pct|pct_change_nan_when_old_zero,True,nan
+Fig07,version_labels,RTF|cpython_stdlib|tokens_per_byte|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|cpython_stdlib|tokens_per_byte|phase7_value,True,csv=1.1268 evidence=1.1268 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|tokens_per_byte|phase8_value,True,csv=0.6975 evidence=0.6975 diff=0.0
+Fig07,missing_values,RTF|cpython_stdlib|tokens_per_byte|no_sd_expected,True,
+Fig07,derived_consistency,RTF|cpython_stdlib|tokens_per_byte|delta_abs,True,csv=-0.4293 evidence=-0.4293 diff=0.0
+Fig07,derived_consistency,RTF|cpython_stdlib|tokens_per_byte|pct_change,True,csv=-38.09904153354633 evidence=-38.09904153354633 diff=0.0
+Fig07,version_labels,RTF|cpython_stdlib|encode_mb_s|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|cpython_stdlib|encode_mb_s|phase7_value,True,csv=2.66 evidence=2.66 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|encode_mb_s|phase8_value,True,csv=5.23 evidence=5.23 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|encode_mb_s|phase7_sd,True,csv=0.18 evidence=0.18 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|encode_mb_s|phase8_sd,True,csv=0.42 evidence=0.42 diff=0.0
+Fig07,derived_consistency,RTF|cpython_stdlib|encode_mb_s|delta_abs,True,csv=2.5700000000000003 evidence=2.5700000000000003 diff=0.0
+Fig07,derived_consistency,RTF|cpython_stdlib|encode_mb_s|pct_change,True,csv=96.61654135338347 evidence=96.61654135338347 diff=0.0
+Fig07,version_labels,RTF|cpython_stdlib|decode_mb_s|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|cpython_stdlib|decode_mb_s|phase7_value,True,csv=4.18 evidence=4.18 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|decode_mb_s|phase8_value,True,csv=12.73 evidence=12.73 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|decode_mb_s|phase7_sd,True,csv=0.37 evidence=0.37 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|decode_mb_s|phase8_sd,True,csv=0.13 evidence=0.13 diff=0.0
+Fig07,derived_consistency,RTF|cpython_stdlib|decode_mb_s|delta_abs,True,csv=8.55 evidence=8.55 diff=0.0
+Fig07,derived_consistency,RTF|cpython_stdlib|decode_mb_s|pct_change,True,csv=204.5454545454546 evidence=204.5454545454546 diff=0.0
+Fig07,version_labels,RTF|cpython_stdlib|exact_byte_pct|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|cpython_stdlib|exact_byte_pct|phase7_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|exact_byte_pct|phase8_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,missing_values,RTF|cpython_stdlib|exact_byte_pct|no_sd_expected,True,
+Fig07,derived_consistency,RTF|cpython_stdlib|exact_byte_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,RTF|cpython_stdlib|exact_byte_pct|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,RTF|cpython_stdlib|oov_pct|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|cpython_stdlib|oov_pct|phase7_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,value_vs_evidence,RTF|cpython_stdlib|oov_pct|phase8_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,RTF|cpython_stdlib|oov_pct|no_sd_expected,True,
+Fig07,derived_consistency,RTF|cpython_stdlib|oov_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,RTF|cpython_stdlib|oov_pct|pct_change_nan_when_old_zero,True,nan
+Fig07,version_labels,RTF|mbpp_sanitized|tokens_per_byte|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|tokens_per_byte|phase7_value,True,csv=1.2585 evidence=1.2585 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|tokens_per_byte|phase8_value,True,csv=1.2227 evidence=1.2227 diff=0.0
+Fig07,missing_values,RTF|mbpp_sanitized|tokens_per_byte|no_sd_expected,True,
+Fig07,derived_consistency,RTF|mbpp_sanitized|tokens_per_byte|delta_abs,True,csv=-0.035800000000000054 evidence=-0.035800000000000054 diff=0.0
+Fig07,derived_consistency,RTF|mbpp_sanitized|tokens_per_byte|pct_change,True,csv=-2.844656336909023 evidence=-2.844656336909023 diff=0.0
+Fig07,version_labels,RTF|mbpp_sanitized|encode_mb_s|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|encode_mb_s|phase7_value,True,csv=1.76 evidence=1.76 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|encode_mb_s|phase8_value,True,csv=2.84 evidence=2.84 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|encode_mb_s|phase7_sd,True,csv=0.01 evidence=0.01 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|encode_mb_s|phase8_sd,True,csv=0.1 evidence=0.1 diff=0.0
+Fig07,derived_consistency,RTF|mbpp_sanitized|encode_mb_s|delta_abs,True,csv=1.0799999999999998 evidence=1.0799999999999998 diff=0.0
+Fig07,derived_consistency,RTF|mbpp_sanitized|encode_mb_s|pct_change,True,csv=61.36363636363635 evidence=61.36363636363635 diff=0.0
+Fig07,version_labels,RTF|mbpp_sanitized|decode_mb_s|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|decode_mb_s|phase7_value,True,csv=3.87 evidence=3.87 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|decode_mb_s|phase8_value,True,csv=7.54 evidence=7.54 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|decode_mb_s|phase7_sd,True,csv=0.07 evidence=0.07 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|decode_mb_s|phase8_sd,True,csv=0.53 evidence=0.53 diff=0.0
+Fig07,derived_consistency,RTF|mbpp_sanitized|decode_mb_s|delta_abs,True,csv=3.67 evidence=3.67 diff=0.0
+Fig07,derived_consistency,RTF|mbpp_sanitized|decode_mb_s|pct_change,True,csv=94.83204134366925 evidence=94.83204134366925 diff=0.0
+Fig07,version_labels,RTF|mbpp_sanitized|exact_byte_pct|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|exact_byte_pct|phase7_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|exact_byte_pct|phase8_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,missing_values,RTF|mbpp_sanitized|exact_byte_pct|no_sd_expected,True,
+Fig07,derived_consistency,RTF|mbpp_sanitized|exact_byte_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,RTF|mbpp_sanitized|exact_byte_pct|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,RTF|mbpp_sanitized|oov_pct|arm_ids,True,RTF_0_3_0_EXACT->RTF_0_4_0_EXACT
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|oov_pct|phase7_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,value_vs_evidence,RTF|mbpp_sanitized|oov_pct|phase8_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,RTF|mbpp_sanitized|oov_pct|no_sd_expected,True,
+Fig07,derived_consistency,RTF|mbpp_sanitized|oov_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,RTF|mbpp_sanitized|oov_pct|pct_change_nan_when_old_zero,True,nan
+Fig07,version_labels,NRTF|gsm8k_main|tokens_per_byte|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|gsm8k_main|tokens_per_byte|phase7_value,True,csv=0.5098 evidence=0.5098 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|tokens_per_byte|phase8_value,True,csv=0.5098 evidence=0.5098 diff=0.0
+Fig07,missing_values,NRTF|gsm8k_main|tokens_per_byte|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|gsm8k_main|tokens_per_byte|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,NRTF|gsm8k_main|tokens_per_byte|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,NRTF|gsm8k_main|encode_mb_s|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|gsm8k_main|encode_mb_s|phase7_value,True,csv=8.17 evidence=8.17 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|encode_mb_s|phase8_value,True,csv=8.67 evidence=8.67 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|encode_mb_s|phase7_sd,True,csv=0.19 evidence=0.19 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|encode_mb_s|phase8_sd,True,csv=0.25 evidence=0.25 diff=0.0
+Fig07,derived_consistency,NRTF|gsm8k_main|encode_mb_s|delta_abs,True,csv=0.5 evidence=0.5 diff=0.0
+Fig07,derived_consistency,NRTF|gsm8k_main|encode_mb_s|pct_change,True,csv=6.119951040391677 evidence=6.119951040391677 diff=0.0
+Fig07,version_labels,NRTF|gsm8k_main|decode_mb_s|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|gsm8k_main|decode_mb_s|phase7_value,True,csv=6.24 evidence=6.24 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|decode_mb_s|phase8_value,True,csv=16.41 evidence=16.41 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|decode_mb_s|phase7_sd,True,csv=0.1 evidence=0.1 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|decode_mb_s|phase8_sd,True,csv=0.45 evidence=0.45 diff=0.0
+Fig07,derived_consistency,NRTF|gsm8k_main|decode_mb_s|delta_abs,True,csv=10.17 evidence=10.17 diff=0.0
+Fig07,derived_consistency,NRTF|gsm8k_main|decode_mb_s|pct_change,True,csv=162.98076923076923 evidence=162.98076923076923 diff=0.0
+Fig07,version_labels,NRTF|gsm8k_main|exact_byte_pct|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|gsm8k_main|exact_byte_pct|phase7_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|exact_byte_pct|phase8_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,missing_values,NRTF|gsm8k_main|exact_byte_pct|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|gsm8k_main|exact_byte_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,NRTF|gsm8k_main|exact_byte_pct|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,NRTF|gsm8k_main|oov_pct|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|gsm8k_main|oov_pct|phase7_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,value_vs_evidence,NRTF|gsm8k_main|oov_pct|phase8_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,NRTF|gsm8k_main|oov_pct|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|gsm8k_main|oov_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,NRTF|gsm8k_main|oov_pct|pct_change_nan_when_old_zero,True,nan
+Fig07,version_labels,NRTF|cpython_stdlib|tokens_per_byte|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|tokens_per_byte|phase7_value,True,csv=0.5108 evidence=0.5108 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|tokens_per_byte|phase8_value,True,csv=0.4047 evidence=0.4047 diff=0.0
+Fig07,missing_values,NRTF|cpython_stdlib|tokens_per_byte|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|cpython_stdlib|tokens_per_byte|delta_abs,True,csv=-0.10610000000000003 evidence=-0.10610000000000003 diff=0.0
+Fig07,derived_consistency,NRTF|cpython_stdlib|tokens_per_byte|pct_change,True,csv=-20.771339075959283 evidence=-20.771339075959283 diff=0.0
+Fig07,version_labels,NRTF|cpython_stdlib|encode_mb_s|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|encode_mb_s|phase7_value,True,csv=9.62 evidence=9.62 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|encode_mb_s|phase8_value,True,csv=12.28 evidence=12.28 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|encode_mb_s|phase7_sd,True,csv=0.54 evidence=0.54 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|encode_mb_s|phase8_sd,True,csv=0.81 evidence=0.81 diff=0.0
+Fig07,derived_consistency,NRTF|cpython_stdlib|encode_mb_s|delta_abs,True,csv=2.66 evidence=2.66 diff=0.0
+Fig07,derived_consistency,NRTF|cpython_stdlib|encode_mb_s|pct_change,True,csv=27.650727650727653 evidence=27.650727650727653 diff=0.0
+Fig07,version_labels,NRTF|cpython_stdlib|decode_mb_s|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|decode_mb_s|phase7_value,True,csv=5.61 evidence=5.61 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|decode_mb_s|phase8_value,True,csv=22.28 evidence=22.28 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|decode_mb_s|phase7_sd,True,csv=0.06 evidence=0.06 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|decode_mb_s|phase8_sd,True,csv=0.27 evidence=0.27 diff=0.0
+Fig07,derived_consistency,NRTF|cpython_stdlib|decode_mb_s|delta_abs,True,csv=16.67 evidence=16.67 diff=0.0
+Fig07,derived_consistency,NRTF|cpython_stdlib|decode_mb_s|pct_change,True,csv=297.1479500891266 evidence=297.1479500891266 diff=0.0
+Fig07,version_labels,NRTF|cpython_stdlib|exact_byte_pct|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|exact_byte_pct|phase7_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|exact_byte_pct|phase8_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,missing_values,NRTF|cpython_stdlib|exact_byte_pct|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|cpython_stdlib|exact_byte_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,NRTF|cpython_stdlib|exact_byte_pct|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,NRTF|cpython_stdlib|oov_pct|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|oov_pct|phase7_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,value_vs_evidence,NRTF|cpython_stdlib|oov_pct|phase8_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,NRTF|cpython_stdlib|oov_pct|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|cpython_stdlib|oov_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,NRTF|cpython_stdlib|oov_pct|pct_change_nan_when_old_zero,True,nan
+Fig07,version_labels,NRTF|mbpp_sanitized|tokens_per_byte|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|tokens_per_byte|phase7_value,True,csv=0.7032 evidence=0.7032 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|tokens_per_byte|phase8_value,True,csv=0.626 evidence=0.626 diff=0.0
+Fig07,missing_values,NRTF|mbpp_sanitized|tokens_per_byte|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|mbpp_sanitized|tokens_per_byte|delta_abs,True,csv=-0.07720000000000005 evidence=-0.07720000000000005 diff=0.0
+Fig07,derived_consistency,NRTF|mbpp_sanitized|tokens_per_byte|pct_change,True,csv=-10.978384527872588 evidence=-10.978384527872588 diff=0.0
+Fig07,version_labels,NRTF|mbpp_sanitized|encode_mb_s|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|encode_mb_s|phase7_value,True,csv=7.37 evidence=7.37 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|encode_mb_s|phase8_value,True,csv=9.22 evidence=9.22 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|encode_mb_s|phase7_sd,True,csv=0.2 evidence=0.2 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|encode_mb_s|phase8_sd,True,csv=0.29 evidence=0.29 diff=0.0
+Fig07,derived_consistency,NRTF|mbpp_sanitized|encode_mb_s|delta_abs,True,csv=1.8500000000000005 evidence=1.8500000000000005 diff=0.0
+Fig07,derived_consistency,NRTF|mbpp_sanitized|encode_mb_s|pct_change,True,csv=25.101763907734064 evidence=25.101763907734064 diff=0.0
+Fig07,version_labels,NRTF|mbpp_sanitized|decode_mb_s|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|decode_mb_s|phase7_value,True,csv=4.22 evidence=4.22 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|decode_mb_s|phase8_value,True,csv=14.61 evidence=14.61 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|decode_mb_s|phase7_sd,True,csv=0.06 evidence=0.06 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|decode_mb_s|phase8_sd,True,csv=0.22 evidence=0.22 diff=0.0
+Fig07,derived_consistency,NRTF|mbpp_sanitized|decode_mb_s|delta_abs,True,csv=10.39 evidence=10.39 diff=0.0
+Fig07,derived_consistency,NRTF|mbpp_sanitized|decode_mb_s|pct_change,True,csv=246.20853080568725 evidence=246.20853080568725 diff=0.0
+Fig07,version_labels,NRTF|mbpp_sanitized|exact_byte_pct|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|exact_byte_pct|phase7_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|exact_byte_pct|phase8_value,True,csv=100.0 evidence=100.0 diff=0.0
+Fig07,missing_values,NRTF|mbpp_sanitized|exact_byte_pct|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|mbpp_sanitized|exact_byte_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,derived_consistency,NRTF|mbpp_sanitized|exact_byte_pct|pct_change,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,version_labels,NRTF|mbpp_sanitized|oov_pct|arm_ids,True,NRTF_0_2_0_EXACT->NRTF_0_3_0_EXACT
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|oov_pct|phase7_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,value_vs_evidence,NRTF|mbpp_sanitized|oov_pct|phase8_value,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,NRTF|mbpp_sanitized|oov_pct|no_sd_expected,True,
+Fig07,derived_consistency,NRTF|mbpp_sanitized|oov_pct|delta_abs,True,csv=0.0 evidence=0.0 diff=0.0
+Fig07,missing_values,NRTF|mbpp_sanitized|oov_pct|pct_change_nan_when_old_zero,True,nan
+Fig08,source_csv,row_count_13,True,13
+Fig08,missing_values,measured_11_not_measured_2,True,11/2
+Fig08,missing_values,not_measured_exact_cells,True,"[('gsm8k_main', 'NRTF_0_3_0_EXACT'), ('gsm8k_main', 'RTF_0_4_0_EXACT')]"
+Fig08,missing_values,gsm8k_main|RTF_0_4_0_EXACT|no_imputation,True,
+Fig08,missing_values,gsm8k_main|NRTF_0_3_0_EXACT|no_imputation,True,
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|test_bpb_mean,True,csv=2.9213225631574726 evidence=2.9213225631574726 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|test_bpb_sd,True,csv=0.022464899197997757 evidence=0.022464899197997757 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|total_params,True,csv=3291648.0 evidence=3291648.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|train_corpus_epochs,True,csv=1.0827945241434747 evidence=1.0827945241434747 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|value_known_acc_test_pct,True,csv=40.15851586258476 evidence=40.15851586258476 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|value_known_acc_sd_pct,True,csv=0.46874819311456234 evidence=0.46874819311456234 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BYTE_260|overall_top1_acc_pct,True,csv=40.26406435693838 evidence=40.26406435693838 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|test_bpb_mean,True,csv=1.9024004600912847 evidence=1.9024004600912847 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|test_bpb_sd,True,csv=0.003500948917464614 evidence=0.003500948917464614 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|total_params,True,csv=3749376.0 evidence=3749376.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|train_corpus_epochs,True,csv=2.4652415557438783 evidence=2.4652415557438783 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|value_known_acc_test_pct,True,csv=28.842503832437433 evidence=28.842503832437433 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|value_known_acc_sd_pct,True,csv=0.10700789056979808 evidence=0.10700789056979808 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K|overall_top1_acc_pct,True,csv=29.21371577824141 evidence=29.21371577824141 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|test_bpb_mean,True,csv=2.8793872520759654 evidence=2.8793872520759654 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|test_bpb_sd,True,csv=0.003668088669534394 evidence=0.003668088669534394 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|total_params,True,csv=3291648.0 evidence=3291648.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|train_corpus_epochs,True,csv=0.5524062055229366 evidence=0.5524062055229366 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|value_known_acc_test_pct,True,csv=45.909881437563755 evidence=45.909881437563755 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|value_known_acc_sd_pct,True,csv=0.09827099780699315 evidence=0.09827099780699315 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BYTE_260|overall_top1_acc_pct,True,csv=45.90361231998383 evidence=45.90361231998383 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|n_seeds,True,csv=5.0 evidence=5.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|test_bpb_mean,True,csv=1.9255435879637248 evidence=1.9255435879637248 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|test_bpb_sd,True,csv=0.0043471280486616784 evidence=0.0043471280486616784 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|total_params,True,csv=3749376.0 evidence=3749376.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|train_corpus_epochs,True,csv=1.6194645006859094 evidence=1.6194645006859094 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|value_known_acc_test_pct,True,csv=26.113726114053637 evidence=26.113726114053637 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|value_known_acc_sd_pct,True,csv=0.2541029120316252 evidence=0.2541029120316252 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|BPE_2K|overall_top1_acc_pct,True,csv=26.102856234185946 evidence=26.102856234185946 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|test_bpb_mean,True,csv=1.7897667526039909 evidence=1.7897667526039909 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|test_bpb_sd,True,csv=0.005968365783741092 evidence=0.005968365783741092 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|total_params,True,csv=7107840.0 evidence=7107840.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|train_corpus_epochs,True,csv=2.4631246774265487 evidence=2.4631246774265487 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|value_known_acc_test_pct,True,csv=31.87066974595843 evidence=31.87066974595843 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|value_known_acc_sd_pct,True,csv=0.2559818029392899 evidence=0.2559818029392899 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|BPE_2K_CAP_7M|overall_top1_acc_pct,True,csv=32.22698243322875 evidence=32.22698243322875 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|test_bpb_mean,True,csv=2.091374238207448 evidence=2.091374238207448 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|test_bpb_sd,True,csv=0.008239180570933887 evidence=0.008239180570933887 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|total_params,True,csv=6296064.0 evidence=6296064.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|train_corpus_epochs,True,csv=1.153130174285776 evidence=1.153130174285776 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|value_known_acc_test_pct,True,csv=53.00930918998694 evidence=53.00930918998694 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.2418123859231324 evidence=0.2418123859231324 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|RTF_0_3_0_EXACT|overall_top1_acc_pct,True,csv=70.19459978534712 evidence=70.19459978534712 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|test_bpb_mean,True,csv=1.9679313888845371 evidence=1.9679313888845371 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|test_bpb_sd,True,csv=0.010685014192953986 evidence=0.010685014192953986 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|total_params,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|train_corpus_epochs,True,csv=1.9314251569175769 evidence=1.9314251569175769 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|value_known_acc_test_pct,True,csv=50.24782474991407 evidence=50.24782474991407 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|value_known_acc_sd_pct,True,csv=0.26442651745905005 evidence=0.26442651745905005 diff=0.0
+Fig08,value_vs_evidence,gsm8k_main|NRTF_0_2_0_EXACT|overall_top1_acc_pct,True,csv=50.41917667968089 evidence=50.41917667968089 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|test_bpb_mean,True,csv=2.759201680432863 evidence=2.759201680432863 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|test_bpb_sd,True,csv=0.005075368506713017 evidence=0.005075368506713017 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|total_params,True,csv=10810112.0 evidence=10810112.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|train_corpus_epochs,True,csv=0.5668468332529755 evidence=0.5668468332529755 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|value_known_acc_test_pct,True,csv=32.870651438810974 evidence=32.870651438810974 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.14258658705903418 evidence=0.14258658705903418 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_3_0_EXACT|overall_top1_acc_pct,True,csv=61.83394362569654 evidence=61.83394362569654 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|test_bpb_mean,True,csv=1.9898032868275302 evidence=1.9898032868275302 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|test_bpb_sd,True,csv=0.006562911978604359 evidence=0.006562911978604359 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|total_params,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|train_corpus_epochs,True,csv=1.1415580175438298 evidence=1.1415580175438298 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|value_known_acc_test_pct,True,csv=43.12002821229754 evidence=43.12002821229754 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|value_known_acc_sd_pct,True,csv=0.20040512623064263 evidence=0.20040512623064263 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_2_0_EXACT|overall_top1_acc_pct,True,csv=43.10836585684016 evidence=43.10836585684016 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|test_bpb_mean,True,csv=2.0192585616252337 evidence=2.0192585616252337 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|test_bpb_sd,True,csv=0.010798671156759478 evidence=0.010798671156759478 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|total_params,True,csv=13080064.0 evidence=13080064.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|train_corpus_epochs,True,csv=0.8804045645638526 evidence=0.8804045645638526 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|value_known_acc_test_pct,True,csv=42.26850545496828 evidence=42.26850545496828 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|value_known_acc_sd_pct,True,csv=0.28508040424941483 evidence=0.28508040424941483 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|RTF_0_4_0_EXACT|overall_top1_acc_pct,True,csv=61.08550290074759 evidence=61.08550290074759 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|n_seeds,True,csv=3.0 evidence=3.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|test_bpb_mean,True,csv=1.8010123544278123 evidence=1.8010123544278123 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|test_bpb_sd,True,csv=0.004314885571036968 evidence=0.004314885571036968 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|total_params,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|train_corpus_epochs,True,csv=1.3807467284438741 evidence=1.3807467284438741 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|value_known_acc_test_pct,True,csv=41.131734466822984 evidence=41.131734466822984 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.14101872905000765 evidence=0.14101872905000765 diff=0.0
+Fig08,value_vs_evidence,cpython_stdlib|NRTF_0_3_0_EXACT|overall_top1_acc_pct,True,csv=41.117692905266665 evidence=41.117692905266665 diff=0.0
+Fig09,source_csv,row_count_22,True,22
+Fig09,source_csv,panel_row_counts_6_10_6,True,6/10/6
+Fig09,value_vs_evidence,comp|gsm8k_main|structural_T_R_share_pct,True,csv=49.953830602048946 evidence=49.953830602048946 diff=0.0
+Fig09,value_vs_evidence,comp|gsm8k_main|value_known_share_pct,True,csv=48.89728037946385 evidence=48.89728037946385 diff=0.0
+Fig09,value_vs_evidence,comp|gsm8k_main|other_unk_eos_share_pct,True,csv=1.1488890184872034 evidence=1.1488890184871963 diff=7.105427357601002e-15
+Fig09,derived_consistency,derived|gsm8k_main|composition_sum,True,csv=100.0 evidence=100.0 diff=0.0
+Fig09,value_vs_evidence,acc|gsm8k_main|RTF_FLAT|overall_top1_acc_pct,True,csv=57.38574288991272 evidence=57.38574288991272 diff=0.0
+Fig09,value_vs_evidence,acc|gsm8k_main|RTF_FLAT|structural_top1_acc_pct,True,csv=83.00358994814519 evidence=83.00358994814519 diff=0.0
+Fig09,value_vs_evidence,acc|gsm8k_main|RTF_FLAT|value_known_acc_pct,True,csv=31.91416616143043 evidence=31.91416616143043 diff=0.0
+Fig09,value_vs_evidence,acc|gsm8k_main|BYTE_260|value_known_acc_pct,True,csv=40.15851586258476 evidence=40.15851586258476 diff=0.0
+Fig09,value_vs_evidence,acc|gsm8k_main|BPE_2K|value_known_acc_pct,True,csv=28.842503832437433 evidence=28.842503832437433 diff=0.0
+Fig09,value_vs_evidence,v2|gsm8k_main|overall_top1_acc_pct,True,csv=58.480994407832924 evidence=58.480994407832924 diff=0.0
+Fig09,value_vs_evidence,v2|gsm8k_main|structural_top1_acc_pct,True,csv=83.7437289410788 evidence=83.7437289410788 diff=0.0
+Fig09,value_vs_evidence,v2|gsm8k_main|value_known_acc_pct,True,csv=33.397937310950546 evidence=33.397937310950546 diff=0.0
+Fig09,value_vs_evidence,comp|cpython_stdlib|structural_T_R_share_pct,True,csv=50.15567069113034 evidence=50.15567069113034 diff=0.0
+Fig09,value_vs_evidence,comp|cpython_stdlib|value_known_share_pct,True,csv=46.12011598060653 evidence=46.12011598060653 diff=0.0
+Fig09,value_vs_evidence,comp|cpython_stdlib|other_unk_eos_share_pct,True,csv=3.724213328263133 evidence=3.724213328263133 diff=0.0
+Fig09,derived_consistency,derived|cpython_stdlib|composition_sum,True,csv=100.0 evidence=100.0 diff=0.0
+Fig09,value_vs_evidence,acc|cpython_stdlib|RTF_FLAT|overall_top1_acc_pct,True,csv=55.67378077764046 evidence=55.67378077764046 diff=0.0
+Fig09,value_vs_evidence,acc|cpython_stdlib|RTF_FLAT|structural_top1_acc_pct,True,csv=74.13284526263416 evidence=74.13284526263416 diff=0.0
+Fig09,value_vs_evidence,acc|cpython_stdlib|RTF_FLAT|value_known_acc_pct,True,csv=40.095204967663804 evidence=40.095204967663804 diff=0.0
+Fig09,value_vs_evidence,acc|cpython_stdlib|BYTE_260|value_known_acc_pct,True,csv=45.909881437563755 evidence=45.909881437563755 diff=0.0
+Fig09,value_vs_evidence,acc|cpython_stdlib|BPE_2K|value_known_acc_pct,True,csv=26.113726114053637 evidence=26.113726114053637 diff=0.0
+Fig09,value_vs_evidence,v2|cpython_stdlib|overall_top1_acc_pct,True,csv=57.334347371423135 evidence=57.334347371423135 diff=0.0
+Fig09,value_vs_evidence,v2|cpython_stdlib|structural_top1_acc_pct,True,csv=75.76961957337251 evidence=75.76961957337251 diff=0.0
+Fig09,value_vs_evidence,v2|cpython_stdlib|value_known_acc_pct,True,csv=41.915736947429 evidence=41.915736947429 diff=0.0
+Fig10,source_csv,row_count_6,True,6
+Fig10,source_csv,arms_expected,True,"['BYTE_260', 'BPE_2K', 'RTF_0_3_0_EXACT', 'RTF_0_4_0_EXACT', 'NRTF_0_2_0_EXACT', 'NRTF_0_3_0_EXACT']"
+Fig10,value_vs_evidence,BYTE_260|tokens_per_byte,True,csv=1.0002751649067898 evidence=1.0002751649067898 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|lossless_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|enc_p6,True,csv=46.500781437899604 evidence=46.500781437899604 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|dec_p6,True,csv=21.676877992761924 evidence=21.676877992761924 diff=0.0
+Fig10,missing_values,BYTE_260|p8_enc_dec_nan,True,
+Fig10,value_vs_evidence,BYTE_260|bpb_cpython_mean,True,csv=2.8793872520759654 evidence=2.8793872520759654 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|bpb_cpython_sd,True,csv=0.003668088669534394 evidence=0.003668088669534394 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|value_known_acc_cpython_test_pct,True,csv=45.909881437563755 evidence=45.909881437563755 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|value_known_acc_sd_pct,True,csv=0.09827099780699315 evidence=0.09827099780699315 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|lm_params_total,True,csv=3291648.0 evidence=3291648.0 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|lm_epochs_cpython,True,csv=0.5524062055229366 evidence=0.5524062055229366 diff=0.0
+Fig10,value_vs_evidence,BYTE_260|lm_train_seconds_cpython,True,csv=203.88670788000454 evidence=203.88670788000454 diff=0.0
+Fig10,version_labels,BYTE_260|not_marked_noncanonical,True,P6 lossless reference baseline (not RTF/NRTF)
+Fig10,value_vs_evidence,BPE_2K|tokens_per_byte,True,csv=0.33003724718263416 evidence=0.33003724718263416 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|lossless_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|enc_p6,True,csv=3.2414933791724705 evidence=3.2414933791724705 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|dec_p6,True,csv=15.543638137601311 evidence=15.543638137601311 diff=0.0
+Fig10,missing_values,BPE_2K|p8_enc_dec_nan,True,
+Fig10,value_vs_evidence,BPE_2K|bpb_cpython_mean,True,csv=1.9255435879637248 evidence=1.9255435879637248 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|bpb_cpython_sd,True,csv=0.0043471280486616784 evidence=0.0043471280486616784 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|value_known_acc_cpython_test_pct,True,csv=26.113726114053637 evidence=26.113726114053637 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|value_known_acc_sd_pct,True,csv=0.2541029120316252 evidence=0.2541029120316252 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|lm_params_total,True,csv=3749376.0 evidence=3749376.0 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|lm_epochs_cpython,True,csv=1.6194645006859094 evidence=1.6194645006859094 diff=0.0
+Fig10,value_vs_evidence,BPE_2K|lm_train_seconds_cpython,True,csv=161.86980326000486 evidence=161.86980326000486 diff=0.0
+Fig10,version_labels,BPE_2K|not_marked_noncanonical,True,P6 lossless reference baseline (not RTF/NRTF)
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|tokens_per_byte,True,csv=1.1267941443678047 evidence=1.1267941443678047 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|lossless_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|enc_p8,True,csv=2.66 evidence=2.66 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|dec_p8,True,csv=4.18 evidence=4.18 diff=0.0
+Fig10,missing_values,RTF_0_3_0_EXACT|p6_enc_dec_nan,True,
+Fig10,phase_provenance,RTF_0_3_0_EXACT|peak_vram_not_recorded,True,P7 peak VRAM not recorded in run JSON
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|bpb_cpython_mean,True,csv=2.759201680432863 evidence=2.759201680432863 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|bpb_cpython_sd,True,csv=0.005075368506713017 evidence=0.005075368506713017 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|value_known_acc_cpython_test_pct,True,csv=32.870651438810974 evidence=32.870651438810974 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.14258658705903418 evidence=0.14258658705903418 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|lm_params_total,True,csv=10810112.0 evidence=10810112.0 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|lm_epochs_cpython,True,csv=0.5668468332529755 evidence=0.5668468332529755 diff=0.0
+Fig10,value_vs_evidence,RTF_0_3_0_EXACT|lm_train_seconds_cpython,True,csv=429.83008676667424 evidence=429.83008676667424 diff=0.0
+Fig10,version_labels,RTF_0_3_0_EXACT|not_marked_noncanonical,True,P7 improved candidate (baseline path preserved)
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|tokens_per_byte,True,csv=0.6975 evidence=0.6975 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|lossless_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|enc_p8,True,csv=5.23 evidence=5.23 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|dec_p8,True,csv=12.73 evidence=12.73 diff=0.0
+Fig10,missing_values,RTF_0_4_0_EXACT|p6_enc_dec_nan,True,
+Fig10,phase_provenance,RTF_0_4_0_EXACT|peak_vram_note_matches,True,P8 peak VRAM ~1193.5 MB
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|bpb_cpython_mean,True,csv=2.0192585616252337 evidence=2.0192585616252337 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|bpb_cpython_sd,True,csv=0.010798671156759478 evidence=0.010798671156759478 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|value_known_acc_cpython_test_pct,True,csv=42.26850545496828 evidence=42.26850545496828 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|value_known_acc_sd_pct,True,csv=0.28508040424941483 evidence=0.28508040424941483 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|lm_params_total,True,csv=13080064.0 evidence=13080064.0 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|lm_epochs_cpython,True,csv=0.8804045645638526 evidence=0.8804045645638526 diff=0.0
+Fig10,value_vs_evidence,RTF_0_4_0_EXACT|lm_train_seconds_cpython,True,csv=388.2186552666729 evidence=388.2186552666729 diff=0.0
+Fig10,version_labels,RTF_0_4_0_EXACT|not_marked_noncanonical,True,P8 validated engineering candidate; canonical RTF 0.2.1 preserved untouched
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|tokens_per_byte,True,csv=0.5107552584936028 evidence=0.5107552584936028 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|lossless_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|enc_p8,True,csv=9.62 evidence=9.62 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|dec_p8,True,csv=5.61 evidence=5.61 diff=0.0
+Fig10,missing_values,NRTF_0_2_0_EXACT|p6_enc_dec_nan,True,
+Fig10,phase_provenance,NRTF_0_2_0_EXACT|peak_vram_not_recorded,True,P7 peak VRAM not recorded in run JSON
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|bpb_cpython_mean,True,csv=1.9898032868275302 evidence=1.9898032868275302 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|bpb_cpython_sd,True,csv=0.006562911978604359 evidence=0.006562911978604359 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|value_known_acc_cpython_test_pct,True,csv=43.12002821229754 evidence=43.12002821229754 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|value_known_acc_sd_pct,True,csv=0.20040512623064263 evidence=0.20040512623064263 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|lm_params_total,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|lm_epochs_cpython,True,csv=1.1415580175438298 evidence=1.1415580175438298 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_2_0_EXACT|lm_train_seconds_cpython,True,csv=193.71756239999863 evidence=193.71756239999863 diff=0.0
+Fig10,version_labels,NRTF_0_2_0_EXACT|noncanonical_governance,True,NON_CANONICAL_INTERNAL_PROTOTYPE_0_2_0; canonical rights NOT_VALIDATED (DEF-P7-01 label corrected in Phase 10 presentation)
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|tokens_per_byte,True,csv=0.4047 evidence=0.4047 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|lossless_pct,True,csv=100.0 evidence=100.0 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|enc_p8,True,csv=12.28 evidence=12.28 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|dec_p8,True,csv=22.28 evidence=22.28 diff=0.0
+Fig10,missing_values,NRTF_0_3_0_EXACT|p6_enc_dec_nan,True,
+Fig10,phase_provenance,NRTF_0_3_0_EXACT|peak_vram_note_matches,True,P8 peak VRAM ~336.6 MB
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|bpb_cpython_mean,True,csv=1.8010123544278123 evidence=1.8010123544278123 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|bpb_cpython_sd,True,csv=0.004314885571036968 evidence=0.004314885571036968 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|value_known_acc_cpython_test_pct,True,csv=41.131734466822984 evidence=41.131734466822984 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|value_known_acc_sd_pct,True,csv=0.14101872905000765 evidence=0.14101872905000765 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|lm_params_total,True,csv=5322240.0 evidence=5322240.0 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|lm_epochs_cpython,True,csv=1.3807467284438741 evidence=1.3807467284438741 diff=0.0
+Fig10,value_vs_evidence,NRTF_0_3_0_EXACT|lm_train_seconds_cpython,True,csv=176.32022413332015 evidence=176.32022413332015 diff=0.0
+Fig10,version_labels,NRTF_0_3_0_EXACT|noncanonical_governance,True,NON_CANONICAL_INTERNAL_PROTOTYPE_0_3_0; canonical rights NOT_VALIDATED (G14 PARTIAL)
+Fig10,derived_consistency,all_lossless_100pct,True,"[100.0, 100.0, 100.0, 100.0, 100.0, 100.0]"
+Fig01,plotted_values,plot_log_count,True,18 vs expected 18
+Fig01,plotted_values,all_logged_values_match_csv,True,mismatches=0/18
+Fig02,plotted_values,plot_log_count,True,20 vs expected 20
+Fig02,plotted_values,all_logged_values_match_csv,True,mismatches=0/20
+Fig03,plotted_values,plot_log_count,True,27 vs expected 27
+Fig03,plotted_values,all_logged_values_match_csv,True,mismatches=0/27
+Fig04,plotted_values,plot_log_count,True,33 vs expected 33
+Fig04,plotted_values,all_logged_values_match_csv,True,mismatches=0/33
+Fig05,plotted_values,plot_log_count,True,105 vs expected 105
+Fig05,plotted_values,all_logged_values_match_csv,True,mismatches=0/105
+Fig06,plotted_values,plot_log_count,True,10 vs expected 10
+Fig06,plotted_values,all_logged_values_match_csv,True,mismatches=0/10
+Fig07,plotted_values,plot_log_count,True,60 vs expected 60
+Fig07,plotted_values,all_logged_values_match_csv,True,mismatches=0/60
+Fig08,plotted_values,plot_log_count,True,33 vs expected 33
+Fig08,plotted_values,all_logged_values_match_csv,True,mismatches=0/33
+Fig09,plotted_values,plot_log_count,True,22 vs expected 22
+Fig09,plotted_values,all_logged_values_match_csv,True,mismatches=0/22
+Fig10,plotted_values,plot_log_count,True,48 vs expected 48
+Fig10,plotted_values,all_logged_values_match_csv,True,mismatches=0/48
+Fig01,plotted_values,expected_plot_coverage_matches,True,18 vs 18
+Fig02,plotted_values,expected_plot_coverage_matches,True,20 vs 20
+Fig03,plotted_values,expected_plot_coverage_matches,True,27 vs 27
+Fig04,plotted_values,expected_plot_coverage_matches,True,33 vs 33
+Fig05,plotted_values,expected_plot_coverage_matches,True,105 vs 105
+Fig06,plotted_values,expected_plot_coverage_matches,True,10 vs 10
+Fig07,plotted_values,expected_plot_coverage_matches,True,60 vs 60
+Fig08,plotted_values,expected_plot_coverage_matches,True,33 vs 33
+Fig09,plotted_values,expected_plot_coverage_matches,True,22 vs 22
+Fig10,plotted_values,expected_plot_coverage_matches,True,48 vs 48
+Fig01,source_csv,required_columns_present,True,missing=[]
+Fig01,source_csv,source_ref_nonempty_all_rows,True,
+Fig01,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig01_Master_Tokens_Per_Byte.png
+Fig01,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig01_Master_Tokens_Per_Byte.svg
+Fig01,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=5274x2697"
+Fig01,png_svg,png_nonzero_dimensions,True,5274x2697
+Fig01,required_text,source_csv_filename_referenced_in_chart,True,Fig01_Master_Tokens_Per_Byte.csv
+Fig01,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig02,source_csv,required_columns_present,True,missing=[]
+Fig02,source_csv,source_ref_nonempty_all_rows,True,
+Fig02,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig02_Master_BPB_Comparison.png
+Fig02,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig02_Master_BPB_Comparison.svg
+Fig02,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=6921x3395"
+Fig02,png_svg,png_nonzero_dimensions,True,6921x3395
+Fig02,required_text,source_csv_filename_referenced_in_chart,True,Fig02_Master_BPB_Comparison.csv
+Fig02,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig03,source_csv,required_columns_present,True,missing=[]
+Fig03,source_csv,source_ref_nonempty_all_rows,True,
+Fig03,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig03_Encode_Throughput_Comparison.png
+Fig03,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig03_Encode_Throughput_Comparison.svg
+Fig03,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=5262x3226"
+Fig03,png_svg,png_nonzero_dimensions,True,5262x3226
+Fig03,required_text,source_csv_filename_referenced_in_chart,True,Fig03_Encode_Throughput_Comparison.csv
+Fig03,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig04,source_csv,required_columns_present,True,missing=[]
+Fig04,source_csv,source_ref_nonempty_all_rows,True,
+Fig04,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig04_Decode_Throughput_Comparison.png
+Fig04,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig04_Decode_Throughput_Comparison.svg
+Fig04,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=5321x4342"
+Fig04,png_svg,png_nonzero_dimensions,True,5321x4342
+Fig04,required_text,source_csv_filename_referenced_in_chart,True,Fig04_Decode_Throughput_Comparison.csv
+Fig04,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig05,source_csv,required_columns_present,True,missing=[]
+Fig05,source_csv,source_ref_nonempty_all_rows,True,
+Fig05,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig05_Losslessness_And_OOV_Comparison.png
+Fig05,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig05_Losslessness_And_OOV_Comparison.svg
+Fig05,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=5732x3942"
+Fig05,png_svg,png_nonzero_dimensions,True,5732x3942
+Fig05,required_text,source_csv_filename_referenced_in_chart,True,Fig05_Losslessness_OOV_Comparison.csv
+Fig05,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig06,source_csv,required_columns_present,True,missing=[]
+Fig06,source_csv,source_ref_nonempty_all_rows,True,
+Fig06,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig06_Phase6_Matched_Budget_Comparison.png
+Fig06,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig06_Phase6_Matched_Budget_Comparison.svg
+Fig06,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=8073x2938"
+Fig06,png_svg,png_nonzero_dimensions,True,8073x2938
+Fig06,required_text,source_csv_filename_referenced_in_chart,True,Fig06_Phase6_Matched_Budget_Comparison.csv
+Fig06,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig07,source_csv,required_columns_present,True,missing=[]
+Fig07,source_csv,source_ref_nonempty_all_rows,True,
+Fig07,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig07_Phase7_To_Phase8_Improvements.png
+Fig07,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig07_Phase7_To_Phase8_Improvements.svg
+Fig07,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=5824x4562"
+Fig07,png_svg,png_nonzero_dimensions,True,5824x4562
+Fig07,required_text,source_csv_filename_referenced_in_chart,True,Fig07_Phase7_to_Phase8_Improvements.csv
+Fig07,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig08,source_csv,required_columns_present,True,missing=[]
+Fig08,source_csv,source_ref_nonempty_all_rows,True,
+Fig08,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig08_LM_BPB_And_Parameter_Budget.png
+Fig08,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig08_LM_BPB_And_Parameter_Budget.svg
+Fig08,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=7621x2929"
+Fig08,png_svg,png_nonzero_dimensions,True,7621x2929
+Fig08,required_text,source_csv_filename_referenced_in_chart,True,Fig08_LM_BPB_and_Parameter_Budget.csv
+Fig08,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig09,source_csv,required_columns_present,True,missing=[]
+Fig09,source_csv,source_ref_nonempty_all_rows,True,
+Fig09,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig09_Structural_Tag_Inflation.png
+Fig09,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig09_Structural_Tag_Inflation.svg
+Fig09,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=8008x3638"
+Fig09,png_svg,png_nonzero_dimensions,True,8008x3638
+Fig09,required_text,source_csv_filename_referenced_in_chart,True,Fig09_Structural_Tag_Inflation.csv
+Fig09,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig10,source_csv,required_columns_present,True,missing=[]
+Fig10,source_csv,source_ref_nonempty_all_rows,True,
+Fig10,png_svg,png_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\PNG_300DPI\Fig10_Tokenizer_Tradeoff_Dashboard.png
+Fig10,png_svg,svg_exists,True,<workspace>\RTF_Comparison_Charts_and_Research_Validation\PHASE10_COMPREHENSIVE_COMPARISON\SVG\Fig10_Tokenizer_Tradeoff_Dashboard.svg
+Fig10,png_svg,png_dpi_300,True,"dpi=(299.9994,299.9994) pixels=6090x3645"
+Fig10,png_svg,png_nonzero_dimensions,True,6090x3645
+Fig10,required_text,source_csv_filename_referenced_in_chart,True,Fig10_Tokenizer_Tradeoff_Dashboard.csv
+Fig10,required_text,phase_10_source_and_chart_id_in_chart,True,
+Fig01,units_labels,unit_string_csv,True,{'tokens per UTF-8 byte'}
+Fig01,units_labels,lower_is_better_visible,True,
+Fig02,units_labels,bpb_units_visible,True,
+Fig03,units_labels,mb_s_units_csv,True,{'MB/s (higher is better)'}
+Fig03,units_labels,mb_s_units_visible,True,
+Fig04,units_labels,mb_s_units_csv,True,
+Fig04,units_labels,mb_s_units_visible,True,
+Fig05,units_labels,percent_units_visible,True,
+Fig06,units_labels,units_visible,True,
+Fig07,units_labels,units_csv,True,"{'% test tokens UNK', '% docs SHA-256 parity', 'MB/s', 'tokens/UTF-8 byte'}"
+Fig07,units_labels,units_visible,True,
+Fig08,units_labels,units_visible,True,
+Fig09,units_labels,units_csv,True,"{'% of scored test positions', 'Accuracy (%)'}"
+Fig09,units_labels,units_visible,True,
+Fig10,units_labels,units_visible,True,
+Fig01,version_labels,versions_visible_all,True,
+Fig01,version_labels,nrtf_noncanonical_visible,True,
+Fig01,version_labels,csv_nrtf_noncanonical,True,
+Fig02,version_labels,versions_visible_all,True,
+Fig02,version_labels,nrtf_noncanonical_visible,True,
+Fig02,version_labels,raw_p7_nrtf_mistag_unmodified,True,
+Fig02,version_labels,csv_nrtf_flagged,True,
+Fig03,version_labels,versions_visible_all,True,
+Fig03,version_labels,lossless_only_panel_A,True,
+Fig04,version_labels,versions_visible_all,True,
+Fig04,version_labels,lossy_panel_separately_labelled,True,
+Fig05,version_labels,versions_visible_all,True,
+Fig05,version_labels,nrtf_noncanonical_visible,True,
+Fig05,version_labels,struct_bf_flagged_lossy,True,
+Fig06,version_labels,versions_visible,True,
+Fig07,version_labels,versions_visible,True,
+Fig07,version_labels,nrtf_noncanonical_visible,True,
+Fig08,version_labels,versions_visible_all,True,
+Fig08,version_labels,nrtf_noncanonical_visible,True,
+Fig09,version_labels,versions_visible,True,
+Fig10,version_labels,versions_visible_all,True,
+Fig10,version_labels,nrtf_noncanonical_visible,True,
+Fig01,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig01,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig01,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig01,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig01,dataset_labels,csv_label_present|mbpp_sanitized,True,
+Fig01,dataset_labels,svg_label_visible|mbpp_sanitized,True,MBPP (sanitized)
+Fig02,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig02,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig02,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig02,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig02,dataset_labels,csv_label_present|mbpp_sanitized,True,
+Fig02,dataset_labels,svg_label_visible|mbpp_sanitized,True,MBPP (sanitized)
+Fig03,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig03,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig03,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig03,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig03,dataset_labels,csv_label_present|mbpp_sanitized,True,
+Fig03,dataset_labels,svg_label_visible|mbpp_sanitized,True,MBPP (sanitized)
+Fig04,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig04,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig04,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig04,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig04,dataset_labels,csv_label_present|mbpp_sanitized,True,
+Fig04,dataset_labels,svg_label_visible|mbpp_sanitized,True,MBPP (sanitized)
+Fig05,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig05,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig05,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig05,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig05,dataset_labels,csv_label_present|mbpp_sanitized,True,
+Fig05,dataset_labels,svg_label_visible|mbpp_sanitized,True,MBPP (sanitized)
+Fig06,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig06,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig06,dataset_labels,no_extra_datasets_in_csv,True,{'gsm8k_main'}
+Fig07,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig07,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig07,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig07,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig07,dataset_labels,csv_label_present|mbpp_sanitized,True,
+Fig07,dataset_labels,svg_label_visible|mbpp_sanitized,True,MBPP (sanitized)
+Fig08,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig08,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig08,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig08,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig08,dataset_labels,no_extra_datasets_in_csv,True,"{'gsm8k_main', 'cpython_stdlib'}"
+Fig09,dataset_labels,csv_label_present|gsm8k_main,True,
+Fig09,dataset_labels,svg_label_visible|gsm8k_main,True,GSM8K (main)
+Fig09,dataset_labels,csv_label_present|cpython_stdlib,True,
+Fig09,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython Stdlib
+Fig09,dataset_labels,no_extra_datasets_in_csv,True,"{'gsm8k_main', 'cpython_stdlib'}"
+Fig10,dataset_labels,csv_columns_are_cpython_scoped,True,
+Fig10,dataset_labels,svg_label_visible|cpython_stdlib,True,CPython
+Fig01,phase_provenance,csv_source_refs_phase_coverage,True,"['TBAF_PHASE6', 'TBAF_PHASE7', 'TBAF_PHASE8']"
+Fig02,phase_provenance,csv_source_refs_phase_coverage,True,"['TBAF_PHASE6', 'TBAF_PHASE7', 'TBAF_PHASE8']"
+Fig03,phase_provenance,csv_source_refs_phase_coverage,True,"['TBAF_PHASE6', 'TBAF_PHASE7', 'TBAF_PHASE8']"
+Fig04,phase_provenance,csv_source_refs_phase_coverage,True,"['TBAF_PHASE6', 'TBAF_PHASE7', 'TBAF_PHASE8']"
+Fig05,phase_provenance,csv_source_refs_phase_coverage,True,chart-specific
+Fig06,phase_provenance,csv_source_refs_phase_coverage,True,chart-specific
+Fig07,phase_provenance,csv_source_refs_phase_coverage,True,chart-specific
+Fig08,phase_provenance,csv_source_refs_phase_coverage,True,"['TBAF_PHASE6', 'TBAF_PHASE7', 'TBAF_PHASE8']"
+Fig09,phase_provenance,csv_source_refs_phase_coverage,True,chart-specific
+Fig10,phase_provenance,csv_source_refs_phase_coverage,True,"['P6', 'P7', 'P8']"
+Fig01,phase_provenance,csv_phase_values,True,"{'P6', 'P8', 'P7'}"
+Fig01,phase_provenance,svg_p6_p7_p8_distinguished,True,
+Fig02,phase_provenance,csv_phase_values,True,"{'P6', 'P8', 'P7'}"
+Fig02,phase_provenance,svg_provenance_legend,True,
+Fig02,phase_provenance,no_p6_carried_rows_in_p8_or_p7,True,
+Fig03,phase_provenance,panel_A_is_P8_panel_B_is_P6,True,
+Fig03,phase_provenance,svg_harnesses_not_ranked,True,
+Fig04,phase_provenance,svg_legacy_separated,True,
+Fig05,phase_provenance,csv_phase_P8_benchmark,True,
+Fig05,phase_provenance,svg_adversarial_separate_audit,True,
+Fig06,phase_provenance,panels_phase_labelled,True,"{'P6 Track E2', 'P6 Track E3', 'P6 original checkpoint (re-evaluated)'}"
+Fig07,phase_provenance,csv_condition_shared_p8_harness,True,
+Fig07,phase_provenance,svg_p7_rebench_and_p8_controlled_legend,True,
+Fig08,phase_provenance,csv_phase_values,True,"{'P6', 'P8', 'P7'}"
+Fig08,phase_provenance,svg_p8_coverage_note,True,
+Fig09,phase_provenance,csv_source_evidence,True,
+Fig10,phase_provenance,csv_phase_values,True,"{'P6', 'P8', 'P7'}"
+Fig10,phase_provenance,svg_dashboard_conditions,True,
+Fig10,phase_provenance,csv_p8_gsm_mbpp_not_measured_notes,True,
+Fig01,missing_values,no_nan_in_plotted,True,
+Fig02,missing_values,no_nan_in_measured,True,
+Fig03,missing_values,no_nan_in_values,True,
+Fig04,missing_values,no_nan_in_values,True,
+Fig06,missing_values,only_rtf_bpb_nan,True,
+Fig07,missing_values,only_oov_pct_change_nan,True,{'oov_pct'}
+Fig08,missing_values,no_nan_in_measured,True,
+Fig09,missing_values,no_nan_anywhere,True,
+Fig10,missing_values,approved_nan_pattern,True,
+Fig02,warning_text,exact_required_warning_in_svg,True,
+Fig02,required_text,not_measured_visible,True,10
+Fig02,required_text,nrtf_note_and_defect_note_visible,True,
+Fig01,required_text,lossless_scope_and_p6_ref_note,True,
+Fig01,required_text,p6_excluded_lossy_note,True,
+Fig03,required_text,panelA_B_exclusions_visible,True,
+Fig04,required_text,lossy_exclusion_and_not_comparable_visible,True,
+Fig05,required_text,byte_exact_doc_counts_and_fallback_visible,True,
+Fig06,required_text,near_tie_and_not_comparable_visible,True,
+Fig06,required_text,do_not_substitute_E2_note_visible,True,
+Fig07,required_text,losslessness_and_oov_visible,True,
+Fig07,required_text,zero_oov_note_visible,True,
+Fig10,version_labels,nrtf_not_validated_visible,True,3
+Fig07,required_text,nrtf_separated_from_rtf_visible,True,
+Fig08,required_text,bpb_alongside_params_epochs_and_warning_visible,True,
+Fig08,required_text,p8_gsm8k_mbpp_not_measured_visible,True,
+Fig09,required_text,structural_share_and_gap_visible,True,
+Fig09,required_text,inflation_interpretation_visible,True,
+Fig10,required_text,no_composite_score_visible,True,
+Fig10,required_text,no_lossy_arms_included_in_dashboard,True,
+Fig02,required_text,bpb_chunking_protocol_visible,True,
+Fig06,required_text,total_parameter_matched_architecture_unmatched_visible,True,
+Fig06,required_text,qualifier_present_all_csv_rows,True,
+Fig06,required_text,near_tie_attribution_warning_visible,True,
+Fig08,required_text,e3_architecture_unmatched_footnote_visible,True,
+Fig08,required_text,bpb_chunking_protocol_visible,True,
+Fig09,required_text,value_known_descriptive_not_fair_anchor,True,
+Fig09,required_text,value_known_csv_definition_descriptive,True,
+Fig10,required_text,p7_rtf_fit_mismatch_and_bounded_nrtf_language,True,
+Fig02,required_text,no_capacity_matched_claim_in_csv,True,

@@ -1,0 +1,12 @@
+{
+  "tables_checked": [
+    "PHASE10_MASTER_COMPARISON.csv",
+    "PHASE10_BPB_COMPARISON.csv"
+  ],
+  "master_rows": 28,
+  "bpb_rows": 28,
+  "checks_total": 36,
+  "checks_pass": 36,
+  "checks_fail": 0,
+  "failures": []
+}

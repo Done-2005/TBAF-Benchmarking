@@ -1,0 +1,3878 @@
+[
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BYTE_260"
+    },
+    "value": 1.0036158780634903,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.3463580788420418,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.9752645430122265,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.9721,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.5097867207631998,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.5098,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 1.0002751649067898,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.33003724718263416,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1.1267941443678047,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.6975,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.5107552584936028,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.4047,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "BYTE_260"
+    },
+    "value": 1.0042849044649704,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.41183433925772783,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1.258494781419854,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 1.2227,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.7032328520457501,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig01",
+    "csv_file": "Fig01_Master_Tokens_Per_Byte.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.626,
+    "unit": "tokens_per_byte"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.9213225631574726,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BYTE_260"
+    },
+    "value": 0.022464899197997757,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9024004600912847,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.003500948917464614,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.091374238207448,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.008239180570933887,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9679313888845371,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.010685014192953986,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.8793872520759654,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 0.003668088669534394,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9255435879637248,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.0043471280486616784,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.759201680432863,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.005075368506713017,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 2.0192585616252337,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.010798671156759478,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9898032868275302,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.006562911978604359,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 1.8010123544278123,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig02",
+    "csv_file": "Fig02_Master_BPB_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.004314885571036968,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1.73,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.14,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 2.6,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.13,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 8.17,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.19,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 8.67,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.25,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.66,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.18,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 5.23,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.42,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 9.62,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.54,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 12.28,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.81,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1.76,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.01,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 2.84,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.1,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 7.37,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.2,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 9.22,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.29,
+    "unit": "encode SD MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "B_P6_lossless_reference",
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 46.500781437899604,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "B_P6_lossless_reference",
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 3.2414933791724705,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig03",
+    "csv_file": "Fig03_Encode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "B_P6_lossless_reference",
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K_BATCH"
+    },
+    "value": 10.005276669721827,
+    "unit": "encode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 4.26,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.29,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 8.87,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.45,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 6.24,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.1,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 16.41,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.45,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 4.18,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.37,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 12.73,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.13,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 5.61,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.06,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 22.28,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.27,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 3.87,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.07,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 7.54,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.53,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 4.22,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.06,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 14.61,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "A_P8_controlled_lossless",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.22,
+    "unit": "decode SD MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "B_P6_lossless_reference",
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 21.676877992761924,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "B_P6_lossless_reference",
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 15.543638137601311,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "B_P6_lossless_reference",
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K_BATCH"
+    },
+    "value": 18.06949669649648,
+    "unit": "decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "C_P8_historical_lossy_legacy",
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 22.32,
+    "unit": "legacy lossy decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "C_P8_historical_lossy_legacy",
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 54.71,
+    "unit": "legacy lossy decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "C_P8_historical_lossy_legacy",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 25.66,
+    "unit": "legacy lossy decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "C_P8_historical_lossy_legacy",
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 26.67,
+    "unit": "legacy lossy decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "C_P8_historical_lossy_legacy",
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 41.57,
+    "unit": "legacy lossy decode MB/s"
+  },
+  {
+    "chart_id": "Fig04",
+    "csv_file": "Fig04_Decode_Throughput_Comparison.csv",
+    "row_key": {
+      "panel": "C_P8_historical_lossy_legacy",
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 37.07,
+    "unit": "legacy lossy decode MB/s"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 1319.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 179.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "exact byte pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "exact hits"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 257.0,
+    "unit": "docs tested"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.8272,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 5.9509,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 3.688,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 16.6439,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 5.2409,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 27.8962,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.0,
+    "unit": "OOV pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 4.03,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 3.73,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 5.97,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 8.68,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 8.69,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 31.54,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 4.73,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 5.92,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 29.98,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 17.09,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_2_1_ORIG"
+    },
+    "value": 0.0,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 15.94,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 13.21,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "RTF_0_4_0_STRUCT_BF"
+    },
+    "value": 17.23,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_1_0_PROTO"
+    },
+    "value": 0.0,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 34.49,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig05",
+    "csv_file": "Fig05_Losslessness_OOV_Comparison.csv",
+    "row_key": {
+      "dataset": "mbpp_sanitized",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 24.28,
+    "unit": "fallback pct"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "matched_600_step_primary",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 31.87066974595843,
+    "unit": "value-known acc %"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "matched_600_step_primary",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 0.2559818029392899,
+    "unit": "value-known acc SD pp"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "matched_600_step_primary",
+      "arm_id": "RTF_FLAT"
+    },
+    "value": 31.91416616143043,
+    "unit": "value-known acc %"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "matched_600_step_primary",
+      "arm_id": "RTF_FLAT"
+    },
+    "value": 0.29975671376936025,
+    "unit": "value-known acc SD pp"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "equal_epoch_context_annotation",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 29.694218856526085,
+    "unit": "value-known acc %"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "equal_epoch_context_annotation",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 0.20697315235631916,
+    "unit": "value-known acc SD pp"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "equal_epoch_context_annotation",
+      "arm_id": "RTF_FLAT"
+    },
+    "value": 33.67755657817578,
+    "unit": "value-known acc %"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "equal_epoch_context_annotation",
+      "arm_id": "RTF_FLAT"
+    },
+    "value": 0.058634215981438004,
+    "unit": "value-known acc SD pp"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "matched_600_step_primary",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 1.7897667526039909,
+    "unit": "BPB mean"
+  },
+  {
+    "chart_id": "Fig06",
+    "csv_file": "Fig06_Phase6_Matched_Budget_Comparison.csv",
+    "row_key": {
+      "panel": "matched_600_step_primary",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 0.005968365783741092,
+    "unit": "BPB SD"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.9753,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.9721,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "tokens_per_byte"
+    },
+    "value": 1.1268,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.6975,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "tokens_per_byte"
+    },
+    "value": 1.2585,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "tokens_per_byte"
+    },
+    "value": 1.2227,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "encode_mb_s"
+    },
+    "value": 1.73,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "encode_mb_s"
+    },
+    "value": 2.6,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "encode_mb_s"
+    },
+    "value": 2.66,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "encode_mb_s"
+    },
+    "value": 5.23,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "encode_mb_s"
+    },
+    "value": 1.76,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "encode_mb_s"
+    },
+    "value": 2.84,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "decode_mb_s"
+    },
+    "value": 4.26,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "decode_mb_s"
+    },
+    "value": 8.87,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "decode_mb_s"
+    },
+    "value": 4.18,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "decode_mb_s"
+    },
+    "value": 12.73,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "decode_mb_s"
+    },
+    "value": 3.87,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "decode_mb_s"
+    },
+    "value": 7.54,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.5098,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.5098,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.5108,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.4047,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.7032,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "tokens_per_byte"
+    },
+    "value": 0.626,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "encode_mb_s"
+    },
+    "value": 8.17,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "encode_mb_s"
+    },
+    "value": 8.67,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "encode_mb_s"
+    },
+    "value": 9.62,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "encode_mb_s"
+    },
+    "value": 12.28,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "encode_mb_s"
+    },
+    "value": 7.37,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "encode_mb_s"
+    },
+    "value": 9.22,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "decode_mb_s"
+    },
+    "value": 6.24,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "decode_mb_s"
+    },
+    "value": 16.41,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "decode_mb_s"
+    },
+    "value": 5.61,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "decode_mb_s"
+    },
+    "value": 22.28,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "decode_mb_s"
+    },
+    "value": 4.22,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "decode_mb_s"
+    },
+    "value": 14.61,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "exact_byte_pct"
+    },
+    "value": 100.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "gsm8k_main",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "cpython_stdlib",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "RTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "gsm8k_main",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "cpython_stdlib",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase7_value"
+  },
+  {
+    "chart_id": "Fig07",
+    "csv_file": "Fig07_Phase7_to_Phase8_Improvements.csv",
+    "row_key": {
+      "architecture": "NRTF",
+      "dataset": "mbpp_sanitized",
+      "metric": "oov_pct"
+    },
+    "value": 0.0,
+    "unit": "phase8_value"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.9213225631574726,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BYTE_260"
+    },
+    "value": 0.022464899197997757,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9024004600912847,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.003500948917464614,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 1.7897667526039909,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 0.005968365783741092,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.091374238207448,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.008239180570933887,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9679313888845371,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.010685014192953986,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.8793872520759654,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 0.003668088669534394,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9255435879637248,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.0043471280486616784,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.759201680432863,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.005075368506713017,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9898032868275302,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.006562911978604359,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 2.0192585616252337,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.010798671156759478,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 1.8010123544278123,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.004314885571036968,
+    "unit": "test_bpb_sd"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.9213225631574726,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9024004600912847,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.8793872520759654,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9255435879637248,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "BPE_2K_CAP_7M"
+    },
+    "value": 1.7897667526039909,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.091374238207448,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "gsm8k_main",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9679313888845371,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.759201680432863,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9898032868275302,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 2.0192585616252337,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig08",
+    "csv_file": "Fig08_LM_BPB_and_Parameter_Budget.csv",
+    "row_key": {
+      "dataset": "cpython_stdlib",
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 1.8010123544278123,
+    "unit": "test_bpb_mean"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "position_composition",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "metric": "structural_T_R_share_pct"
+    },
+    "value": 49.953830602048946,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "position_composition",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "metric": "value_known_share_pct"
+    },
+    "value": 48.89728037946385,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "position_composition",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "metric": "other_unk_eos_share_pct"
+    },
+    "value": 1.1488890184872034,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "position_composition",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "metric": "structural_T_R_share_pct"
+    },
+    "value": 50.15567069113034,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "position_composition",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "metric": "value_known_share_pct"
+    },
+    "value": 46.12011598060653,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "position_composition",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "metric": "other_unk_eos_share_pct"
+    },
+    "value": 3.724213328263133,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "metric": "overall_top1_acc_pct"
+    },
+    "value": 57.38574288991272,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "metric": "structural_top1_acc_pct"
+    },
+    "value": 83.00358994814519,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 31.91416616143043,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "gsm8k_main",
+      "arm": "BYTE_260",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 40.15851586258476,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "gsm8k_main",
+      "arm": "BPE_2K",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 28.842503832437433,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "metric": "overall_top1_acc_pct"
+    },
+    "value": 55.67378077764046,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "metric": "structural_top1_acc_pct"
+    },
+    "value": 74.13284526263416,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 40.095204967663804,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "cpython_stdlib",
+      "arm": "BYTE_260",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 45.909881437563755,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "accuracy",
+      "dataset": "cpython_stdlib",
+      "arm": "BPE_2K",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 26.113726114053637,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "v2_annotation",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED_V2",
+      "metric": "overall_top1_acc_pct"
+    },
+    "value": 58.480994407832924,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "v2_annotation",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED_V2",
+      "metric": "structural_top1_acc_pct"
+    },
+    "value": 83.7437289410788,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "v2_annotation",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED_V2",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 33.397937310950546,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "v2_annotation",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED_V2",
+      "metric": "overall_top1_acc_pct"
+    },
+    "value": 57.334347371423135,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "v2_annotation",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED_V2",
+      "metric": "structural_top1_acc_pct"
+    },
+    "value": 75.76961957337251,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig09",
+    "csv_file": "Fig09_Structural_Tag_Inflation.csv",
+    "row_key": {
+      "panel": "v2_annotation",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED_V2",
+      "metric": "value_known_acc_pct"
+    },
+    "value": 41.915736947429,
+    "unit": "value_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 1.0002751649067898,
+    "unit": "tokens_per_byte_cpython"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 100.0,
+    "unit": "lossless_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 2.8793872520759654,
+    "unit": "bpb_cpython_mean"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 0.003668088669534394,
+    "unit": "bpb_cpython_sd"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 45.909881437563755,
+    "unit": "value_known_acc_cpython_test_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 0.09827099780699315,
+    "unit": "value_known_acc_sd_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 46.500781437899604,
+    "unit": "encode_p6_ref_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BYTE_260"
+    },
+    "value": 21.676877992761924,
+    "unit": "decode_p6_ref_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.33003724718263416,
+    "unit": "tokens_per_byte_cpython"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 100.0,
+    "unit": "lossless_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 1.9255435879637248,
+    "unit": "bpb_cpython_mean"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.0043471280486616784,
+    "unit": "bpb_cpython_sd"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 26.113726114053637,
+    "unit": "value_known_acc_cpython_test_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 0.2541029120316252,
+    "unit": "value_known_acc_sd_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 3.2414933791724705,
+    "unit": "encode_p6_ref_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "BPE_2K"
+    },
+    "value": 15.543638137601311,
+    "unit": "decode_p6_ref_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 1.1267941443678047,
+    "unit": "tokens_per_byte_cpython"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "lossless_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.759201680432863,
+    "unit": "bpb_cpython_mean"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.005075368506713017,
+    "unit": "bpb_cpython_sd"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 32.870651438810974,
+    "unit": "value_known_acc_cpython_test_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 0.14258658705903418,
+    "unit": "value_known_acc_sd_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 2.66,
+    "unit": "encode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_3_0_EXACT"
+    },
+    "value": 4.18,
+    "unit": "decode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.6975,
+    "unit": "tokens_per_byte_cpython"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "lossless_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 2.0192585616252337,
+    "unit": "bpb_cpython_mean"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.010798671156759478,
+    "unit": "bpb_cpython_sd"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 42.26850545496828,
+    "unit": "value_known_acc_cpython_test_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 0.28508040424941483,
+    "unit": "value_known_acc_sd_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 5.23,
+    "unit": "encode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "RTF_0_4_0_EXACT"
+    },
+    "value": 12.73,
+    "unit": "decode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.5107552584936028,
+    "unit": "tokens_per_byte_cpython"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "lossless_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 1.9898032868275302,
+    "unit": "bpb_cpython_mean"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.006562911978604359,
+    "unit": "bpb_cpython_sd"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 43.12002821229754,
+    "unit": "value_known_acc_cpython_test_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 0.20040512623064263,
+    "unit": "value_known_acc_sd_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 9.62,
+    "unit": "encode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_2_0_EXACT"
+    },
+    "value": 5.61,
+    "unit": "decode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.4047,
+    "unit": "tokens_per_byte_cpython"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 100.0,
+    "unit": "lossless_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 1.8010123544278123,
+    "unit": "bpb_cpython_mean"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.004314885571036968,
+    "unit": "bpb_cpython_sd"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 41.131734466822984,
+    "unit": "value_known_acc_cpython_test_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 0.14101872905000765,
+    "unit": "value_known_acc_sd_pct"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 12.28,
+    "unit": "encode_p8_controlled_mb_s"
+  },
+  {
+    "chart_id": "Fig10",
+    "csv_file": "Fig10_Tokenizer_Tradeoff_Dashboard.csv",
+    "row_key": {
+      "arm_id": "NRTF_0_3_0_EXACT"
+    },
+    "value": 22.28,
+    "unit": "decode_p8_controlled_mb_s"
+  }
+]

@@ -1,0 +1,37 @@
+check,status,detail
+master_row_count_28,PASS,rows=28
+master_unique_arm_dataset,PASS,
+master_arm_matrix,PASS,"{'BPE_2K': 3, 'BPE_2K_CAP_7M': 1, 'BYTE_260': 3, 'NRTF_0_1_0_PROTO': 3, 'NRTF_0_2_0_EXACT': 3, 'NRTF_0_3_0_EXACT': 3, 'RTF_0_2_1_ORIG': 3, 'RTF_0_3_0_EXACT': 3, 'RTF_0_4_0_EXACT': 3, 'RTF_0_4_0_STRUCT_BF': 3}"
+master_all_nrtf_flagged_noncanonical,PASS,
+master_lossy_arms_marked_lossy,PASS,
+master_only_cpython_has_p8_lm,PASS,
+master_p8_lm_arms,PASS,
+master_no_mbpp_lm_measured,PASS,
+master_lossy_bpb_blank,PASS,
+master_all_rows_source_refs,PASS,
+master_intrinsic_vs_evidence,PASS,
+master_lm_vs_fig02_evidence,PASS,
+bpb_headline_rows_18,PASS,rows=18
+bpb_status_counts_28,PASS,"{'MEASURED': 14, 'NOT_MEASURED': 8, 'NOT_COMPARABLE_LOSSY': 6}"
+bpb_not_measured_metadata,PASS,rows=8
+bpb_headline_measured_10,PASS,
+bpb_headline_not_measured_8,PASS,
+bpb_headline_matches_fig02_keys,PASS,
+bpb_headline_values_vs_fig02,PASS,
+bpb_measured_only_in_headline_ranks,PASS,
+bpb_rank_per_dataset_counts,PASS,
+bpb_all_measured_have_rank_warning,PASS,
+bpb_structural_share_populated_for_applicable_rows,PASS,applicable_missing=0
+bpb_e2_structural_share_vs_raw_runs,PASS,"B25=49.953830602048946 B26=0.0 raw=[49.953830602048946, 49.953830602048946, 49.953830602048946]"
+master_e3_total_parameter_matched_architecture_unmatched,PASS,
+bpb_all_nrtf_flagged_noncanonical,PASS,
+bpb_lossy_status_and_blank_bpb,PASS,
+bpb_no_mbpp_measured,PASS,
+bpb_e3_600_values,PASS,
+bpb_e3_484_values,PASS,
+bpb_e2_rtf701_values,PASS,
+bpb_e3_total_parameter_matched_architecture_unmatched,PASS,
+bpb_e2_schedule_confound_disclosed,PASS,
+bpb_p7_rtf_lm_fit_mismatch_disclosed,PASS,
+bpb_all_rows_source_ref,PASS,
+bpb_all_rows_condition,PASS,
