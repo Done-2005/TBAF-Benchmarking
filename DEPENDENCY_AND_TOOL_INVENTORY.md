@@ -1,7 +1,9 @@
-# Benchmarking Tools & Dependency Inventory (Target: Repository C — `TBAF-Benchmarking-Tools`)
+# Benchmarking Tools & Dependency Inventory (Repository C — `Done-2005/TBAF-Benchmarking`)
 
-**Date:** 2026-12-22  
+**Date:** 2026-12-22 *(updated 2026-12-23: live repo slug & `historical_scripts/` / `CROSS_REPO_BUILD.md` references)*  
 **Note:** Only versions directly verified from existing evidence files are recorded; unavailable items are marked `NOT_VERIFIED`.
+
+*(Planned future repository name: `TBAF-Benchmarking-Tools` — rename deferred.)*
 
 ---
 
@@ -16,7 +18,7 @@
 | Rust (`rustc`) | `rustc 1.100.1 (20ddd0171 2026-11-25)` (`stable-x86_64-pc-windows-gnu`) | `RTF_NRTF_RUST_BPE_BENCHMARK_001/implementation_and_configuration_manifest.md` |
 | Cargo | `cargo 1.100.1 (3acc79c0c 2026-11-05)` | Same |
 | WinLibs (`dlltool.exe`) | `BrechtSanders.WinLibs.POSIX.UCRT` `16.2.0-14.0.0-r3` | Same |
-| Release profile | `opt-level = 3`, `lto = "thin"`, `codegen-units = 1`, `-C link-self-contained=yes` | `RTF_NRTF_RUST_ACCEL_001/bpe_comparison_001/Cargo.toml` |
+| Release profile | `opt-level = 3`, `lto = "thin"`, `codegen-units = 1`, `-C link-self-contained=yes` | `rust_harnesses/bpe_comparison_001/Cargo.toml` |
 
 ---
 
@@ -39,14 +41,15 @@
 
 ---
 
-## 3. Executable Tooling Locations (To Consolidate into Repository C)
+## 3. Executable Tooling Locations in Repository C
 
-- `TBAF-Benchmarking/tbaf/` (`73` core framework files, adapters, schemas, configs, common, tests)
-- `TBAF-Benchmarking/phase6_remediation_benchmark/scripts/` (`5` scripts)
-- `TBAF-Benchmarking/phase7_tokenizer_validation/scripts/` (`1` script) & `tests/` (`2`)
-- `TBAF-Benchmarking/phase8_comparative_charts/scripts/` (`1` script)
-- `TBAF-Benchmarking/phase8_paper_style_comparative_charts/scripts/` (`1` script)
-- `TBAF-Benchmarking/phase8_final_benchmark/scripts/` (`3` scripts) & `tests/` (`2`)
-- `TBAF-Benchmarking/phase10_comprehensive_comparison/Scripts/` (`8` scripts)
-- `RTF_NRTF_PYTHON_BPE_BENCHMARK_001/run_python_benchmark.py` (keep frozen original in Repo B; place executable tool copy in Repo C with SHA-256 link back to B)
-- Local `RTF_NRTF_RUST_ACCEL_001/bench_cli/` & `bpe_comparison_001/` (`bpe_2k_rs`, `bpe_bench_cli`, `Cargo.toml`, `Cargo.lock`, `.cargo/config.toml`)
+- `tbaf/` (`93` files: core framework, adapters, schemas, configs, common, tests, and preserved `reports/`/`charts/` copies)
+- `phase6_remediation_benchmark/scripts/` (`5` scripts)
+- `phase7_tokenizer_validation/scripts/` (`1` script) & `tests/` (`2`)
+- `phase8_comparative_charts/scripts/` (`1` script)
+- `phase8_paper_style_comparative_charts/scripts/` (`1` script)
+- `phase8_final_benchmark/scripts/` (`3` scripts) & `tests/` (`2`)
+- `phase10_comprehensive_comparison/Scripts/` (`8` scripts)
+- `python_harnesses/rtf_nrtf_python_bpe_benchmark_001/run_python_benchmark.py` (frozen evidence copy lives in Repo B)
+- `rust_harnesses/bench_cli/` & `rust_harnesses/bpe_comparison_001/` (`bpe_2k_rs`, `bpe_bench_cli`, `Cargo.toml`, `Cargo.lock`, `.cargo/config.toml`) — see `rust_harnesses/CROSS_REPO_BUILD.md` referencing **Repo A `@ 3ac8b213c170e3e5c92d7411bfc7636ada9b9438`**
+- `historical_scripts/` (`232` files): recovered Phase 5 (`8`), Phase 5B (`31`), Phase 6 Confirmatory (`10` `.py` + `3` configs + `3` dataset manifests), Phase 7 (`5`), Phase 8 (`7`), and separate Goose Compiler Track Phase 9 (`13`) & Phase 10 (`151`) scripts
