@@ -417,14 +417,21 @@ def verify_builtin_phase10_tables(repo_b: Path) -> dict[str, Any]:
         len(mbpp_rows) > 0 and all(r.get("lm_bpb_mean", "").strip() == "" for r in mbpp_rows),
         f"mbpp_rows={len(mbpp_rows)}",
     )
-    bnd_pass = sum(1 for r in bnd if any(v.strip().upper() == "PASS" for v in r.values()))
-    chk("boundary_checks_72_pass", len(bnd) == 72 and bnd_pass == 72, f"pass={bnd_pass}/{len(bnd)}")
+    bnd_pass = sum(1 for r in bnd if r.get("checks_passed", "").strip().lower() == "true")
+    raw_ok = sum(1 for r in bnd if r.get("verification_status", "").strip() == "VERIFIED_FROM_RAW_EVIDENCE")
+    derived_ok = sum(1 for r in bnd if r.get("verification_status", "").strip() == "VERIFIED_FROM_DERIVED_EVIDENCE")
+    not_verif = sum(1 for r in bnd if r.get("verification_status", "").strip() == "NOT_VERIFIABLE_FROM_AVAILABLE_EVIDENCE")
+    chk(
+        "boundary_checks_72_pass",
+        len(bnd) == 72 and bnd_pass == 72,
+        f"checks_passed={bnd_pass}/{len(bnd)} (raw={raw_ok}, derived={derived_ok}, not_verifiable={not_verif})",
+    )
 
     all_ok = all(c["passed"] for c in checks)
     return {
         "execution_status": "SUCCESS",
         "comparison_status": "MATCH" if all_ok else "MISMATCH",
-        "summary": f"{sum(1 for c in checks if c['passed'])}/{len(checks)} structural invariants PASS (boundary={bnd_pass}/{len(bnd)})",
+        "summary": f"{sum(1 for c in checks if c['passed'])}/{len(checks)} structural invariants PASS (boundary checks_passed={bnd_pass}/{len(bnd)}; raw={raw_ok}, derived={derived_ok}, not_verifiable={not_verif})",
         "details": checks,
     }
 
