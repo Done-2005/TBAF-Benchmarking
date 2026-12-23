@@ -8,6 +8,26 @@
 | **B: TBAF-Evidence** *(planned future name: `TBAF-Evidence-Archive`)* | **Inspect the research evidence** | [Done-2005/TBAF-Evidence](https://github.com/Done-2005/TBAF-Evidence) | `8cb875a18b4b2be325b410cd87239dcf97e5395f` |
 | **C: TBAF-Benchmarking** *(this repo; planned future name: `TBAF-Benchmarking-Tools`)* | **Develop and run the benchmarking tools** | [Done-2005/TBAF-Benchmarking](https://github.com/Done-2005/TBAF-Benchmarking) | `4fe41c8ecfbb13104f733215a960519795d399a1` |
 
+## Reproduce the Research
+
+Run eligible read-only evidence checks and tokenizer unit tests across all three repositories via **[`reproduce.py`](reproduce.py)** *(stdlib-only Python `>= 3.10`; **`7 / 23`** catalogued tasks are `FULLY REPRODUCIBLE` from the three public repositories alone — see [`REPRODUCIBILITY_MATRIX.md`](REPRODUCIBILITY_MATRIX.md))*:
+
+```powershell
+python reproduce.py --preflight                    # Check OS, Python, disk, packages & repos (read-only)
+python reproduce.py --all --dry-run                # Preview every command (no execution)
+python reproduce.py --all                          # Run all 7 FULLY REPRODUCIBLE tasks
+python reproduce.py --phases                       # List all 9 phases & authorization status (no Phase 11)
+python reproduce.py --phase phase10                # Run Phase 10 read-only checks
+python reproduce.py --phase phase7 --task tokenizer-rtf-030   # Narrow to one task inside a phase
+python reproduce.py --task tokenizer-rtf-021       # Run canonical RTF 0.2.1 unit tests
+python reproduce.py --verify-evidence              # Verify 7 core Repo B manifests & Phase 10 CSVs
+```
+
+- **Plain-English Guide:** [`REPRODUCTION_GUIDE.md`](REPRODUCTION_GUIDE.md)
+- **Full Reproducibility Matrix (`9` phases / `23` tasks):** [`REPRODUCIBILITY_MATRIX.md`](REPRODUCIBILITY_MATRIX.md)
+- **Standalone Script Catalogue:** [`TASK_SCRIPT_CATALOGUE.md`](TASK_SCRIPT_CATALOGUE.md)
+- **Tokenizer Source / Evidence Archive:** [Done-2005/RTF-NRTF-Tokenizer](https://github.com/Done-2005/RTF-NRTF-Tokenizer) · [Done-2005/TBAF-Evidence](https://github.com/Done-2005/TBAF-Evidence)
+
 > **Pinned Tokenizer Dependency (Repository A — No Duplication):** This repository contains **zero** competing copies of canonical `RTF 0.2.1` or `NRTF` tokenizer implementations. Reference **Repository A** at exact commit:
 > ```text
 > https://github.com/Done-2005/RTF-NRTF-Tokenizer @ 3ac8b213c170e3e5c92d7411bfc7636ada9b9438
