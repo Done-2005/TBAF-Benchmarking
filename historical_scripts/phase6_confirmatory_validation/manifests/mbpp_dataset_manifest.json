@@ -1,0 +1,38 @@
+{
+  "dataset": "mbpp_sanitized",
+  "license": "CC-BY-4.0",
+  "role": "tokenizer_stress_diagnostic_only",
+  "generated": "2026-12-17T11:52:40",
+  "files": [
+    {
+      "name": "train.jsonl",
+      "sha256": "84e23cea36eb76493716cfdc260c79485ddf21f6b16d321acea976f0ffa2801a",
+      "bytes": 66191
+    },
+    {
+      "name": "validation.jsonl",
+      "sha256": "0a0f71629d7cc0f9b9a05539b38e568cc20ea714b841089932e7a7b3a7f5cb70",
+      "bytes": 21102
+    },
+    {
+      "name": "test.jsonl",
+      "sha256": "9dc898911fd047f67d6767696d5d5455dec05610ad9200f60fefc330c56bf1f3",
+      "bytes": 136899
+    },
+    {
+      "name": "train_manifest.json",
+      "sha256": "3b0776fc3cb752c8f74749cc5f43f07d3744fdf4aa525b2145925f551857e562",
+      "bytes": 1595
+    },
+    {
+      "name": "validation_manifest.json",
+      "sha256": "38d133891e7631a50f4851771c6cc5ea419d9ebb2d8e820379395ba718e579bc",
+      "bytes": 829
+    },
+    {
+      "name": "test_manifest.json",
+      "sha256": "345eec95f24a7718351864f206300fa3c82c4b6198b928cd97d5f177358fbce6",
+      "bytes": 2918
+    }
+  ]
+}

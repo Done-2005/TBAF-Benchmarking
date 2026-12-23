@@ -1,0 +1,38 @@
+{
+  "dataset": "gsm8k_main",
+  "license": "MIT",
+  "role": "math_primary",
+  "generated": "2026-12-17T11:52:40",
+  "files": [
+    {
+      "name": "train.jsonl",
+      "sha256": "a502e087d6b5daa6376cccfcc7fbf7039adfcc97766965a48ac47a7b019111bc",
+      "bytes": 3956302
+    },
+    {
+      "name": "validation.jsonl",
+      "sha256": "f6b7650bdf047bce97ddb12bab12081edee898ce2cd31e395bca64499b5d57ad",
+      "bytes": 446537
+    },
+    {
+      "name": "test.jsonl",
+      "sha256": "99a71b6709c3d63bc573928078bb1b0cfcaff4caaa55f99dbf4d4c92110136f2",
+      "bytes": 788712
+    },
+    {
+      "name": "train_manifest.json",
+      "sha256": "abaa2cab9e5766828e575c7640d279ae54c0f4ccec35fd98fdf98e508f95226b",
+      "bytes": 372
+    },
+    {
+      "name": "validation_manifest.json",
+      "sha256": "b8fc1bf04b82502c9c9742fb2e54225bfcc44ee0c7a9f85cca5caf969e9505df",
+      "bytes": 375
+    },
+    {
+      "name": "test_manifest.json",
+      "sha256": "79703c2c0af9db356977e3c1fab032e386a475d4f0bd3c92bc7c3c98e89357a1",
+      "bytes": 370
+    }
+  ]
+}

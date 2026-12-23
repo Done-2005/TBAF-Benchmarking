@@ -1,0 +1,43 @@
+{
+  "dataset": "cpython_stdlib_psfl_3.12.10",
+  "license": "PSF-2.0 (Python Software Foundation License)",
+  "excluded_dirs": [
+    "__pycache__",
+    "idle_test",
+    "site-packages",
+    "test"
+  ],
+  "raw_py_files_scanned": 690,
+  "skipped_short": 12,
+  "skipped_contam": 0,
+  "deduped_chunks": 1653,
+  "unique_paths": {
+    "train": 545,
+    "validation": 68,
+    "test": 64
+  },
+  "splits": [
+    {
+      "split": "train",
+      "n_docs": 1276,
+      "utf8_bytes": 8666242,
+      "sha256_jsonl": "a7b34fdf5bb81c931b5917c7f1ab37098a6dac988b829b294c5493e16c0fa25b",
+      "sha256_manifest": "60de36144268d50020d8df2ab4106a3606054a6060d66678464a1a6fc66f3340"
+    },
+    {
+      "split": "validation",
+      "n_docs": 198,
+      "utf8_bytes": 1452388,
+      "sha256_jsonl": "8789262b20ab5f0a7ca7d1fdbb668b3b85c2589bedd713f1015ce4fe5972fc51",
+      "sha256_manifest": "88e5f730a981841a70ec0d678f85a9bbb106f613df7269a7c93426c466de058a"
+    },
+    {
+      "split": "test",
+      "n_docs": 179,
+      "utf8_bytes": 1301038,
+      "sha256_jsonl": "b10567ecbc8557b9c89e2d8ac7b3da3abccbb548e5f5c666cd655bd98fbf9dd2",
+      "sha256_manifest": "3903b8789ac79e503bd5f3535015ee3b1e967873a57d4b45c3b6805e8b871d76"
+    }
+  ],
+  "generated": "2026-12-17T11:52:40"
+}

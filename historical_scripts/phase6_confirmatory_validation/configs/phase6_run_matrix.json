@@ -1,0 +1,505 @@
+{
+  "total_runs": 50,
+  "runs": [
+    {
+      "run_id": "P6_01_gsm8k_main__BYTE_260__s20261221",
+      "dataset": "gsm8k_main",
+      "arm": "BYTE_260",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_02_gsm8k_main__BYTE_260__s20261222",
+      "dataset": "gsm8k_main",
+      "arm": "BYTE_260",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_03_gsm8k_main__BYTE_260__s20261223",
+      "dataset": "gsm8k_main",
+      "arm": "BYTE_260",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_04_gsm8k_main__BYTE_260__s20261224",
+      "dataset": "gsm8k_main",
+      "arm": "BYTE_260",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_05_gsm8k_main__BYTE_260__s20261225",
+      "dataset": "gsm8k_main",
+      "arm": "BYTE_260",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_06_gsm8k_main__BPE_2K__s20261221",
+      "dataset": "gsm8k_main",
+      "arm": "BPE_2K",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_07_gsm8k_main__BPE_2K__s20261222",
+      "dataset": "gsm8k_main",
+      "arm": "BPE_2K",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_08_gsm8k_main__BPE_2K__s20261223",
+      "dataset": "gsm8k_main",
+      "arm": "BPE_2K",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_09_gsm8k_main__BPE_2K__s20261224",
+      "dataset": "gsm8k_main",
+      "arm": "BPE_2K",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_10_gsm8k_main__BPE_2K__s20261225",
+      "dataset": "gsm8k_main",
+      "arm": "BPE_2K",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_11_gsm8k_main__RTF_FLAT__s20261221",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_12_gsm8k_main__RTF_FLAT__s20261222",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_13_gsm8k_main__RTF_FLAT__s20261223",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_14_gsm8k_main__RTF_FLAT__s20261224",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_15_gsm8k_main__RTF_FLAT__s20261225",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FLAT",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_16_gsm8k_main__RTF_FACTORED__s20261221",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_17_gsm8k_main__RTF_FACTORED__s20261222",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_18_gsm8k_main__RTF_FACTORED__s20261223",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_19_gsm8k_main__RTF_FACTORED__s20261224",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_20_gsm8k_main__RTF_FACTORED__s20261225",
+      "dataset": "gsm8k_main",
+      "arm": "RTF_FACTORED",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_21_gsm8k_main__NRTF_CLEANROOM__s20261221",
+      "dataset": "gsm8k_main",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_22_gsm8k_main__NRTF_CLEANROOM__s20261222",
+      "dataset": "gsm8k_main",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_23_gsm8k_main__NRTF_CLEANROOM__s20261223",
+      "dataset": "gsm8k_main",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_24_gsm8k_main__NRTF_CLEANROOM__s20261224",
+      "dataset": "gsm8k_main",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_25_gsm8k_main__NRTF_CLEANROOM__s20261225",
+      "dataset": "gsm8k_main",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 8,
+      "grad_accum": 4
+    },
+    {
+      "run_id": "P6_26_cpython_stdlib__BYTE_260__s20261221",
+      "dataset": "cpython_stdlib",
+      "arm": "BYTE_260",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_27_cpython_stdlib__BYTE_260__s20261222",
+      "dataset": "cpython_stdlib",
+      "arm": "BYTE_260",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_28_cpython_stdlib__BYTE_260__s20261223",
+      "dataset": "cpython_stdlib",
+      "arm": "BYTE_260",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_29_cpython_stdlib__BYTE_260__s20261224",
+      "dataset": "cpython_stdlib",
+      "arm": "BYTE_260",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_30_cpython_stdlib__BYTE_260__s20261225",
+      "dataset": "cpython_stdlib",
+      "arm": "BYTE_260",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_31_cpython_stdlib__BPE_2K__s20261221",
+      "dataset": "cpython_stdlib",
+      "arm": "BPE_2K",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_32_cpython_stdlib__BPE_2K__s20261222",
+      "dataset": "cpython_stdlib",
+      "arm": "BPE_2K",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_33_cpython_stdlib__BPE_2K__s20261223",
+      "dataset": "cpython_stdlib",
+      "arm": "BPE_2K",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_34_cpython_stdlib__BPE_2K__s20261224",
+      "dataset": "cpython_stdlib",
+      "arm": "BPE_2K",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_35_cpython_stdlib__BPE_2K__s20261225",
+      "dataset": "cpython_stdlib",
+      "arm": "BPE_2K",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_36_cpython_stdlib__RTF_FLAT__s20261221",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_37_cpython_stdlib__RTF_FLAT__s20261222",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_38_cpython_stdlib__RTF_FLAT__s20261223",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_39_cpython_stdlib__RTF_FLAT__s20261224",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_40_cpython_stdlib__RTF_FLAT__s20261225",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FLAT",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_41_cpython_stdlib__RTF_FACTORED__s20261221",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_42_cpython_stdlib__RTF_FACTORED__s20261222",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_43_cpython_stdlib__RTF_FACTORED__s20261223",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_44_cpython_stdlib__RTF_FACTORED__s20261224",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_45_cpython_stdlib__RTF_FACTORED__s20261225",
+      "dataset": "cpython_stdlib",
+      "arm": "RTF_FACTORED",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_46_cpython_stdlib__NRTF_CLEANROOM__s20261221",
+      "dataset": "cpython_stdlib",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261221,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_47_cpython_stdlib__NRTF_CLEANROOM__s20261222",
+      "dataset": "cpython_stdlib",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261222,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_48_cpython_stdlib__NRTF_CLEANROOM__s20261223",
+      "dataset": "cpython_stdlib",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261223,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_49_cpython_stdlib__NRTF_CLEANROOM__s20261224",
+      "dataset": "cpython_stdlib",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261224,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    },
+    {
+      "run_id": "P6_50_cpython_stdlib__NRTF_CLEANROOM__s20261225",
+      "dataset": "cpython_stdlib",
+      "arm": "NRTF_CLEANROOM",
+      "seed": 20261225,
+      "max_steps": 600,
+      "eval_every": 100,
+      "batch_size": 2,
+      "grad_accum": 16
+    }
+  ]
+}
