@@ -1,0 +1,8 @@
+{
+  "generated": "2026-12-17T10:11:03",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "max_gpu_hours": 12,
+  "max_disk_gb": 15,
+  "checkpoint_policy": "best_plus_last",
+  "notes": "Bounded by local 6GB VRAM / 206GB free disk; exclude existing Phase 5 artifacts."
+}

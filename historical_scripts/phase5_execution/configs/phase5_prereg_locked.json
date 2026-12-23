@@ -1,0 +1,215 @@
+{
+  "phase": "TBAF_PHASE5_ROWAG_BPE_PROG_MATH_PREREG_001",
+  "status": "LOCKED_FOR_EXECUTION_BY_OWNER_AUTHORIZATION",
+  "training_authorized": true,
+  "training_started": false,
+  "owner_authorization": "FULLY_GRANTED_2026-12-16",
+  "decisions": {
+    "D1_factored_rtf_combination": {
+      "decision": "summation",
+      "formula": "x = E_type(t) + E_role(r) + E_value(v) + E_pos(p)",
+      "d_type_equals_d_role_equals_d_value_equals_d_model": true,
+      "projection": "none",
+      "unknown_factor": "<unk> per factor space",
+      "missing_factor": "<none> per factor space",
+      "pad": "<pad> per factor space",
+      "specials": [
+        "<pad>",
+        "<unk>",
+        "<bos>",
+        "<eos>"
+      ]
+    },
+    "D2_bpb_validity": {
+      "bpe": "MEASURED_IF_MAPPING_VERIFIED",
+      "flat_rtf": "NOT COMPARABLE",
+      "factored_rtf": "NOT COMPARABLE",
+      "reason": "RTF atom-sequence likelihood has no documented lossless deterministic mapping to original UTF-8 byte likelihood; RTF decode contract is structured atom decode and source-text round-trip NOT SUPPORTED."
+    },
+    "D3_rtf_source_text_reconstruction": {
+      "flat_rtf": "NOT SUPPORTED (contract)",
+      "factored_rtf": "NOT SUPPORTED (inherits RTF contract)",
+      "bpe": "MEASURE (expected EXACT)",
+      "structured_atom_reconstruction_rtf": "MEASURE"
+    },
+    "D4_programming_dataset": {
+      "name": "mbpp_sanitized",
+      "source_url": "https://github.com/google-research/google-research/tree/master/mbpp",
+      "raw_file": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/sanitized-mbpp.json",
+      "license": "CC-BY-4.0",
+      "version": "sanitized-mbpp.json snapshot downloaded 2026-12-16",
+      "split": "deterministic by task_id: prompt 1-10, test 11-510, validation 511-600, train 601-974"
+    },
+    "D5_math_dataset": {
+      "name": "gsm8k_main",
+      "source_url": "https://github.com/openai/grade-school-math",
+      "raw_files": [
+        "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl",
+        "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl"
+      ],
+      "license": "MIT",
+      "version": "grade-school-math snapshot downloaded 2026-12-16",
+      "split": "official test + deterministic 10% validation carved from train seed 20261221; train remainder"
+    },
+    "D6_param_budget": {
+      "target_trainable": 5000000,
+      "tolerance_pct": 1.0,
+      "min": 4950000,
+      "max": 5050000,
+      "policy": "per-arm per-dataset tuning by d_model/layers/ffn; all factor embeddings/projections included; report breakdown"
+    },
+    "D7_lock": "LOCKED by owner full authorization; this config is the execution config"
+  },
+  "arms": [
+    {
+      "arm_id": "bpe_baseline",
+      "name": "BPE Baseline",
+      "kind": "byte_bpe",
+      "artifact": "TBAF/tokenizer_adapters/vendor/bpe_tokenizer.py",
+      "artifact_sha256": "f454c166d60b15fe2909008d60886dd4674de6749428a26fbbe4b0de7b42e0ca",
+      "version": "1.0.0"
+    },
+    {
+      "arm_id": "flat_rtf",
+      "name": "Flat RTF",
+      "kind": "rtf_atoms_flat",
+      "artifact": "artifacts/share/relational_token_framework-0.2.1-py3-none-any.whl",
+      "artifact_sha256": "143e77ba1f5c1991e39afd3abf900a04b0bfae8d311f1cd80b5152d33cc79945",
+      "version": "0.2.1",
+      "implementation": "rtf.RTFTokenizer(kind='atoms')"
+    },
+    {
+      "arm_id": "factored_rtf",
+      "name": "Factored RTF \u2014 Experimental Model-Side Representation",
+      "kind": "rtf_atoms_factored_model_side",
+      "artifact": "same as Flat RTF (underlying atomization)",
+      "artifact_sha256": "143e77ba1f5c1991e39afd3abf900a04b0bfae8d311f1cd80b5152d33cc79945",
+      "version": "0.2.1+experimental-model-side",
+      "implementation": "same RTF atomization + model-side type/role/value factor embeddings (summation)"
+    }
+  ],
+  "datasets": [
+    "mbpp_sanitized",
+    "gsm8k_main"
+  ],
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225
+  ],
+  "total_runs": 30,
+  "training": {
+    "optimizer": "AdamW",
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "lr_peak": 0.0003,
+    "lr_min": 3e-05,
+    "warmup_steps": 49,
+    "max_steps": 1000,
+    "eval_every": 100,
+    "microbatch": 8,
+    "grad_accum": 4,
+    "context_length": 256,
+    "dropout": 0.0,
+    "dtype": "float32",
+    "deterministic": true
+  },
+  "metrics": {
+    "primary_bpb": "BPE only when mapping verified; RTF NOT COMPARABLE",
+    "bpt": "all arms (tokenizer-stream-dependent)",
+    "oov": "all arms",
+    "round_trip_source": "all arms (EXACT/LOSSY/NOT SUPPORTED/NOT MEASURED)",
+    "round_trip_structured_rtf": "RTF arms",
+    "efficiency": "all arms",
+    "compute": "all arms"
+  },
+  "stats": {
+    "ci": "bootstrap percentile 10000 resamples seed 20261221 + t-interval df=4 sensitivity",
+    "effect_size": "Hedges g",
+    "pairwise_vs": "bpe_baseline"
+  },
+  "actual_model_configs": {
+    "note": "Per-arm per-dataset configs tuned to stay within ~5M trainable (+/- ~5%) given actual fitted vocab sizes. Tradeoff documented: tokenizer-induced vocab size differs, so width/depth adjusted; all factor embeddings/projections included in param count.",
+    "mbpp_sanitized": {
+      "bpe_baseline": {
+        "d_model": 320,
+        "n_layers": 4,
+        "n_heads": 8,
+        "ffn": 1024,
+        "ctx": 256,
+        "vocab": 2048,
+        "trainable_params": 5013376
+      },
+      "flat_rtf": {
+        "d_model": 256,
+        "n_layers": 7,
+        "n_heads": 8,
+        "ffn": 768,
+        "ctx": 256,
+        "vocab": 1303,
+        "trainable_params_expected": 5008640
+      },
+      "factored_rtf": {
+        "d_model": 256,
+        "n_layers": 7,
+        "n_heads": 8,
+        "ffn": 768,
+        "ctx": 256,
+        "factor_vocabs": {
+          "type": 6,
+          "role": 21,
+          "value": 1288
+        },
+        "trainable_params_expected": 5018624,
+        "combination": "summation",
+        "includes_all_factor_embeddings_and_heads": true
+      }
+    },
+    "gsm8k_main": {
+      "bpe_baseline": {
+        "d_model": 320,
+        "n_layers": 4,
+        "n_heads": 8,
+        "ffn": 1024,
+        "ctx": 256,
+        "vocab": 2048,
+        "trainable_params": 5013376
+      },
+      "flat_rtf": {
+        "d_model": 192,
+        "n_layers": 6,
+        "n_heads": 8,
+        "ffn": 512,
+        "ctx": 256,
+        "vocab": 15107,
+        "trainable_params_expected": 5027904,
+        "note": "GSM8K induces large RTF atom value vocab (numeric/string atoms); width reduced to preserve ~5M budget."
+      },
+      "factored_rtf": {
+        "d_model": 192,
+        "n_layers": 6,
+        "n_heads": 8,
+        "ffn": 512,
+        "ctx": 256,
+        "factor_vocabs": {
+          "type": 8,
+          "role": 26,
+          "value": 15085
+        },
+        "trainable_params_expected": 5036736,
+        "combination": "summation",
+        "includes_all_factor_embeddings_and_heads": true
+      }
+    }
+  },
+  "campaign_status": {
+    "launched": true,
+    "note": "30-run sequential campaign launched on RTX 3050 6GB. Campaign log: campaign.log. Per-run result.json/checkpoint.pt written under runs/."
+  }
+}

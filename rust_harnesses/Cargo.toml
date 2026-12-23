@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+    "rtf_v4_rs",
+    "nrtf_v3_rs",
+    "bench_cli",
+]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

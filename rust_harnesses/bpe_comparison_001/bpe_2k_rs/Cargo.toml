@@ -1,0 +1,9 @@
+[package]
+name = "bpe_2k_rs"
+version = "0.23.2"
+edition = "2021"
+description = "Independent Rust reproduction of Phase 6 BPE_2K (HuggingFace tokenizers ByteLevel BPE, vocab_size=2048, min_frequency=2)"
+
+[dependencies]
+tokenizers = { version = "=0.23.2", default-features = false, features = ["fancy-regex"] }
+serde_json = "1.0"

@@ -1,0 +1,215 @@
+{
+  "n_runs": 30,
+  "runs": [
+    {
+      "run_id": "mbpp_sanitized__bpe_baseline__seed_20261221",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "bpe_baseline",
+      "seed": 20261221
+    },
+    {
+      "run_id": "mbpp_sanitized__bpe_baseline__seed_20261222",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "bpe_baseline",
+      "seed": 20261222
+    },
+    {
+      "run_id": "mbpp_sanitized__bpe_baseline__seed_20261223",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "bpe_baseline",
+      "seed": 20261223
+    },
+    {
+      "run_id": "mbpp_sanitized__bpe_baseline__seed_20261224",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "bpe_baseline",
+      "seed": 20261224
+    },
+    {
+      "run_id": "mbpp_sanitized__bpe_baseline__seed_20261225",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "bpe_baseline",
+      "seed": 20261225
+    },
+    {
+      "run_id": "mbpp_sanitized__flat_rtf__seed_20261221",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "flat_rtf",
+      "seed": 20261221
+    },
+    {
+      "run_id": "mbpp_sanitized__flat_rtf__seed_20261222",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "flat_rtf",
+      "seed": 20261222
+    },
+    {
+      "run_id": "mbpp_sanitized__flat_rtf__seed_20261223",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "flat_rtf",
+      "seed": 20261223
+    },
+    {
+      "run_id": "mbpp_sanitized__flat_rtf__seed_20261224",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "flat_rtf",
+      "seed": 20261224
+    },
+    {
+      "run_id": "mbpp_sanitized__flat_rtf__seed_20261225",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "flat_rtf",
+      "seed": 20261225
+    },
+    {
+      "run_id": "mbpp_sanitized__factored_rtf__seed_20261221",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "factored_rtf",
+      "seed": 20261221
+    },
+    {
+      "run_id": "mbpp_sanitized__factored_rtf__seed_20261222",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "factored_rtf",
+      "seed": 20261222
+    },
+    {
+      "run_id": "mbpp_sanitized__factored_rtf__seed_20261223",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "factored_rtf",
+      "seed": 20261223
+    },
+    {
+      "run_id": "mbpp_sanitized__factored_rtf__seed_20261224",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "factored_rtf",
+      "seed": 20261224
+    },
+    {
+      "run_id": "mbpp_sanitized__factored_rtf__seed_20261225",
+      "dataset": "mbpp_sanitized",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\mbpp",
+      "arm": "factored_rtf",
+      "seed": 20261225
+    },
+    {
+      "run_id": "gsm8k_main__bpe_baseline__seed_20261221",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "bpe_baseline",
+      "seed": 20261221
+    },
+    {
+      "run_id": "gsm8k_main__bpe_baseline__seed_20261222",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "bpe_baseline",
+      "seed": 20261222
+    },
+    {
+      "run_id": "gsm8k_main__bpe_baseline__seed_20261223",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "bpe_baseline",
+      "seed": 20261223
+    },
+    {
+      "run_id": "gsm8k_main__bpe_baseline__seed_20261224",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "bpe_baseline",
+      "seed": 20261224
+    },
+    {
+      "run_id": "gsm8k_main__bpe_baseline__seed_20261225",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "bpe_baseline",
+      "seed": 20261225
+    },
+    {
+      "run_id": "gsm8k_main__flat_rtf__seed_20261221",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "flat_rtf",
+      "seed": 20261221
+    },
+    {
+      "run_id": "gsm8k_main__flat_rtf__seed_20261222",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "flat_rtf",
+      "seed": 20261222
+    },
+    {
+      "run_id": "gsm8k_main__flat_rtf__seed_20261223",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "flat_rtf",
+      "seed": 20261223
+    },
+    {
+      "run_id": "gsm8k_main__flat_rtf__seed_20261224",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "flat_rtf",
+      "seed": 20261224
+    },
+    {
+      "run_id": "gsm8k_main__flat_rtf__seed_20261225",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "flat_rtf",
+      "seed": 20261225
+    },
+    {
+      "run_id": "gsm8k_main__factored_rtf__seed_20261221",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "factored_rtf",
+      "seed": 20261221
+    },
+    {
+      "run_id": "gsm8k_main__factored_rtf__seed_20261222",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "factored_rtf",
+      "seed": 20261222
+    },
+    {
+      "run_id": "gsm8k_main__factored_rtf__seed_20261223",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "factored_rtf",
+      "seed": 20261223
+    },
+    {
+      "run_id": "gsm8k_main__factored_rtf__seed_20261224",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "factored_rtf",
+      "seed": 20261224
+    },
+    {
+      "run_id": "gsm8k_main__factored_rtf__seed_20261225",
+      "dataset": "gsm8k_main",
+      "dataset_root": "C:\\Users\\Done m s\\RTF-V5\\TBAF_PHASE5_EXECUTION_001\\datasets_prepared\\gsm8k",
+      "arm": "factored_rtf",
+      "seed": 20261225
+    }
+  ]
+}

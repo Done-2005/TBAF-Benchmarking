@@ -1,0 +1,714 @@
+{
+  "campaign_id": "PHASE5B_EXECUTION_001",
+  "generated": "2026-12-17T10:11:03",
+  "status": "FROZEN_FOR_EXECUTION",
+  "notes": "Delegated technical matrix. RTF/BPE confirmatory core + NRTF feasibility track. No N3 comparative claims unless G1-G8 pass.",
+  "arms": [
+    {
+      "id": "A0",
+      "name": "bpe_baseline",
+      "track": "RTF_BPE_CORE"
+    },
+    {
+      "id": "A1",
+      "name": "flat_rtf",
+      "track": "RTF_BPE_CORE"
+    },
+    {
+      "id": "A2",
+      "name": "factored_rtf_experimental_model_side",
+      "track": "RTF_BPE_CORE"
+    },
+    {
+      "id": "A3",
+      "name": "factored_rtf_init_parity_ablation",
+      "track": "RTF_ABLATION_OPTIONAL"
+    },
+    {
+      "id": "N1",
+      "name": "nrtf_feasibility_characterization",
+      "track": "NRTF_FEASIBILITY"
+    },
+    {
+      "id": "N2",
+      "name": "nrtf_prototype_lm_feasibility_non_canonical",
+      "track": "NRTF_FEASIBILITY_CONDITIONAL"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "gsm8k_main",
+      "role": "math_primary",
+      "split": "official_test_plus_deterministic_val_10pct_from_train_seed20261221"
+    },
+    {
+      "id": "codesearchnet_python_subset",
+      "role": "programming_primary",
+      "split": "deterministic_hash_repo_path_80_10_10"
+    },
+    {
+      "id": "mbpp_sanitized",
+      "role": "diagnostic_only",
+      "split": "mbpp_convention"
+    }
+  ],
+  "seeds": [
+    20261221,
+    20261222,
+    20261223,
+    20261224,
+    20261225,
+    20261226,
+    20261227,
+    20261228,
+    20261229,
+    20261230
+  ],
+  "n2_seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "runs": [
+    {
+      "run_id": "R001",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261221,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R002",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261222,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R003",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261223,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R004",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261224,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R005",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261225,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R006",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261226,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R007",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261227,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R008",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261228,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R009",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261229,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R010",
+      "arm": "A0",
+      "dataset": "gsm8k_main",
+      "seed": 20261230,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R011",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261221,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R012",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261222,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R013",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261223,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R014",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261224,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R015",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261225,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R016",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261226,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R017",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261227,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R018",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261228,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R019",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261229,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R020",
+      "arm": "A1",
+      "dataset": "gsm8k_main",
+      "seed": 20261230,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R021",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261221,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R022",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261222,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R023",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261223,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R024",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261224,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R025",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261225,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R026",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261226,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R027",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261227,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R028",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261228,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R029",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261229,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R030",
+      "arm": "A2",
+      "dataset": "gsm8k_main",
+      "seed": 20261230,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R031",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261221,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R032",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261222,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R033",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261223,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R034",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261224,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R035",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261225,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R036",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261226,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R037",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261227,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R038",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261228,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R039",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261229,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R040",
+      "arm": "A0",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261230,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R041",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261221,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R042",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261222,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R043",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261223,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R044",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261224,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R045",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261225,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R046",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261226,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R047",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261227,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R048",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261228,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R049",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261229,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R050",
+      "arm": "A1",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261230,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R051",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261221,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R052",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261222,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R053",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261223,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R054",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261224,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R055",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261225,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R056",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261226,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R057",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261227,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R058",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261228,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R059",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261229,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R060",
+      "arm": "A2",
+      "dataset": "codesearchnet_python_subset",
+      "seed": 20261230,
+      "track": "CORE_CONFIRMATORY"
+    },
+    {
+      "run_id": "R061",
+      "arm": "A3",
+      "dataset": "gsm8k_main",
+      "seed": 20261221,
+      "track": "ABLATION_OPTIONAL"
+    },
+    {
+      "run_id": "R062",
+      "arm": "A3",
+      "dataset": "gsm8k_main",
+      "seed": 20261222,
+      "track": "ABLATION_OPTIONAL"
+    },
+    {
+      "run_id": "R063",
+      "arm": "A3",
+      "dataset": "gsm8k_main",
+      "seed": 20261223,
+      "track": "ABLATION_OPTIONAL"
+    },
+    {
+      "run_id": "R064",
+      "arm": "A3",
+      "dataset": "gsm8k_main",
+      "seed": 20261224,
+      "track": "ABLATION_OPTIONAL"
+    },
+    {
+      "run_id": "R065",
+      "arm": "A3",
+      "dataset": "gsm8k_main",
+      "seed": 20261225,
+      "track": "ABLATION_OPTIONAL"
+    },
+    {
+      "run_id": "R066",
+      "arm": "N2",
+      "dataset": "gsm8k_main",
+      "seed": 20261221,
+      "track": "NRTF_FEASIBILITY_NON_CONFIRMATORY"
+    },
+    {
+      "run_id": "R067",
+      "arm": "N2",
+      "dataset": "gsm8k_main",
+      "seed": 20261222,
+      "track": "NRTF_FEASIBILITY_NON_CONFIRMATORY"
+    },
+    {
+      "run_id": "R068",
+      "arm": "N2",
+      "dataset": "gsm8k_main",
+      "seed": 20261223,
+      "track": "NRTF_FEASIBILITY_NON_CONFIRMATORY"
+    }
+  ],
+  "total_runs": 68,
+  "amendment_002": {
+    "generated": "2026-12-17T10:20:48",
+    "core_seeds": [
+      20261221,
+      20261222,
+      20261223
+    ],
+    "n2_seeds": [
+      20261221,
+      20261222,
+      20261223
+    ],
+    "planned_runs": [
+      {
+        "run_id": "B001",
+        "arm": "A0",
+        "dataset": "gsm8k_main",
+        "seed": 20261221,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B002",
+        "arm": "A0",
+        "dataset": "gsm8k_main",
+        "seed": 20261222,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B003",
+        "arm": "A0",
+        "dataset": "gsm8k_main",
+        "seed": 20261223,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B004",
+        "arm": "A1",
+        "dataset": "gsm8k_main",
+        "seed": 20261221,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B005",
+        "arm": "A1",
+        "dataset": "gsm8k_main",
+        "seed": 20261222,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B006",
+        "arm": "A1",
+        "dataset": "gsm8k_main",
+        "seed": 20261223,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B007",
+        "arm": "A2",
+        "dataset": "gsm8k_main",
+        "seed": 20261221,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B008",
+        "arm": "A2",
+        "dataset": "gsm8k_main",
+        "seed": 20261222,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B009",
+        "arm": "A2",
+        "dataset": "gsm8k_main",
+        "seed": 20261223,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B010",
+        "arm": "A0",
+        "dataset": "python_stdlib",
+        "seed": 20261221,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B011",
+        "arm": "A0",
+        "dataset": "python_stdlib",
+        "seed": 20261222,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B012",
+        "arm": "A0",
+        "dataset": "python_stdlib",
+        "seed": 20261223,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B013",
+        "arm": "A1",
+        "dataset": "python_stdlib",
+        "seed": 20261221,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B014",
+        "arm": "A1",
+        "dataset": "python_stdlib",
+        "seed": 20261222,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B015",
+        "arm": "A1",
+        "dataset": "python_stdlib",
+        "seed": 20261223,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B016",
+        "arm": "A2",
+        "dataset": "python_stdlib",
+        "seed": 20261221,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B017",
+        "arm": "A2",
+        "dataset": "python_stdlib",
+        "seed": 20261222,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B018",
+        "arm": "A2",
+        "dataset": "python_stdlib",
+        "seed": 20261223,
+        "track": "CORE_BOUNDED"
+      },
+      {
+        "run_id": "B019",
+        "arm": "N2",
+        "dataset": "gsm8k_main",
+        "seed": 20261221,
+        "track": "NRTF_FEASIBILITY_NON_CONFIRMATORY"
+      },
+      {
+        "run_id": "B020",
+        "arm": "N2",
+        "dataset": "gsm8k_main",
+        "seed": 20261222,
+        "track": "NRTF_FEASIBILITY_NON_CONFIRMATORY"
+      },
+      {
+        "run_id": "B021",
+        "arm": "N2",
+        "dataset": "gsm8k_main",
+        "seed": 20261223,
+        "track": "NRTF_FEASIBILITY_NON_CONFIRMATORY"
+      }
+    ],
+    "total_runs": 21
+  }
+}

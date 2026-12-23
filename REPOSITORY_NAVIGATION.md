@@ -1,9 +1,15 @@
-# Three-Repository Navigation Guide (`Done-2005`)
+# Three-Repository Navigation Guide
 
-| Repository | URL | Purpose | Where Key Materials Live |
+| Repository | Purpose | Target GitHub URL | Pre-Migration HEAD |
 |---|---|---|---|
-| **`RTF-NRTF-Tokenizer`** | https://github.com/Done-2005/RTF-NRTF-Tokenizer | **Tokenizer Code & Tests** | `rtf_published/` (`0.2.1` canonical), `rtf_engineering/` (`0.3.0`, `0.4.0`), `experimental/` (`NRTF 0.1.0*`, `0.2.0*`, `0.3.0*` non-canonical), `INSTALL_AND_QUICKSTART.md` |
-| **`TBAF-Evidence`** | https://github.com/Done-2005/TBAF-Evidence | **Audits, Decisions, Manifests & Models** | `campaigns/` (`Phase 4–8`, `TBAF_PHASE8_SUPPLEMENTARY_AUDIT_001/`, `TBAF_FINAL_TECHNICAL_AUDIT_001/`, `PHASE10_COMPREHENSIVE_COMPARISON/`, `PHASE10_INDEPENDENT_EVIDENCE_VERIFICATION_001/`), `phase5/`, `models/` (Phase 7/8 `.pt` checkpoints + limit note) |
-| **`TBAF-Benchmarking`** *(this repo)* | https://github.com/Done-2005/TBAF-Benchmarking | **Benchmarks, Scripts & Charts** | `tbaf/`, `phase6_remediation_benchmark/`, `phase7_tokenizer_validation/`, `phase8_final_benchmark/`, `phase8_comparative_charts/` (`CompFig01`–`CompFig12`), `phase8_paper_style_comparative_charts/` (`ToycStyle_Fig01`–`Fig10`), `phase10_comprehensive_comparison/` (`Fig01`–`Fig10`) |
+| **A: `RTF-NRTF-Tokenizer`** | Actual RTF & NRTF tokenizer implementations (Python & Rust), specs, API docs, unit tests | `https://github.com/Done-2005/RTF-NRTF-Tokenizer` | `12ea0c6258a4d05958f9d114a6ffebae9bd80b4d` |
+| **B: `TBAF-Evidence-Archive`** | Complete frozen historical research, benchmark results, diagnostics, charts, manifests | `https://github.com/Done-2005/TBAF-Evidence-Archive` *(pending rename from `TBAF-Evidence`)* | `888b5f1e95b63084fb52d017dc20f6220989cbc2` |
+| **C: `TBAF-Benchmarking-Tools`** | Executable benchmark harnesses, scripts, schemas, dependency manifests, tooling | `https://github.com/Done-2005/TBAF-Benchmarking-Tools` *(pending rename from `TBAF-Benchmarking`)* | `0c1a8605d055c7036e4d0c1905720f622057b45c` |
 
-For comparative claims and traceability from charts back to raw JSON/CSV logs and model checkpoints, see [`TBAF-Evidence/campaigns/TBAF_PHASE8_SUPPLEMENTARY_AUDIT_001/`](https://github.com/Done-2005/TBAF-Evidence/tree/main/campaigns/TBAF_PHASE8_SUPPLEMENTARY_AUDIT_001).
+## Cross-Repository Traceability
+
+- **Rust benchmark (`RTF_NRTF_RUST_BPE_BENCHMARK_001`)** — Frozen evidence in **B** (origin: Repo A commit `0e890075a12c56f617df6be61b3abb2a5ea4dd5f`); harness in **C** (`rust_harnesses/bpe_comparison_001/`); Rust tokenizer crates evaluated in **A** (`rust/rtf_v4_rs/`, `rust/nrtf_v3_rs/`).
+- **Python benchmark (`RTF_NRTF_PYTHON_BPE_BENCHMARK_001`)** — Frozen evidence in **B** (origin: Repo A commit `12ea0c6258a4d05958f9d114a6ffebae9bd80b4d`); runner in **C** (`python_harnesses/rtf_nrtf_python_bpe_benchmark_001/run_python_benchmark.py`); Python implementations evaluated in **A** (`rtf_engineering/rtf_v0_4_1/`, `experimental/nrtf-aww-cleanroom-v0_3_1/`).
+- **Discrepancy diagnostics (`RTF_NRTF_PYTHON_BENCHMARK_DIAGNOSTICS_001`)** — Frozen evidence in **B** (origin: Repo A commit `12ea0c6258a4d05958f9d114a6ffebae9bd80b4d`).
+- **Historical Phases 4E–10** — Complete frozen archive in **B** (`campaigns/`, `figures/`, `models/`, `phase5/`, `tbaf_historical_benchmarks/`); framework/scripts in **C**.
+- **Governance:** `RTF 0.2.1` remains canonical. `NRTF 0.3.1*` remains a non-canonical internal prototype (`G14 PARTIAL`, `P8-CLM-08 NOT_VALIDATED`).
